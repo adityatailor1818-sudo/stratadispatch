@@ -7,7 +7,7 @@
     "isBreaking": true,
     "isFeatured": true,
     "publishedAt": "2026-12-10T17:31:39.000Z",
-    "updatedAt": "2026-12-10T17:37:34.841Z",
+    "updatedAt": "2026-12-10T17:53:45.332Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg",
     "author": {
       "name": "BBC World News Desk",
@@ -63,7 +63,7 @@
     "isBreaking": true,
     "isFeatured": true,
     "publishedAt": "2026-12-10T12:21:28.000Z",
-    "updatedAt": "2026-12-10T17:37:36.657Z",
+    "updatedAt": "2026-12-10T17:53:46.512Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa2e/live/375fd7a0-f413-11f1-84f9-d5a4a4fd693d.jpg",
     "author": {
       "name": "BBC India Desk",
@@ -112,22 +112,22 @@
     }
   },
   {
-    "id": "ed-arrests-noida-based-film-producer-in-mahadev-betting-app-scam-2026",
-    "slug": "ed-arrests-noida-based-film-producer-in-mahadev-betting-app-scam-2026",
+    "id": "supreme-court-asks-eci-to-share-revised-voter-list-for-conducting-be-2026",
+    "slug": "supreme-court-asks-eci-to-share-revised-voter-list-for-conducting-be-2026",
     "category": "india",
     "region": "IN",
     "isBreaking": true,
     "isFeatured": false,
-    "publishedAt": "2026-12-10T17:16:23.000Z",
-    "updatedAt": "2026-12-10T17:37:37.954Z",
-    "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/a2olau/article65055411.ece/alternates/LANDSCAPE_1200/vbk-HANDCUFF-arrest.jpg",
+    "publishedAt": "2026-12-10T17:45:34.000Z",
+    "updatedAt": "2026-12-10T17:53:48.247Z",
+    "image": "https://th-i.thgim.com/public/incoming/285a3/article71801300.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGR7FV5KAC.3.jpg.jpg",
     "author": {
       "name": "The Hindu National Desk",
       "roleEn": "Verified Wire Correspondent",
       "roleHi": "सत्यापित समाचार संवाददाता"
     },
     "source": "The Hindu National",
-    "sourceUrl": "https://www.thehindu.com/news/national/chhattisgarh/mahadev-betting-app-case-ed-arrests-noida-based-former-film-producer/article71798866.ece",
+    "sourceUrl": "https://www.thehindu.com/news/national/supreme-court-asks-eci-to-share-revised-voter-list-for-conducting-bengaluru-civic-polls/article71800971.ece",
     "readMinutes": 2,
     "ratingValue": 4.8,
     "ratingCount": 24,
@@ -137,53 +137,53 @@
       "Breaking"
     ],
     "en": {
-      "title": "ED arrests Noida-based ‘film producer’ in Mahadev betting app scam",
-      "summary": "ED officials searched Harsh Vardhan’s residence, seizing ₹49,00,000 along with his iPhone 15 Pro Max",
+      "title": "Supreme Court asks ECI to share revised voter list for conducting Bengaluru civic polls",
+      "summary": "The court was earlier informed by the State Election Commission and the Greater Bengaluru Authority that the ECI was yet to share the revised electoral rolls",
       "takeaways": [
-        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-        "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "First Day First Show News and reviews from the world of cinema and streaming.",
         "Verified report sourced from The Hindu National."
       ],
       "body": [
-        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
         "The View From India Looking at World Affairs from the Indian perspective.",
         "First Day First Show News and reviews from the world of cinema and streaming.",
-        "Today&#039;s Cache Your download of the top 5 technology stories of the day."
+        "Today&#039;s Cache Your download of the top 5 technology stories of the day.",
+        "Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!"
       ]
     },
     "hi": {
-      "title": "ईडी ने महादेव सट्टेबाजी ऐप घोटाले में नोएडा स्थित 'फिल्म निर्माता' को गिरफ्तार किया",
-      "summary": "ईडी अधिकारियों ने हर्ष वर्धन के आवास की तलाशी ली और उनके आईफोन 15 प्रो मैक्स के साथ ₹49,00,000 जब्त किए।",
+      "title": "सुप्रीम कोर्ट ने ईसीआई से बेंगलुरु निकाय चुनाव कराने के लिए संशोधित मतदाता सूची साझा करने को कहा",
+      "summary": "अदालत को पहले राज्य चुनाव आयोग और ग्रेटर बेंगलुरु प्राधिकरण द्वारा सूचित किया गया था कि ईसीआई ने अभी तक संशोधित मतदाता सूची साझा नहीं की है।",
       "takeaways": [
-        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है।",
-        "सदस्यता के साथ इन्हें अनलॉक करें विश्व मामलों को भारतीय दृष्टिकोण से देखते हुए भारत का दृष्टिकोण।",
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
         "सत्यापित रिपोर्ट द हिंदू नेशनल से ली गई है।"
       ],
       "body": [
-        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
         "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
         "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
-        "आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड।"
+        "आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड।",
+        "विज्ञान सबके लिए विज्ञान लेखकों का साप्ताहिक समाचार पत्र विज्ञान से शब्दजाल को बाहर निकालता है और मनोरंजन को इसमें शामिल करता है!"
       ]
     }
   },
   {
-    "id": "burnham-insists-man-city-records-will-show-he-acted-in-the-right-way-2026",
-    "slug": "burnham-insists-man-city-records-will-show-he-acted-in-the-right-way-2026",
+    "id": "eritrean-nationals-blocked-from-visiting-uk-after-row-over-migrant-r-2026",
+    "slug": "eritrean-nationals-blocked-from-visiting-uk-after-row-over-migrant-r-2026",
     "category": "politics",
     "region": "GLOBAL",
     "isBreaking": false,
     "isFeatured": false,
-    "publishedAt": "2026-12-10T16:25:32.000Z",
-    "updatedAt": "2026-12-10T17:37:41.532Z",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+    "publishedAt": "2026-12-10T17:51:01.000Z",
+    "updatedAt": "2026-12-10T17:53:52.014Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
     "author": {
       "name": "BBC UK & Global Politics Desk",
       "roleEn": "Verified Wire Correspondent",
       "roleHi": "सत्यापित समाचार संवाददाता"
     },
     "source": "BBC UK & Global Politics",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
     "readMinutes": 2,
     "ratingValue": 4.8,
     "ratingCount": 24,
@@ -193,89 +193,33 @@
       "Breaking"
     ],
     "en": {
-      "title": "Burnham insists Man City records will show he acted 'in the right way'",
-      "summary": "The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.",
+      "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+      "summary": "It marks the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government's refusal to \"take back criminals and failed asylum seekers\".",
       "takeaways": [
-        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
-        "The prime minister has promised to publish a full list of his meetings with the scandal-hit club, whose Abu Dhabi owners were major property investors in the city during his time as mayor of Greater Manchester.",
+        "The Home Office has said Eritrea has refused to take back small boat migrants Eritrean nationals will be blocked from visiting the UK, the Home Office has said, following a diplomatic row over migrant returns.",
+        "It marks the first time a blanket visitor visa suspension has been used against an entire country but Eritreans will still be able to apply for work, family and study visas.",
         "Verified report sourced from BBC UK & Global Politics."
       ],
       "body": [
-        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester",
-        "Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
-        "The prime minister has promised to publish a full list of his meetings with the scandal-hit club, whose Abu Dhabi owners were major property investors in the city during his time as mayor of Greater Manchester.",
-        "Conservative leader Kemi Badenoch has called for the information to be published by the end of the week, saying Burnham must be \"completely transparent\" about his contact with the club."
+        "The Home Office has said Eritrea has refused to take back small boat migrants",
+        "Eritrean nationals will be blocked from visiting the UK, the Home Office has said, following a diplomatic row over migrant returns.",
+        "It marks the first time a blanket visitor visa suspension has been used against an entire country but Eritreans will still be able to apply for work, family and study visas.",
+        "Home Secretary Shabana Mahmood said: \"Let this stand as a warning to other countries. If you do not take back criminals from your country, or those here illegally, you will lose the privilege of entering our country.\""
       ]
     },
     "hi": {
-      "title": "बर्नहैम का कहना है कि मैन सिटी रिकॉर्ड्स से पता चलेगा कि उन्होंने 'सही तरीके से' काम किया।",
-      "summary": "प्रधानमंत्री ने ग्रेटर मैनचेस्टर के मेयर रहने के दौरान क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है।",
+      "title": "प्रवासियों की वापसी पर विवाद के बाद इरिट्रिया के नागरिकों को ब्रिटेन जाने से रोक दिया गया",
+      "summary": "यह पहली बार है जब ब्रिटेन ने पूरे देश के खिलाफ व्यापक वीज़ा निलंबन का इस्तेमाल किया है - गृह कार्यालय का कहना है कि यह इरिट्रिया सरकार के \"अपराधियों और असफल शरण चाहने वालों को वापस लेने से इनकार\" के जवाब में है।",
       "takeaways": [
-        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
-        "प्रधान मंत्री ने घोटाले से प्रभावित क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है, जिसके अबू धाबी के मालिक ग्रेटर मैनचेस्टर के मेयर के रूप में उनके कार्यकाल के दौरान शहर में प्रमुख संपत्ति निवेशक थे।",
+        "गृह कार्यालय ने कहा है कि इरीट्रिया ने छोटी नाव वाले प्रवासियों को वापस लेने से इनकार कर दिया है, गृह कार्यालय ने कहा है कि प्रवासियों की वापसी पर राजनयिक विवाद के बाद, इरीट्रिया के नागरिकों को ब्रिटेन जाने से रोक दिया जाएगा।",
+        "यह पहली बार है कि पूरे देश में समग्र आगंतुक वीज़ा निलंबन का उपयोग किया गया है, लेकिन इरिट्रियावासी अभी भी कार्य, परिवार और अध्ययन वीज़ा के लिए आवेदन कर सकेंगे।",
         "सत्यापित रिपोर्ट बीबीसी यूके और ग्लोबल पॉलिटिक्स से ली गई है।"
       ],
       "body": [
-        "एंडी बर्नहैम को 2019 में एतिहाद स्टेडियम में मैन सिटी के चेयरमैन खलदून अल मुबारक (बाएं) के साथ स्टैंड में चित्रित किया गया था, जब वह ग्रेटर मैनचेस्टर के मेयर थे।",
-        "एंडी बर्नहैम ने जोर देकर कहा है कि जब वह मेयर थे तो मैनचेस्टर सिटी फुटबॉल क्लब के साथ उनके व्यवहार का विवरण दिखाएगा कि उन्होंने \"सही तरीके से काम किया\"।",
-        "प्रधान मंत्री ने घोटाले से प्रभावित क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है, जिसके अबू धाबी के मालिक ग्रेटर मैनचेस्टर के मेयर के रूप में उनके कार्यकाल के दौरान शहर में प्रमुख संपत्ति निवेशक थे।",
-        "कंजर्वेटिव नेता केमी बडेनोच ने सप्ताह के अंत तक जानकारी प्रकाशित करने का आह्वान करते हुए कहा है कि बर्नहैम को क्लब के साथ अपने संपर्क के बारे में \"पूरी तरह से पारदर्शी\" होना चाहिए।"
-      ]
-    }
-  },
-  {
-    "id": "pucl-expresses-concern-over-sc-order-2026",
-    "slug": "pucl-expresses-concern-over-sc-order-2026",
-    "category": "local",
-    "region": "IN",
-    "isBreaking": false,
-    "isFeatured": false,
-    "publishedAt": "2026-12-10T17:31:46.000Z",
-    "updatedAt": "2026-12-10T17:37:43.036Z",
-    "image": "https://www.thehindu.com/theme/images/og-image.png",
-    "author": {
-      "name": "The Hindu Cities & Local Desk",
-      "roleEn": "Verified Wire Correspondent",
-      "roleHi": "सत्यापित समाचार संवाददाता"
-    },
-    "source": "The Hindu Cities & Local",
-    "sourceUrl": "https://www.thehindu.com/news/cities/Madurai/pucl-expresses-concern-over-sc-order/article71801232.ece",
-    "readMinutes": 2,
-    "ratingValue": 4.8,
-    "ratingCount": 24,
-    "tags": [
-      "Local",
-      "India",
-      "Breaking"
-    ],
-    "en": {
-      "title": "PUCL expresses concern over SC order",
-      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
-      "takeaways": [
-        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-        "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-        "Verified report sourced from The Hindu Cities & Local."
-      ],
-      "body": [
-        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
-        "The View From India Looking at World Affairs from the Indian perspective.",
-        "First Day First Show News and reviews from the world of cinema and streaming.",
-        "Today&#039;s Cache Your download of the top 5 technology stories of the day."
-      ]
-    },
-    "hi": {
-      "title": "सुप्रीम कोर्ट के आदेश पर पीयूसीएल ने जताई चिंता",
-      "summary": "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
-      "takeaways": [
-        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है।",
-        "सदस्यता के साथ इन्हें अनलॉक करें विश्व मामलों को भारतीय दृष्टिकोण से देखते हुए भारत का दृष्टिकोण।",
-        "सत्यापित रिपोर्ट द हिंदू सिटीज़ एंड लोकल से ली गई है।"
-      ],
-      "body": [
-        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
-        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
-        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
-        "आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड।"
+        "गृह कार्यालय ने कहा है कि इरिट्रिया ने छोटी नाव वाले प्रवासियों को वापस लेने से इनकार कर दिया है",
+        "प्रवासियों की वापसी पर राजनयिक विवाद के बाद, गृह कार्यालय ने कहा है कि इरिट्रिया के नागरिकों को ब्रिटेन जाने से रोक दिया जाएगा।",
+        "यह पहली बार है कि पूरे देश में समग्र आगंतुक वीज़ा निलंबन का उपयोग किया गया है, लेकिन इरिट्रियावासी अभी भी कार्य, परिवार और अध्ययन वीज़ा के लिए आवेदन कर सकेंगे।",
+        "गृह सचिव शबाना महमूद ने कहा, \"इसे अन्य देशों के लिए एक चेतावनी के रूप में देखा जाए। यदि आप अपने देश से अपराधियों या अवैध रूप से यहां आए लोगों को वापस नहीं लेते हैं, तो आप हमारे देश में प्रवेश करने का विशेषाधिकार खो देंगे।\""
       ]
     }
   },
@@ -287,7 +231,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T14:37:50.000Z",
-    "updatedAt": "2026-12-10T17:37:45.147Z",
+    "updatedAt": "2026-12-10T17:53:53.745Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
     "author": {
       "name": "BBC Business Desk",
@@ -343,7 +287,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T13:09:21.000Z",
-    "updatedAt": "2026-12-10T17:37:46.710Z",
+    "updatedAt": "2026-12-10T17:53:55.871Z",
     "image": "https://www.livemint.com/lm-img/img/2026/12/10/1600x900/logo/invest_2_1716473569685_1796908055362_nkTN_d81ecee5-371f-4e3b-bda1-6898af342174_eloz.jpg",
     "author": {
       "name": "LiveMint Economy Desk",
@@ -399,7 +343,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T16:09:02.000Z",
-    "updatedAt": "2026-12-10T17:37:47.742Z",
+    "updatedAt": "2026-12-10T17:53:56.587Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
     "author": {
       "name": "BBC Technology Desk",
@@ -455,7 +399,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T12:09:06.000Z",
-    "updatedAt": "2026-12-10T17:37:50.496Z",
+    "updatedAt": "2026-12-10T17:54:01.633Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/138d/live/8d48d410-f499-11f1-a11e-7d1d67700488.jpg",
     "author": {
       "name": "BBC Science & Environment Desk",
@@ -511,7 +455,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T16:30:00.000Z",
-    "updatedAt": "2026-12-10T17:37:55.672Z",
+    "updatedAt": "2026-12-10T17:54:05.728Z",
     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
     "author": {
       "name": "NASA Breaking News Desk",
@@ -545,7 +489,7 @@
     },
     "hi": {
       "title": "नासा का अंतरिक्ष स्टेशन अनुसंधान भविष्य के चंद्रमा, मंगल के बुनियादी ढांचे को आगे बढ़ाता है",
-      "summary": "5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+      "summary": "5 मिनट पढ़ें अगले मूनवॉक सिमुलेशन के लिए तैयारी चल रही है (और पानी के नीचे) इंसानों को चंद्रमा और मंगल तक ले जाना एक चुनौती है। वहां रहना एक और बात है, जिसमें पृथ्वी से दूर आवास बनाने, सामग्री निर्माण और उपकरणों की मरम्मत के नए तरीकों की आवश्यकता होती है।",
       "takeaways": [
         "इंसानों को चंद्रमा और मंगल तक पहुंचाना एक चुनौती है।",
         "वहां रहना एक और बात है, जिसमें पृथ्वी से दूर आवास बनाने, सामग्री निर्माण और उपकरणों की मरम्मत के नए तरीकों की आवश्यकता होती है।",
@@ -567,7 +511,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T16:39:13.000Z",
-    "updatedAt": "2026-12-10T17:37:57.553Z",
+    "updatedAt": "2026-12-10T17:54:07.677Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f8da/live/b7f18f90-f4b7-11f1-adce-d13ac0b54061.jpg",
     "author": {
       "name": "BBC Sport Desk",
@@ -623,7 +567,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T15:50:29.000Z",
-    "updatedAt": "2026-12-10T17:38:02.597Z",
+    "updatedAt": "2026-12-10T17:54:07.889Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/537e/live/f66b9e00-f4b2-11f1-adce-d13ac0b54061.jpg",
     "author": {
       "name": "BBC Entertainment & Arts Desk",
@@ -659,9 +603,9 @@
       "title": "टीवी प्रस्तोता ईमोन होम्स का 67 वर्ष की आयु में निधन हो गया",
       "summary": "दिस मॉर्निंग और जीएमटीवी जैसे शो की बदौलत होम्स यूके के सबसे प्रसिद्ध डे टाइम टीवी होस्ट में से एक थे।",
       "takeaways": [
-        "Broadcaster Eamonn Holmes, one of the UK&#x27;s best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.",
-        "Belfast-born Holmes co-presented ITV&#x27;s breakfast programme GMTV from 1993 to 2005, before presenting Sunrise on Sky News between 2005 and 2016.",
-        "Verified report sourced from BBC Entertainment & Arts."
+        "कई दशकों से ब्रिटेन के सबसे प्रसिद्ध नाश्ता और दिन के टीवी प्रस्तुतकर्ताओं में से एक, ब्रॉडकास्टर ईमोन होम्स का 67 वर्ष की आयु में निधन हो गया है।",
+        "बेलफास्ट में जन्मे होम्स ने 2005 और 2016 के बीच स्काई न्यूज पर सनराइज प्रस्तुत करने से पहले 1993 से 2005 तक आईटीवी के नाश्ता कार्यक्रम जीएमटीवी की सह-प्रस्तुति की।",
+        "सत्यापित रिपोर्ट बीबीसी एंटरटेनमेंट एंड आर्ट्स से ली गई है।"
       ],
       "body": [
         "कई दशकों से ब्रिटेन के सबसे प्रसिद्ध नाश्ता और दिन के टीवी प्रस्तुतकर्ताओं में से एक, ब्रॉडकास्टर ईमोन होम्स का 67 वर्ष की आयु में निधन हो गया है।",
@@ -679,7 +623,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T17:08:35.000Z",
-    "updatedAt": "2026-12-10T17:38:04.649Z",
+    "updatedAt": "2026-12-10T17:54:08.493Z",
     "image": "https://i.ytimg.com/vi/FBi4S_IihSk/maxresdefault.jpg",
     "videoId": "FBi4S_IihSk",
     "author": {
@@ -732,7 +676,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T16:33:22.000Z",
-    "updatedAt": "2026-12-10T17:38:05.961Z",
+    "updatedAt": "2026-12-10T17:54:08.754Z",
     "image": "https://i.ytimg.com/vi/dCE9zOKWGwg/maxresdefault.jpg",
     "videoId": "dCE9zOKWGwg",
     "author": {
@@ -785,7 +729,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T09:53:36.000Z",
-    "updatedAt": "2026-12-10T17:38:11.060Z",
+    "updatedAt": "2026-12-10T17:54:08.894Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
     "author": {
       "name": "BBC India Desk",
@@ -821,9 +765,9 @@
       "title": "हाथी छह दिनों तक खुले में भारतीय बाघ की तलाश में जुटे रहे",
       "summary": "सैकड़ों अधिकारी, कमांडो और वन्यजीव ट्रैकर पहले से ही दक्षिण भारत में बाघ की तलाश कर रहे हैं।",
       "takeaways": [
-        "Two trained elephants have been called in to aide the tiger search operation Two elephants have been brought in to help search for a Bengal tiger that escaped from a wildlife rescue centre in the southern Indian state of Tamil Nadu six days ago.",
-        "The elephants, Bomman and Giri, arrived at the centre on Wednesday and will join forest officials, commandos and wildlife trackers in the search for the animal.",
-        "Verified report sourced from BBC India."
+        "बाघ खोज अभियान में सहायता के लिए दो प्रशिक्षित हाथियों को बुलाया गया है। छह दिन पहले दक्षिणी भारतीय राज्य तमिलनाडु के एक वन्यजीव बचाव केंद्र से भाग निकले बंगाल टाइगर की खोज में मदद के लिए दो हाथियों को बुलाया गया है।",
+        "हाथी, बोम्मन और गिरी, बुधवार को केंद्र में पहुंचे और जानवर की तलाश में वन अधिकारियों, कमांडो और वन्यजीव ट्रैकर्स के साथ शामिल होंगे।",
+        "सत्यापित रिपोर्ट बीबीसी इंडिया से ली गई है।"
       ],
       "body": [
         "बाघ खोज अभियान में सहायता के लिए दो प्रशिक्षित हाथियों को बुलाया गया है",
@@ -834,22 +778,22 @@
     }
   },
   {
-    "id": "tory-anger-over-reform-attack-on-mp-who-missed-vote-for-mother-s-fun-2026",
-    "slug": "tory-anger-over-reform-attack-on-mp-who-missed-vote-for-mother-s-fun-2026",
+    "id": "burnham-insists-man-city-records-will-show-he-acted-in-the-right-way-2026",
+    "slug": "burnham-insists-man-city-records-will-show-he-acted-in-the-right-way-2026",
     "category": "politics",
     "region": "GLOBAL",
     "isBreaking": false,
     "isFeatured": false,
-    "publishedAt": "2026-12-10T16:08:25.000Z",
-    "updatedAt": "2026-12-10T17:38:16.674Z",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7118/live/7aebac90-f4a6-11f1-a11e-7d1d67700488.jpg",
+    "publishedAt": "2026-12-10T16:25:32.000Z",
+    "updatedAt": "2026-12-10T17:54:10.055Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
     "author": {
       "name": "BBC UK & Global Politics Desk",
       "roleEn": "Verified Wire Correspondent",
       "roleHi": "सत्यापित समाचार संवाददाता"
     },
     "source": "BBC UK & Global Politics",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9q82xw3ge7o?at_medium=RSS&at_campaign=rss",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss",
     "readMinutes": 2,
     "ratingValue": 4.8,
     "ratingCount": 24,
@@ -859,89 +803,33 @@
       "Breaking"
     ],
     "en": {
-      "title": "Tory anger over Reform attack on MP who missed vote for mother's funeral",
-      "summary": "Richard Holden says the advert was \"disgusting\", but Reform says it was unaware of his circumstances.",
+      "title": "Burnham insists Man City records will show he acted 'in the right way'",
+      "summary": "The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.",
       "takeaways": [
-        "Richard Holden, shadow transport secretary, criticised the advert Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
-        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
+        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
+        "The prime minister has promised to publish a full list of his meetings with the scandal-hit club, whose Abu Dhabi owners were major property investors in the city during his time as mayor of Greater Manchester.",
         "Verified report sourced from BBC UK & Global Politics."
       ],
       "body": [
-        "Richard Holden, shadow transport secretary, criticised the advert",
-        "Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
-        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
-        "Holden told the BBC that Reform&#x27;s actions were \"beneath contempt\", while Conservative leader Kemi Badenoch said it showed a lack of \"decency\"."
+        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester",
+        "Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
+        "The prime minister has promised to publish a full list of his meetings with the scandal-hit club, whose Abu Dhabi owners were major property investors in the city during his time as mayor of Greater Manchester.",
+        "Conservative leader Kemi Badenoch has called for the information to be published by the end of the week, saying Burnham must be \"completely transparent\" about his contact with the club."
       ]
     },
     "hi": {
-      "title": "मां के अंतिम संस्कार में वोट देने से चूके सांसद पर सुधारवादी हमले पर टोरी का गुस्सा",
-      "summary": "रिचर्ड होल्डन का कहना है कि विज्ञापन \"घृणित\" था, लेकिन रिफॉर्म का कहना है कि यह उनकी परिस्थितियों से अनजान था।",
+      "title": "बर्नहैम का कहना है कि मैन सिटी रिकॉर्ड्स से पता चलेगा कि उन्होंने 'सही तरीके से' काम किया।",
+      "summary": "प्रधानमंत्री ने ग्रेटर मैनचेस्टर के मेयर रहने के दौरान क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है।",
       "takeaways": [
-        "Richard Holden, shadow transport secretary, criticised the advert Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
-        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
-        "Verified report sourced from BBC UK & Global Politics."
+        "एंडी बर्नहैम को 2019 में एतिहाद स्टेडियम में मैन सिटी के चेयरमैन खलदून अल मुबारक (बाएं) के साथ स्टैंड में चित्रित किया गया था, जब वह ग्रेटर मैनचेस्टर के मेयर थे, एंडी बर्नहैम ने मेयर रहते हुए मैनचेस्टर सिटी फुटबॉल क्लब के साथ अपने व्यवहार के विवरण पर जोर दिया था, यह दिखाएगा कि उन्होंने \"सही तरीके से काम किया\"।",
+        "प्रधान मंत्री ने घोटाले से प्रभावित क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है, जिसके अबू धाबी के मालिक ग्रेटर मैनचेस्टर के मेयर के रूप में उनके कार्यकाल के दौरान शहर में प्रमुख संपत्ति निवेशक थे।",
+        "सत्यापित रिपोर्ट बीबीसी यूके और ग्लोबल पॉलिटिक्स से ली गई है।"
       ],
       "body": [
-        "Richard Holden, shadow transport secretary, criticised the advert",
-        "Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
-        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
-        "Holden told the BBC that Reform&#x27;s actions were \"beneath contempt\", while Conservative leader Kemi Badenoch said it showed a lack of \"decency\"."
-      ]
-    }
-  },
-  {
-    "id": "sports-store-gutted-in-coimbatore-2026",
-    "slug": "sports-store-gutted-in-coimbatore-2026",
-    "category": "local",
-    "region": "IN",
-    "isBreaking": false,
-    "isFeatured": false,
-    "publishedAt": "2026-12-10T17:29:41.000Z",
-    "updatedAt": "2026-12-10T17:38:17.547Z",
-    "image": "https://th-i.thgim.com/public/incoming/grapnu/article71801227.ece/alternates/LANDSCAPE_1200/DSC_3191.JPG",
-    "author": {
-      "name": "The Hindu Cities & Local Desk",
-      "roleEn": "Verified Wire Correspondent",
-      "roleHi": "सत्यापित समाचार संवाददाता"
-    },
-    "source": "The Hindu Cities & Local",
-    "sourceUrl": "https://www.thehindu.com/news/cities/Coimbatore/sports-store-gutted-in-coimbatore/article71801187.ece",
-    "readMinutes": 2,
-    "ratingValue": 4.8,
-    "ratingCount": 24,
-    "tags": [
-      "Local",
-      "India",
-      "Breaking"
-    ],
-    "en": {
-      "title": "Sports store gutted in Coimbatore",
-      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
-      "takeaways": [
-        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-        "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-        "Verified report sourced from The Hindu Cities & Local."
-      ],
-      "body": [
-        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
-        "The View From India Looking at World Affairs from the Indian perspective.",
-        "First Day First Show News and reviews from the world of cinema and streaming.",
-        "Today&#039;s Cache Your download of the top 5 technology stories of the day."
-      ]
-    },
-    "hi": {
-      "title": "कोयंबटूर में स्पोर्ट्स स्टोर जलकर खाक हो गया",
-      "summary": "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
-      "takeaways": [
-        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है।",
-        "सदस्यता के साथ इन्हें अनलॉक करें विश्व मामलों को भारतीय दृष्टिकोण से देखते हुए भारत का दृष्टिकोण।",
-        "सत्यापित रिपोर्ट द हिंदू सिटीज़ एंड लोकल से ली गई है।"
-      ],
-      "body": [
-        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
-        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
-        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
-        "आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड।"
+        "एंडी बर्नहैम को 2019 में एतिहाद स्टेडियम में मैन सिटी के चेयरमैन खलदून अल मुबारक (बाएं) के साथ स्टैंड में चित्रित किया गया था, जब वह ग्रेटर मैनचेस्टर के मेयर थे।",
+        "एंडी बर्नहैम ने जोर देकर कहा है कि जब वह मेयर थे तो मैनचेस्टर सिटी फुटबॉल क्लब के साथ उनके व्यवहार का विवरण दिखाएगा कि उन्होंने \"सही तरीके से काम किया\"।",
+        "प्रधान मंत्री ने घोटाले से प्रभावित क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है, जिसके अबू धाबी के मालिक ग्रेटर मैनचेस्टर के मेयर के रूप में उनके कार्यकाल के दौरान शहर में प्रमुख संपत्ति निवेशक थे।",
+        "कंजर्वेटिव नेता केमी बडेनोच ने सप्ताह के अंत तक जानकारी प्रकाशित करने का आह्वान करते हुए कहा है कि बर्नहैम को क्लब के साथ अपने संपर्क के बारे में \"पूरी तरह से पारदर्शी\" होना चाहिए।"
       ]
     }
   },
@@ -953,7 +841,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T14:17:21.000Z",
-    "updatedAt": "2026-12-10T17:38:19.070Z",
+    "updatedAt": "2026-12-10T17:54:10.852Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
     "author": {
       "name": "BBC Business Desk",
@@ -1009,7 +897,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T13:26:22.000Z",
-    "updatedAt": "2026-12-10T17:38:23.299Z",
+    "updatedAt": "2026-12-10T17:54:11.525Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
     "author": {
       "name": "BBC Technology Desk",
@@ -1051,8 +939,8 @@
       ],
       "body": [
         "निवेश मंच पर साइबर हमले से प्रभावित हरग्रीव्स लैंसडाउन के ग्राहकों का कहना है कि वे \"बेहद चिंतित\" हैं और फर्म द्वारा दी गई अतिरिक्त सुरक्षा तक पहुंचने के लिए संघर्ष कर रहे हैं।",
-        "Speaking to the BBC's Your Voice, Tracey Norton, in Lincoln, said she felt \"very exposed\" after she was told hackers could have details like her date of birth and national insurance number.",
-        "Others said the link to a credit and identity monitoring service provided in an email for affected clients did not work, with many who tried it several times locked out and told to retry in seven days.",
+        "बीबीसी के योर वॉइस से बात करते हुए, लिंकन में ट्रेसी नॉर्टन ने कहा कि जब उन्हें बताया गया कि हैकर्स के पास उनकी जन्मतिथि और राष्ट्रीय बीमा नंबर जैसी जानकारी हो सकती है, तो उन्हें \"बहुत उजागर\" महसूस हुआ।",
+        "अन्य लोगों ने कहा कि प्रभावित ग्राहकों के लिए ईमेल में प्रदान की गई क्रेडिट और पहचान निगरानी सेवा का लिंक काम नहीं कर रहा है, जिन लोगों ने इसे कई बार आज़माया, उन्हें लॉक कर दिया गया और सात दिनों में पुनः प्रयास करने के लिए कहा गया।",
         "फर्म ने कहा कि घटना, जिसका बुधवार को खुलासा किया गया, को \"किसी भी अनधिकृत पहुंच के बिना\" नियंत्रित और हल कर लिया गया है।"
       ]
     }
@@ -1065,7 +953,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T11:22:42.000Z",
-    "updatedAt": "2026-12-10T17:38:25.966Z",
+    "updatedAt": "2026-12-10T17:54:11.740Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
     "author": {
       "name": "BBC Science & Environment Desk",
@@ -1121,7 +1009,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T16:28:06.000Z",
-    "updatedAt": "2026-12-10T17:38:30.189Z",
+    "updatedAt": "2026-12-10T17:54:12.237Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1b34/live/9e0b2590-f4b3-11f1-adce-d13ac0b54061.jpg",
     "author": {
       "name": "BBC Sport Desk",
@@ -1177,7 +1065,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T15:35:47.000Z",
-    "updatedAt": "2026-12-10T17:38:39.160Z",
+    "updatedAt": "2026-12-10T17:54:12.511Z",
     "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/188b/live/1d01e4b0-f4b4-11f1-adce-d13ac0b54061.jpg",
     "author": {
       "name": "BBC Entertainment & Arts Desk",
@@ -1233,7 +1121,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T16:18:11.000Z",
-    "updatedAt": "2026-12-10T17:38:43.267Z",
+    "updatedAt": "2026-12-10T17:54:13.019Z",
     "image": "https://i.ytimg.com/vi/LwLRUeIWzP0/maxresdefault.jpg",
     "videoId": "LwLRUeIWzP0",
     "author": {
@@ -1286,7 +1174,7 @@
     "isBreaking": false,
     "isFeatured": false,
     "publishedAt": "2026-12-10T14:08:00.000Z",
-    "updatedAt": "2026-12-10T17:38:45.598Z",
+    "updatedAt": "2026-12-10T17:54:13.204Z",
     "image": "https://i.ytimg.com/vi/nTh1o9o6-B8/maxresdefault.jpg",
     "videoId": "nTh1o9o6-B8",
     "author": {
@@ -1328,6 +1216,118 @@
       "body": [
         "व्लादिमीर पुतिन का कहना है कि मॉस्को कलिनिनग्राद में अपनी सैन्य उपस्थिति बढ़ाएगा - नाटो सदस्यों पोलैंड और लिथुआनिया की सीमा से लगा एक रूसी क्षेत्र। उनका कहना है कि यह कदम उस चीज़ के जवाब में है जिसे वे क्षेत्र की सुरक्षा के लिए खतरा बताते हैं। पुतिन ने यह टिप्पणी अपनी वार्षिक प्रेस कॉन्फ्रेंस और फोन-इन में की। डीडब्ल्यू के गेरहार्ड एल्फ़र्स ने रीगा ब्यूरो चीफ जूरी रेशेटो के साथ मीडिया तमाशा का विश्लेषण किया। #dwnews ##NATO #EuropeanSecurity #BalticRegion #PutinPressConference #geopolitics 0:00 परिचय: पुतिन की वार्षिक प्रेस कॉन्फ्रेंस 1:09 प्रचार या वास्तविक अंतर्दृष्टि? 2:25 यूक्रेन में युद्ध कब ख़त्म होगा? 3:52 युद्धक्षेत्र के दावे बनाम वास्तविकता 4:47 परमाणु हथियारों पर पुतिन की चेतावनी 5:58 कलिनिनग्राद के लिए रूस की सैन्य योजना 7:28 क्या नाटो कलिनिनग्राद पर कब्ज़ा करना चाहता है? अधिक खबरों के लिए यहां जाएं: http://www.dw.com/en/ सोशल मीडिया पर DW को फॉलो करें: ►इंस्टाग्राम: https://www.instagram.com/dwnews ►TikTok: https://www.tiktok.com/@dwnews ►Facebook: https://www.facebook.com/deutschewellenews/ ►Twitter: https://twitter.com/dwnews ►Reddit: https://www.reddit.com/user/DWNews/ ड्यूशर स्प्रेचे बेसुचेन साइट में फर वीडियो: https://www.youtube.com/dwdeutsch सदस्यता लें: https://www.youtube.com/user/deutschewelleenglish?sub_confirmation=1",
         "डीडब्ल्यू न्यूज यूट्यूब के माध्यम से रिपोर्ट की गई। पाठक पूर्ण लाइव अपडेट और आधिकारिक बयानों के लिए प्राथमिक स्रोत प्रेषण की समीक्षा कर सकते हैं।"
+      ]
+    }
+  },
+  {
+    "id": "tory-anger-over-reform-attack-on-mp-who-missed-vote-for-mother-s-fun-2026",
+    "slug": "tory-anger-over-reform-attack-on-mp-who-missed-vote-for-mother-s-fun-2026",
+    "category": "politics",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:08:25.000Z",
+    "updatedAt": "2026-12-10T17:54:14.169Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c591/live/430df750-f4b6-11f1-adce-d13ac0b54061.jpg",
+    "author": {
+      "name": "BBC UK & Global Politics Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC UK & Global Politics",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9q82xw3ge7o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Politics",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Tory anger over Reform attack on MP who missed vote for mother's funeral",
+      "summary": "Richard Holden says the advert was \"disgusting\", but Reform says it was unaware of his circumstances.",
+      "takeaways": [
+        "Richard Holden, shadow transport secretary, criticised the advert Reform UK has taken down a social media advert targeting a Conservative MP after he was absent from a House of Commons vote to attend his mother&#x27;s funeral.",
+        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
+        "Verified report sourced from BBC UK & Global Politics."
+      ],
+      "body": [
+        "Richard Holden, shadow transport secretary, criticised the advert",
+        "Reform UK has taken down a social media advert targeting a Conservative MP after he was absent from a House of Commons vote to attend his mother&#x27;s funeral.",
+        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
+        "Holden told the BBC that Reform&#x27;s actions were \"beneath contempt\" and some posts from senior party figures attacking him were still live, while Conservative leader Kemi Badenoch said it showed a lack of \"decency\"."
+      ]
+    },
+    "hi": {
+      "title": "मां के अंतिम संस्कार में वोट देने से चूके सांसद पर सुधारवादी हमले पर टोरी का गुस्सा",
+      "summary": "रिचर्ड होल्डन का कहना है कि विज्ञापन \"घृणित\" था, लेकिन रिफॉर्म का कहना है कि यह उनकी परिस्थितियों से अनजान था।",
+      "takeaways": [
+        "छाया परिवहन सचिव रिचर्ड होल्डन ने विज्ञापन की आलोचना की। रिफॉर्म यूके ने एक सोशल मीडिया विज्ञापन को हटा दिया है, जिसमें एक कंजर्वेटिव सांसद को निशाना बनाया गया था, क्योंकि वह अपनी मां के अंतिम संस्कार में शामिल होने के लिए हाउस ऑफ कॉमन्स वोट से अनुपस्थित थे।",
+        "फेसबुक पर विज्ञापन में कहा गया है कि रिचर्ड होल्डन ने प्रधान मंत्री के ईयू रीसेट समझौते पर इस सप्ताह की शुरुआत में मतदान न करके \"बर्नहैम के ब्रेक्सिट विश्वासघात के खिलाफ खड़े होने से इनकार कर दिया\"।",
+        "सत्यापित रिपोर्ट बीबीसी यूके और ग्लोबल पॉलिटिक्स से ली गई है।"
+      ],
+      "body": [
+        "छाया परिवहन सचिव रिचर्ड होल्डन ने विज्ञापन की आलोचना की",
+        "रिफॉर्म यूके ने एक सोशल मीडिया विज्ञापन को हटा दिया है, जिसमें एक कंजर्वेटिव सांसद को निशाना बनाया गया था, क्योंकि वह अपनी मां के अंतिम संस्कार में शामिल होने के लिए हाउस ऑफ कॉमन्स वोट से अनुपस्थित थे।",
+        "फेसबुक पर विज्ञापन में कहा गया है कि रिचर्ड होल्डन ने प्रधान मंत्री के ईयू रीसेट समझौते पर इस सप्ताह की शुरुआत में मतदान न करके \"बर्नहैम के ब्रेक्सिट विश्वासघात के खिलाफ खड़े होने से इनकार कर दिया\"।",
+        "होल्डन ने बीबीसी को बताया कि रिफॉर्म की हरकतें \"अवमानना ​​के दायरे में\" थीं और उन पर हमला करने वाले पार्टी के वरिष्ठ नेताओं के कुछ पोस्ट अभी भी लाइव थे, जबकि कंजर्वेटिव नेता केमी बेडेनोच ने कहा कि यह \"शालीनता\" की कमी को दर्शाता है।"
+      ]
+    }
+  },
+  {
+    "id": "data-of-1-7-million-passengers-stolen-in-singapore-changi-airport-ha-2026",
+    "slug": "data-of-1-7-million-passengers-stolen-in-singapore-changi-airport-ha-2026",
+    "category": "technology",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T11:25:53.000Z",
+    "updatedAt": "2026-12-10T17:54:14.424Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+    "author": {
+      "name": "BBC Technology Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Technology",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "takeaways": [
+        "The personal data of about 1.7 million passengers who passed through Singapore&#x27;s Changi Airport has been stolen in a hack on the airport&#x27;s support systems, according to officials.",
+        "The data was related to flight bookings, and includes passport information.",
+        "Verified report sourced from BBC Technology."
+      ],
+      "body": [
+        "The personal data of about 1.7 million passengers who passed through Singapore&#x27;s Changi Airport has been stolen in a hack on the airport&#x27;s support systems, according to officials.",
+        "The data was related to flight bookings, and includes passport information. The airport is now warning passengers to be on alert for scam calls or emails, especially from those claiming to be from airlines or airports.",
+        "Changi is one of the busiest airports in the world and a major travel hub in Asia, handling millions of passengers a year.",
+        "The incident was revealed a day after Japanese airlines and airports saw disruptions due to an issue with travel booking software."
+      ]
+    },
+    "hi": {
+      "title": "सिंगापुर चांगी एयरपोर्ट हैक से 17 लाख यात्रियों का डेटा चोरी",
+      "summary": "हवाईअड्डा अब यात्रियों को फर्जी कॉल या ईमेल के प्रति सतर्क रहने की चेतावनी दे रहा है।",
+      "takeaways": [
+        "अधिकारियों के मुताबिक, सिंगापुर के चांगी हवाईअड्डे से गुजरने वाले लगभग 1.7 मिलियन यात्रियों का निजी डेटा हवाईअड्डे के सपोर्ट सिस्टम पर हैक के कारण चोरी हो गया है।",
+        "डेटा उड़ान बुकिंग से संबंधित था, और इसमें पासपोर्ट जानकारी भी शामिल थी।",
+        "बीबीसी टेक्नोलॉजी से प्राप्त सत्यापित रिपोर्ट।"
+      ],
+      "body": [
+        "अधिकारियों के मुताबिक, सिंगापुर के चांगी हवाईअड्डे से गुजरने वाले लगभग 1.7 मिलियन यात्रियों का निजी डेटा हवाईअड्डे के सपोर्ट सिस्टम पर हैक के कारण चोरी हो गया है।",
+        "डेटा उड़ान बुकिंग से संबंधित था, और इसमें पासपोर्ट जानकारी भी शामिल थी। हवाईअड्डा अब यात्रियों को धोखाधड़ी वाले कॉल या ईमेल से सतर्क रहने की चेतावनी दे रहा है, खासकर उन लोगों से जो एयरलाइंस या हवाई अड्डे से होने का दावा करते हैं।",
+        "चांगी दुनिया के सबसे व्यस्त हवाई अड्डों में से एक है और एशिया में एक प्रमुख यात्रा केंद्र है, जो प्रति वर्ष लाखों यात्रियों को संभालता है।",
+        "इस घटना का खुलासा तब हुआ जब एक दिन पहले जापानी एयरलाइंस और हवाईअड्डों में यात्रा बुकिंग सॉफ्टवेयर की समस्या के कारण व्यवधान देखने को मिला।"
       ]
     }
   }

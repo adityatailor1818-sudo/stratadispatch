@@ -188,15 +188,19 @@ async function enrichFromSourcePage(item) {
   if (!html) return item;
 
   const ogImage = extractMetaContent(html, 'og:image') || extractMetaContent(html, 'twitter:image');
-  if (ogImage && /^https?:\/\//i.test(ogImage)) {
-    item.image = ogImage;
+  const isGenericSiteLogo = /\/theme\/images\/og-image|site-logo|default-image|placeholder/i.test(ogImage);
+  if (ogImage && /^https?:\/\//i.test(ogImage) && (!isGenericSiteLogo || !item.image)) {
+    if (!isGenericSiteLogo) item.image = ogImage;
   }
 
   const ogDesc = extractMetaContent(html, 'og:description') || extractMetaContent(html, 'description');
   const articleTag = (html.match(/<article\b[\s\S]*?<\/article>/i) || [])[0] || html;
   const rawParagraphs = [...articleTag.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)]
     .map((m) => stripTags(m[1]))
-    .filter((p) => p.length > 60 && !/cookies|subscribe|sign in|javascript|all rights reserved|copyright/i.test(p));
+    .filter((p) =>
+      p.length > 60 &&
+      !/cookies|subscribe|subscription|premium stories|already a user|sign in|javascript|all rights reserved|copyright|epaper|ad-free/i.test(p)
+    );
 
   const uniqueParas = [...new Set(rawParagraphs)].slice(0, 6);
   if (uniqueParas.length >= 2) {
