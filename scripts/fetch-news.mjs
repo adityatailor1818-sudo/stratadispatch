@@ -430,12 +430,13 @@ async function runPool(items, worker, limit) {
 
 async function main() {
   const sources = JSON.parse(fs.readFileSync(SOURCES_PATH, 'utf8'));
-  const existingArticles = REFRESH_LIVE
-    ? []
-    : JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf8'));
+  const existingArticles = fs.existsSync(ARTICLES_PATH)
+    ? JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf8'))
+    : [];
 
   const existingTitles = new Set(existingArticles.map((a) => a.en.title.toLowerCase()));
   const existingSlugs = new Set(existingArticles.map((a) => a.slug));
+  const existingUrls = new Set(existingArticles.map((a) => a.sourceUrl).filter(Boolean));
   const candidates = [];
 
   // 1. Concurrent RSS + YouTube fetch
@@ -506,10 +507,16 @@ async function main() {
     if (REFRESH_LIVE && (categoryCounts[cat] || 0) >= MAX_PER_CATEGORY) continue;
 
     const slug = `${slugify(rawItem.title)}-${new Date(rawItem.publishedAt).getUTCFullYear()}`;
-    if (!slug || existingTitles.has(rawItem.title.toLowerCase()) || existingSlugs.has(slug)) continue;
+    if (
+      !slug ||
+      existingTitles.has(rawItem.title.toLowerCase()) ||
+      existingSlugs.has(slug) ||
+      (rawItem.link && existingUrls.has(rawItem.link))
+    ) continue;
 
     existingTitles.add(rawItem.title.toLowerCase());
     existingSlugs.add(slug);
+    if (rawItem.link) existingUrls.add(rawItem.link);
     categoryCounts[cat] = (categoryCounts[cat] || 0) + 1;
     selected.push({ rawItem, slug, cat });
   }
@@ -555,15 +562,14 @@ async function main() {
   }, CONCURRENCY);
 
   const newArticles = processed.filter(Boolean);
-  const finalArticles = REFRESH_LIVE
-    ? (newArticles.length > 0 ? newArticles : JSON.parse(fs.readFileSync(ARTICLES_PATH, 'utf8')))
-    : [...newArticles, ...existingArticles].slice(0, 240);
+  // Strictly append-only merge: never delete or overwrite previously published stories, images, or videos
+  const finalArticles = [...newArticles, ...existingArticles];
 
   if (newArticles.length > 0) {
     fs.writeFileSync(ARTICLES_PATH, JSON.stringify(finalArticles, null, 2), 'utf8');
   }
 
-  console.log(`Fetch complete. Candidates scanned: ${candidates.length}. Live articles stored: ${newArticles.length}. Total archive: ${finalArticles.length}.`);
+  console.log(`Fetch complete. Candidates scanned: ${candidates.length}. Newly appended articles: ${newArticles.length}. Total persistent archive: ${finalArticles.length}.`);
 }
 
 main().catch((err) => {

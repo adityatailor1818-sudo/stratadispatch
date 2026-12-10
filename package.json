@@ -6,6 +6,7 @@
   "scripts": {
     "fetch": "node scripts/fetch-news.mjs",
     "build": "node scripts/build.mjs",
+    "vercel-build": "node scripts/build.mjs && node scripts/health-check.mjs",
     "check": "node scripts/health-check.mjs",
     "syndicate": "node scripts/syndicate-blogger.mjs",
     "preview": "node scripts/preview.mjs",

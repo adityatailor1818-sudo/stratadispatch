@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   SITE_URL,
+  GA_MEASUREMENT_ID,
   BRAND,
   CATEGORIES,
   UI,
@@ -121,6 +122,17 @@ function renderShell({
     return `<a class="cat-link ${active}" href="/${lang}/category/${c.id}/">${escapeHtml(c[lang])}</a>`;
   }).join('');
 
+  const gaSnippet = GA_MEASUREMENT_ID
+    ? `<!-- Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '${escapeHtml(GA_MEASUREMENT_ID)}', { edition: '${lang}', anonymize_ip: true });
+  </script>`
+    : `<!-- GA4 ready: set GA_MEASUREMENT_ID env var or gaMeasurementId in data/site-config.json -->`;
+
   return `<!DOCTYPE html>
 <html lang="${lang}" data-theme="light">
 <head>
@@ -128,6 +140,7 @@ function renderShell({
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="sd-build" content="${BUILD_ID}">
   <title>${escapeHtml(title)}</title>
+  ${gaSnippet}
   <meta name="description" content="${escapeHtml(description)}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="${canonicalUrl}">

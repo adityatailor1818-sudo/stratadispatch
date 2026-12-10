@@ -1,4 +1,25 @@
-export const SITE_URL = process.env.SITE_URL || 'https://stratadispatch.pages.dev';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __templatesDir = path.dirname(fileURLToPath(import.meta.url));
+let siteConfig = { siteUrl: 'https://stratadispatch.vercel.app', gaMeasurementId: '' };
+try {
+  siteConfig = {
+    ...siteConfig,
+    ...JSON.parse(fs.readFileSync(path.resolve(__templatesDir, '..', 'data', 'site-config.json'), 'utf8'))
+  };
+} catch (_) {}
+
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL || '';
+export const SITE_URL = (
+  process.env.SITE_URL ||
+  (vercelHost ? `https://${vercelHost.replace(/^https?:\/\//, '')}` : '') ||
+  siteConfig.siteUrl ||
+  'https://stratadispatch.vercel.app'
+).replace(/\/+$/, '');
+
+export const GA_MEASUREMENT_ID = (process.env.GA_MEASUREMENT_ID || siteConfig.gaMeasurementId || '').trim();
 export const BRAND = {
   name: 'StrataDispatch',
   mark: 'SD',

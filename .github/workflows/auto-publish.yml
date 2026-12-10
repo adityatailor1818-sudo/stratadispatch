@@ -1,67 +1,59 @@
-name: 24/7 Automated News Monitor & Cloudflare Deploy
+name: 15-Min Automated News Fetch & Vercel Publish
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
-  deployments: write
 
 jobs:
-  monitor-build-deploy:
+  fetch-build-publish:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: "22"
 
-      - name: Fetch & AI-Rewrite Live News (Web/RSS, YouTube, X, Facebook)
+      - name: Fetch & Append Live News (RSS, YouTube, X, Facebook — Non-Destructive)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_NEW_PER_RUN: "24"
         run: node scripts/fetch-news.mjs
 
-      - name: Build Bilingual Portal, Sitemaps & RSS
+      - name: Build Full Bilingual Portal, Search Index, Sitemaps & GA4
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.pages.dev' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
+          GA_MEASUREMENT_ID: ${{ secrets.GA_MEASUREMENT_ID || vars.GA_MEASUREMENT_ID }}
         run: node scripts/build.mjs
 
-      - name: Run Self-Healing SEO & Schema Health Check
+      - name: Run Strict SEO, Schema & Link Integrity Check
         run: node scripts/health-check.mjs
 
-      - name: Commit New Articles to Repository
+      - name: Commit Appended News Archive (Triggers Automatic Vercel Deployment)
         run: |
           git config user.name "StrataDispatch Bot"
           git config user.email "bot@stratadispatch.com"
           git add data/articles.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore(news): automated 24/7 news update [skip ci]"
-            git push
+            git commit -m "chore(news): automated 15-min live news archive update"
+            git pull --rebase origin main || true
+            git push origin main
+          else
+            echo "No new stories since last 15-min check."
           fi
 
-      - name: Deploy to Cloudflare Pages
-        if: secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != ''
-        uses: cloudflare/pages-action@v1
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: stratadispatch
-          directory: dist
-          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Optional Blogger API Syndication
-        if: secrets.BLOGGER_BLOG_ID != '' && secrets.BLOGGER_ACCESS_TOKEN != ''
+      - name: Direct Vercel Production Deploy (Optional if VERCEL_TOKEN is configured)
+        if: secrets.VERCEL_TOKEN != '' && secrets.VERCEL_ORG_ID != '' && secrets.VERCEL_PROJECT_ID != ''
         env:
-          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
-          BLOGGER_ACCESS_TOKEN: ${{ secrets.BLOGGER_ACCESS_TOKEN }}
-          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.pages.dev' }}
-        run: node scripts/syndicate-blogger.mjs
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: npx --yes vercel@latest deploy --prod --yes --token="$VERCEL_TOKEN"
