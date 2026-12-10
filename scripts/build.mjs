@@ -17,6 +17,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'data', 'articles.json');
 const DIST = path.join(ROOT, 'dist');
+const BUILD_ID = new Date().toISOString();
 
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
@@ -33,19 +34,44 @@ function getCatLabel(catId, lang) {
   return cat ? cat[lang] : catId.toUpperCase();
 }
 
+function getArticleImage(a) {
+  if (a.image && /^https?:\/\//i.test(a.image)) return a.image;
+  if (a.videoId) return `https://i.ytimg.com/vi/${a.videoId}/hqdefault.jpg`;
+  return '/assets/covers/fallback.svg';
+}
+
 function sortArticlesForEdition(articles, lang) {
   return [...articles].sort((a, b) => {
-    // In Hindi edition, prioritize India-region stories among breaking/recent news
     if (lang === 'hi') {
-      if (a.isBreaking !== b.isBreaking) return a.isBreaking ? -1 : 1;
-      const aIn = a.region === 'IN' ? 1 : 0;
-      const bIn = b.region === 'IN' ? 1 : 0;
-      if (aIn !== bIn && Math.abs(new Date(a.publishedAt) - new Date(b.publishedAt)) < 86400000) {
+      const aIn = a.region === 'IN' || a.category === 'india' ? 1 : 0;
+      const bIn = b.region === 'IN' || b.category === 'india' ? 1 : 0;
+      const diff = Math.abs(new Date(a.publishedAt) - new Date(b.publishedAt));
+      if (aIn !== bIn && diff < 12 * 3600 * 1000) {
         return bIn - aIn;
       }
     }
     return new Date(b.publishedAt) - new Date(a.publishedAt);
   });
+}
+
+function pickSection(pool, usedIds, predicate, count) {
+  const matched = [];
+  for (const a of pool) {
+    if (matched.length >= count) break;
+    if (!usedIds.has(a.id) && predicate(a)) {
+      matched.push(a);
+      usedIds.add(a.id);
+    }
+  }
+  if (matched.length < count) {
+    for (const a of pool) {
+      if (matched.length >= count) break;
+      if (predicate(a) && !matched.some((m) => m.id === a.id)) {
+        matched.push(a);
+      }
+    }
+  }
+  return matched;
 }
 
 function renderShell({
@@ -86,7 +112,7 @@ function renderShell({
     .join('\n  ');
 
   const breakingHtml = breakingArticles
-    .slice(0, 4)
+    .slice(0, 6)
     .map((a) => `<a href="/${lang}/news/${a.slug}/">${escapeHtml(a[lang].title)}</a>`)
     .join('<span aria-hidden="true">·</span>');
 
@@ -100,6 +126,7 @@ function renderShell({
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="sd-build" content="${BUILD_ID}">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -110,7 +137,6 @@ function renderShell({
   <link rel="alternate" type="application/rss+xml" title="${BRAND.name} English RSS" href="${SITE_URL}/rss.xml">
   <link rel="alternate" type="application/rss+xml" title="${BRAND.name} Hindi RSS" href="${SITE_URL}/rss-hi.xml">
 
-  <!-- Open Graph & Twitter Card -->
   <meta property="og:site_name" content="${BRAND.name}">
   <meta property="og:type" content="${ogType}">
   <meta property="og:title" content="${escapeHtml(title)}">
@@ -123,7 +149,6 @@ function renderShell({
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${ogImage}">
 
-  <!-- Google Fonts with Devanagari Unicode Support -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Serif+Devanagari:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -135,6 +160,10 @@ function renderShell({
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <button id="live-refresh-toast" class="live-refresh-toast" type="button">
+    <span class="pulse-dot"></span> ${t.liveToast}
+  </button>
 
   <header class="site-header">
     <div class="container header-row">
@@ -148,6 +177,12 @@ function renderShell({
         <span class="brand-edition">${t.editionBadge}</span>
       </a>
       <div class="header-right">
+        <form class="header-search-form" action="/${lang}/search/" method="get" role="search">
+          <label class="sr-only" for="header-search-input">${t.search}</label>
+          <input id="header-search-input" class="header-search-input" name="q" type="search" autocomplete="off" placeholder="${t.searchPlaceholder}">
+          <button class="header-search-submit" type="submit" aria-label="${t.searchBtn}">→</button>
+          <div id="header-search-dropdown" class="header-search-dropdown"></div>
+        </form>
         <nav class="lang-pill" aria-label="Language Edition">
           <a href="${altEnPath}" data-set-lang="en" class="${lang === 'en' ? 'active' : ''}">EN</a>
           <a href="${altHiPath}" data-set-lang="hi" class="${lang === 'hi' ? 'active' : ''}">हिं</a>
@@ -187,7 +222,7 @@ function renderShell({
       <div>
         <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;">${t.sectionsTitle}</h3>
         <ul class="footer-links">
-          ${CATEGORIES.slice(0, 6).map((c) => `<li><a href="/${lang}/category/${c.id}/">${escapeHtml(c[lang])}</a></li>`).join('')}
+          ${CATEGORIES.slice(0, 7).map((c) => `<li><a href="/${lang}/category/${c.id}/">${escapeHtml(c[lang])}</a></li>`).join('')}
         </ul>
       </div>
       <div>
@@ -199,6 +234,7 @@ function renderShell({
       <div>
         <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;">${t.distributionTitle}</h3>
         <ul class="footer-links">
+          <li><a href="/${lang}/search/">${t.searchPageTitle}</a></li>
           <li><a href="/rss.xml">English RSS Feed</a></li>
           <li><a href="/rss-hi.xml">हिन्दी RSS फ़ीड</a></li>
           <li><a href="/news-sitemap.xml">Google News Sitemap</a></li>
@@ -218,19 +254,19 @@ function renderShell({
     </div>
     <ul style="list-style:none;padding:0;margin:0;display:grid;gap:6px;">
       <li><a class="cat-link" href="/${lang}/">${t.topStories}</a></li>
+      <li><a class="cat-link" href="/${lang}/search/">🔍 ${t.searchPageTitle}</a></li>
       ${CATEGORIES.map((c) => `<li><a class="cat-link" href="/${lang}/category/${c.id}/">${escapeHtml(c[lang])}</a></li>`).join('')}
-      <li style="border-top:1px solid var(--border);margin-top:8px;padding-top:8px;"></li>
-      ${COMPLIANCE_PAGES.map((p) => `<li><a class="cat-link" href="/${lang}/${p.slug}/">${escapeHtml(p[lang].title)}</a></li>`).join('')}
     </ul>
   </aside>
 
-  <!-- Instant Search Modal -->
+  <!-- Instant Search Modal (Mobile & Quick Search) -->
   <div id="search-modal" class="search-modal" role="dialog" aria-modal="true" aria-label="${t.search}">
     <div class="search-panel">
-      <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
-        <input id="search-input" type="search" placeholder="${t.searchPlaceholder}" style="flex:1;min-height:44px;padding:10px 14px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg);color:var(--ink);font-size:15px;">
+      <form action="/${lang}/search/" method="get" style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
+        <input id="search-input" name="q" type="search" autocomplete="off" placeholder="${t.searchPlaceholder}" style="flex:1;min-height:44px;padding:10px 14px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg);color:var(--ink);font-size:15px;">
+        <button class="btn-primary" type="submit">${t.searchBtn}</button>
         <button id="close-search-btn" class="icon-btn" type="button" aria-label="${t.close}">✕</button>
-      </div>
+      </form>
       <div id="search-results"></div>
     </div>
   </div>
@@ -244,12 +280,6 @@ function renderShell({
   <script src="/assets/app.js" defer></script>
 </body>
 </html>`;
-}
-
-function getArticleImage(a) {
-  if (a.image && /^https?:\/\//i.test(a.image)) return a.image;
-  if (a.videoId) return `https://i.ytimg.com/vi/${a.videoId}/hqdefault.jpg`;
-  return '/assets/covers/fallback.svg';
 }
 
 function renderThumbMedia(a, lang, { width = 640, height = 360, priority = false } = {}) {
@@ -282,6 +312,20 @@ function renderFeedCard(a, lang) {
   </article>`;
 }
 
+function renderSectionBand(title, catId, items, lang) {
+  if (!items.length) return '';
+  const t = UI[lang];
+  return `<section class="section-block" aria-label="${escapeHtml(title)}">
+    <div class="section-header">
+      <h2 class="section-title">${escapeHtml(title)}</h2>
+      ${catId ? `<a class="section-more" href="/${lang}/category/${catId}/">${t.readMore} ${escapeHtml(getCatLabel(catId, lang))} →</a>` : ''}
+    </div>
+    <div class="feed-grid">
+      ${items.map((a) => renderFeedCard(a, lang)).join('')}
+    </div>
+  </section>`;
+}
+
 function renderNewsletterBand(lang) {
   const t = UI[lang];
   return `<section class="newsletter-band" aria-label="${t.newsletterTitle}">
@@ -307,10 +351,32 @@ function renderNewsletterBand(lang) {
 function renderHomePage(articles, lang) {
   const t = UI[lang];
   const sorted = sortArticlesForEdition(articles, lang);
+  const used = new Set();
+
   const lead = sorted[0];
-  const secondary = sorted[1];
-  const wireList = sorted.slice(2, 7);
-  const moreStories = sorted.slice(2);
+  const secondary = sorted[1] || sorted[0];
+  if (lead) used.add(lead.id);
+  if (secondary) used.add(secondary.id);
+
+  const wireList = sorted.slice(2, 10);
+  wireList.forEach((a) => used.add(a.id));
+
+  const topDesk = pickSection(sorted, used, () => true, 6);
+  const indiaDesk = pickSection(sorted, used, (a) => a.category === 'india' || a.region === 'IN', 6);
+  const videoDesk = pickSection(sorted, used, (a) => Boolean(a.videoId) || a.category === 'video', 6);
+  const regionDesk = pickSection(
+    sorted,
+    used,
+    (a) => ['africa', 'asia-pacific', 'europe', 'americas', 'developing-nations', 'world'].includes(a.category),
+    6
+  );
+  const bizTechDesk = pickSection(sorted, used, (a) => ['business', 'technology'].includes(a.category), 6);
+  const sciSportDesk = pickSection(sorted, used, (a) => ['science', 'sports', 'entertainment'].includes(a.category), 6);
+  const mostReadList = [...sorted].sort((a, b) => (b.ratingCount || 0) - (a.ratingCount || 0)).slice(0, 10);
+
+  // Continuous archive starts with remaining + full sorted depth
+  const remaining = sorted.filter((a) => !used.has(a.id));
+  const archiveInitial = (remaining.length >= 12 ? remaining : sorted).slice(0, 12);
 
   const webSiteSchema = {
     '@context': 'https://schema.org',
@@ -320,13 +386,15 @@ function renderHomePage(articles, lang) {
     inLanguage: lang,
     potentialAction: {
       '@type': 'SearchAction',
-      target: `${SITE_URL}/${lang}/?q={search_term_string}`,
+      target: `${SITE_URL}/${lang}/search/?q={search_term_string}`,
       'query-input': 'required name=search_term_string'
     }
   };
 
   const leadLoc = lead[lang];
   const secLoc = secondary[lang];
+
+  const regionDesks = ['africa', 'asia-pacific', 'europe', 'americas', 'developing-nations'];
 
   const bodyHtml = `
     <div class="edition-strip">
@@ -385,13 +453,68 @@ function renderHomePage(articles, lang) {
       <span style="font-size:13px;color:var(--ink-muted);">728×90 / 320×100 Responsive Display Slot (Zero Above-The-Fold Intrusion)</span>
     </div>
 
-    <section class="section-block" aria-label="Global & India Feed">
+    ${renderSectionBand(t.topStories, 'world', topDesk, lang)}
+    ${renderSectionBand(getCatLabel('india', lang), 'india', indiaDesk, lang)}
+
+    <section class="video-showcase" aria-label="${t.videoDesk}">
       <div class="section-header">
-        <h2 class="section-title">${t.topStories}</h2>
-        <a class="section-more" href="/${lang}/category/${lang === 'hi' ? 'india' : 'world'}/">${t.readMore} ${escapeHtml(getCatLabel(lang === 'hi' ? 'india' : 'world', lang))} →</a>
+        <h2 class="section-title">▶ ${t.videoDesk}</h2>
+        <a class="section-more" href="/${lang}/category/video/" style="color:#f87171;">${t.readMore} ${escapeHtml(getCatLabel('video', lang))} →</a>
       </div>
       <div class="feed-grid">
-        ${moreStories.map((a) => renderFeedCard(a, lang)).join('')}
+        ${videoDesk.map((a) => renderFeedCard(a, lang)).join('')}
+      </div>
+    </section>
+
+    <section class="section-block" aria-label="${t.regionsDesk}">
+      <div class="split-editorial">
+        <div>
+          <div class="section-header">
+            <h2 class="section-title">${t.regionsDesk}</h2>
+            <a class="section-more" href="/${lang}/category/developing-nations/">${t.readMore} ${escapeHtml(getCatLabel('developing-nations', lang))} →</a>
+          </div>
+          <div class="region-pills">
+            ${regionDesks.map((id) => `<a class="region-pill" href="/${lang}/category/${id}/">${escapeHtml(getCatLabel(id, lang))}</a>`).join('')}
+          </div>
+          <div class="feed-grid">
+            ${regionDesk.map((a) => renderFeedCard(a, lang)).join('')}
+          </div>
+        </div>
+        <aside>
+          <div class="section-header">
+            <h2 class="section-title">${t.mostRead}</h2>
+          </div>
+          <ol class="most-read-list">
+            ${mostReadList.map((a) => `
+              <li>
+                <a href="/${lang}/news/${a.slug}/">
+                  <div>
+                    <h3>${escapeHtml(a[lang].title)}</h3>
+                    <div class="story-meta" style="margin-top:4px;">
+                      <span class="meta-cat">${escapeHtml(getCatLabel(a.category, lang))}</span>
+                    </div>
+                  </div>
+                </a>
+              </li>
+            `).join('')}
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    ${renderSectionBand(t.businessTechDesk, 'business', bizTechDesk, lang)}
+    ${renderSectionBand(t.scienceSportsDesk, 'science', sciSportDesk, lang)}
+
+    <section class="section-block" aria-label="${t.archiveTitle}">
+      <div class="section-header">
+        <h2 class="section-title">${t.archiveTitle}</h2>
+        <a class="section-more" href="/${lang}/search/">🔍 ${t.searchPageTitle} →</a>
+      </div>
+      <div id="archive-feed-grid" class="feed-grid">
+        ${archiveInitial.map((a) => renderFeedCard(a, lang)).join('')}
+      </div>
+      <div style="text-align:center;margin-top:24px;">
+        <button id="load-more-btn" class="btn-primary" type="button" data-offset="12" data-cat="">${t.loadMore}</button>
       </div>
     </section>
 
@@ -404,8 +527,8 @@ function renderHomePage(articles, lang) {
       ? `${BRAND.name} हिन्दी — भारत और दुनिया की ताज़ा, सटीक खबरें 24/7`
       : `${BRAND.name} — 24/7 Global & India Breaking News`,
     description: lang === 'hi'
-      ? 'भारत और दुनिया की ताज़ा खबरें, राजनीति, व्यापार, तकनीक, खेल और विज्ञान—मोबाइल और डेस्कटॉप पर तेज़ व स्पष्ट।'
-      : 'Real-time verified global and Indian breaking news across World, Politics, Business, Tech, Sports, and Science.',
+      ? 'भारत और दुनिया की ताज़ा खबरें, अफ्रीका, एशिया, यूरोप, अमेरिका, व्यापार, तकनीक, खेल और विज्ञान—मोबाइल और डेस्कटॉप पर तेज़ व स्पष्ट।'
+      : 'Real-time verified breaking news covering India, World Regions, Developing Nations, Business, Tech, Science, Sports, and Video Reports.',
     canonicalPath: `/${lang}/`,
     altEnPath: '/en/',
     altHiPath: '/hi/',
@@ -417,8 +540,22 @@ function renderHomePage(articles, lang) {
 
 function renderCategoryPage(articles, cat, lang) {
   const t = UI[lang];
-  const filtered = sortArticlesForEdition(articles, lang).filter((a) => a.category === cat.id);
-  const fallbackList = filtered.length > 0 ? filtered : sortArticlesForEdition(articles, lang).slice(0, 4);
+  const sorted = sortArticlesForEdition(articles, lang);
+
+  let direct = [];
+  if (cat.id === 'video') {
+    direct = sorted.filter((a) => Boolean(a.videoId) || a.category === 'video');
+  } else if (cat.id === 'india') {
+    direct = sorted.filter((a) => a.category === 'india' || a.region === 'IN');
+  } else {
+    direct = sorted.filter((a) => a.category === cat.id);
+  }
+
+  const directIds = new Set(direct.map((a) => a.id));
+  const relatedPool = sorted.filter((a) => !directIds.has(a.id)).slice(0, Math.max(0, 18 - direct.length));
+
+  const lead = direct[0] || relatedPool[0];
+  const restDirect = direct.slice(1);
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -430,40 +567,77 @@ function renderCategoryPage(articles, cat, lang) {
   };
 
   const bodyHtml = `
-    <section class="section-block">
+    <section class="hero-section">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/${lang}/">${t.topStories}</a> <span>/</span> <strong>${escapeHtml(cat[lang])}</strong>
       </nav>
       <div class="section-header">
-        <h1 class="section-title" style="font-size:1.65rem;">${escapeHtml(cat[lang])}</h1>
+        <h1 class="section-title" style="font-size:1.75rem;">${escapeHtml(cat[lang])}</h1>
+      </div>
+      ${lead ? `
+      <div class="hero-grid" style="grid-template-columns:1fr;">
+        <article class="hero-lead story-card" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:center;">
+          ${renderThumbMedia(lead, lang, { width: 1280, height: 720, priority: true })}
+          <div>
+            <h2 class="hero-title" style="margin-top:0;"><a href="/${lang}/news/${lead.slug}/">${escapeHtml(lead[lang].title)}</a></h2>
+            <p class="hero-deck">${escapeHtml(lead[lang].summary)}</p>
+            <div class="story-meta">
+              <span class="meta-cat">${escapeHtml(getCatLabel(lead.category, lang))}</span>
+              <span>·</span>
+              <time data-relative datetime="${lead.publishedAt}">${formatDate(lead.publishedAt, lang)}</time>
+            </div>
+          </div>
+        </article>
+      </div>` : ''}
+    </section>
+
+    ${restDirect.length ? `
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">${t.allStoriesIn} ${escapeHtml(cat[lang])}</h2>
       </div>
       <div class="feed-grid">
-        ${fallbackList.map((a) => renderFeedCard(a, lang)).join('')}
+        ${restDirect.map((a) => renderFeedCard(a, lang)).join('')}
       </div>
-    </section>
+    </section>` : ''}
+
+    ${relatedPool.length ? `
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">${t.moreFromNetwork}</h2>
+      </div>
+      <div id="archive-feed-grid" class="feed-grid">
+        ${relatedPool.map((a) => renderFeedCard(a, lang)).join('')}
+      </div>
+      <div style="text-align:center;margin-top:24px;">
+        <button id="load-more-btn" class="btn-primary" type="button" data-offset="12" data-cat="">${t.loadMore}</button>
+      </div>
+    </section>` : ''}
+
     ${renderNewsletterBand(lang)}
   `;
 
   return renderShell({
     lang,
     title: `${cat[lang]} — ${BRAND.name}`,
-    description: `${cat[lang]} breaking news, verified updates, and analysis on ${BRAND.name}.`,
+    description: `${cat[lang]} breaking news, verified reports, and full archive on ${BRAND.name}.`,
     canonicalPath: `/${lang}/category/${cat.id}/`,
     altEnPath: `/en/category/${cat.id}/`,
     altHiPath: `/hi/category/${cat.id}/`,
     activeCat: cat.id,
     jsonLd: [breadcrumbSchema],
-    breakingArticles: sortArticlesForEdition(articles, lang),
+    breakingArticles: sorted,
     bodyHtml
   });
 }
 
 function renderTagPage(articles, tagInfo, lang) {
   const t = UI[lang];
-  const filtered = sortArticlesForEdition(articles, lang).filter((a) =>
+  const sorted = sortArticlesForEdition(articles, lang);
+  const filtered = sorted.filter((a) =>
     (a.tags || []).some((tg) => slugifyTag(tg) === tagInfo.slug)
   );
-  const list = filtered.length > 0 ? filtered : sortArticlesForEdition(articles, lang).slice(0, 6);
+  const list = filtered.length >= 6 ? filtered : filtered.concat(sorted.filter((a) => !filtered.includes(a)).slice(0, 12 - filtered.length));
 
   const bodyHtml = `
     <section class="section-block">
@@ -487,7 +661,36 @@ function renderTagPage(articles, tagInfo, lang) {
     canonicalPath: `/${lang}/tag/${tagInfo.slug}/`,
     altEnPath: `/en/tag/${tagInfo.slug}/`,
     altHiPath: `/hi/tag/${tagInfo.slug}/`,
-    breakingArticles: sortArticlesForEdition(articles, lang),
+    breakingArticles: sorted,
+    bodyHtml
+  });
+}
+
+function renderSearchPage(articles, lang) {
+  const t = UI[lang];
+  const sorted = sortArticlesForEdition(articles, lang);
+  const bodyHtml = `
+    <section class="section-block">
+      <h1 class="section-title" style="font-size:1.75rem;margin-bottom:16px;">${t.searchPageTitle}</h1>
+      <form action="/${lang}/search/" method="get" style="display:flex;gap:8px;max-width:640px;margin-bottom:14px;">
+        <label class="sr-only" for="search-page-input">${t.search}</label>
+        <input id="search-page-input" name="q" type="search" placeholder="${t.searchPlaceholder}" style="flex:1;min-height:44px;padding:10px 14px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg);color:var(--ink);font-size:15px;">
+        <button class="btn-primary" type="submit">${t.searchBtn}</button>
+      </form>
+      <p id="search-page-count" style="color:var(--ink-muted);font-size:14px;margin:0 0 18px;"></p>
+      <div id="search-page-results" class="feed-grid"></div>
+    </section>
+    ${renderNewsletterBand(lang)}
+  `;
+
+  return renderShell({
+    lang,
+    title: `${t.searchPageTitle} — ${BRAND.name}`,
+    description: `Search global and Indian news stories across all categories on ${BRAND.name}.`,
+    canonicalPath: `/${lang}/search/`,
+    altEnPath: '/en/search/',
+    altHiPath: '/hi/search/',
+    breakingArticles: sorted,
     bodyHtml
   });
 }
@@ -503,7 +706,7 @@ function renderArticlePage(article, allArticles, lang) {
   const related = allArticles
     .filter((a) => a.id !== article.id)
     .sort((a, b) => (a.category === article.category ? -1 : 1))
-    .slice(0, 3);
+    .slice(0, 6);
 
   const newsArticleSchema = {
     '@context': 'https://schema.org',
@@ -599,6 +802,20 @@ function renderArticlePage(article, allArticles, lang) {
         <div class="article-body">
           ${loc.body.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
         </div>
+
+        <section class="factcheck-box" aria-label="${t.factCheckTitle}">
+          <div class="factcheck-badge">✓ ${t.factCheckBadge}</div>
+          <div class="factcheck-grid">
+            <div><strong>${t.platformLabel}:</strong> ${escapeHtml(article.sourcePlatform || 'RSS News Wire')}</div>
+            <div><strong>${t.verifiedAtLabel}:</strong> <time datetime="${article.factCheckedAt || article.updatedAt}">${formatDate(article.factCheckedAt || article.updatedAt, lang)}</time></div>
+            <div style="grid-column:1 / -1;">
+              <strong>${t.proofLabel}:</strong>
+              ${article.sourceUrl
+                ? `<a href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--link);text-decoration:underline;word-break:break-all;">${escapeHtml(article.source)} — ${escapeHtml(article.sourceUrl)} ↗</a>`
+                : escapeHtml(article.source)}
+            </div>
+          </div>
+        </section>
 
         <div class="tag-list" aria-label="Tags">
           ${(article.tags || []).map((tag) => `<a class="tag-chip" href="/${lang}/tag/${slugifyTag(tag)}/">#${escapeHtml(tag)}</a>`).join('')}
@@ -744,17 +961,15 @@ function buildSitemapsAndFeeds(articles) {
   COMPLIANCE_PAGES.forEach((p) => addPair(`/en/${p.slug}/`, `/hi/${p.slug}/`, '0.5', 'monthly'));
   articles.forEach((a) => addPair(`/en/news/${a.slug}/`, `/hi/news/${a.slug}/`, '0.9', 'daily'));
 
-  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+  writeOut('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.join('\n')}
-</urlset>`;
-  writeOut('sitemap.xml', sitemapXml);
+</urlset>`);
 
-  // Google News XML Sitemap (articles within 48h or latest 20 if older)
   const cutoff = Date.now() - 48 * 3600 * 1000;
   const recent = articles.filter((a) => new Date(a.publishedAt).getTime() >= cutoff);
-  const newsSet = recent.length > 0 ? recent : articles.slice(0, 20);
+  const newsSet = recent.length > 0 ? recent : articles.slice(0, 40);
   const newsItems = newsSet.flatMap((a) => ['en', 'hi'].map((lang) => `  <url>
     <loc>${SITE_URL}/${lang}/news/${a.slug}/</loc>
     <news:news>
@@ -767,24 +982,21 @@ ${urls.join('\n')}
     </news:news>
   </url>`)).join('\n');
 
-  const newsSitemap = `<?xml version="1.0" encoding="UTF-8"?>
+  writeOut('news-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 ${newsItems}
-</urlset>`;
-  writeOut('news-sitemap.xml', newsSitemap);
+</urlset>`);
 
-  const robotsTxt = `User-agent: *
+  writeOut('robots.txt', `User-agent: *
 Allow: /
 
 Sitemap: ${SITE_URL}/sitemap.xml
 Sitemap: ${SITE_URL}/news-sitemap.xml
-`;
-  writeOut('robots.txt', robotsTxt);
+`);
 
-  // RSS Feeds
   for (const lang of ['en', 'hi']) {
-    const items = sortArticlesForEdition(articles, lang).slice(0, 20).map((a) => `    <item>
+    const items = sortArticlesForEdition(articles, lang).slice(0, 30).map((a) => `    <item>
       <title>${escapeHtml(a[lang].title)}</title>
       <link>${SITE_URL}/${lang}/news/${a.slug}/</link>
       <guid isPermaLink="true">${SITE_URL}/${lang}/news/${a.slug}/</guid>
@@ -793,7 +1005,7 @@ Sitemap: ${SITE_URL}/news-sitemap.xml
       <category>${escapeHtml(getCatLabel(a.category, lang))}</category>
     </item>`).join('\n');
 
-    const rss = `<?xml version="1.0" encoding="UTF-8"?>
+    writeOut(lang === 'hi' ? 'rss-hi.xml' : 'rss.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${BRAND.name} (${lang.toUpperCase()})</title>
@@ -803,11 +1015,25 @@ Sitemap: ${SITE_URL}/news-sitemap.xml
     <atom:link href="${SITE_URL}/${lang === 'hi' ? 'rss-hi.xml' : 'rss.xml'}" rel="self" type="application/rss+xml"/>
 ${items}
   </channel>
-</rss>`;
-    writeOut(lang === 'hi' ? 'rss-hi.xml' : 'rss.xml', rss);
+</rss>`);
+
+    // Archive JSON for Load More continuous scrolling
+    const archivePayload = sortArticlesForEdition(articles, lang).map((a) => ({
+      url: `/${lang}/news/${a.slug}/`,
+      category: a.category,
+      categoryLabel: getCatLabel(a.category, lang),
+      title: a[lang].title,
+      summary: a[lang].summary,
+      image: getArticleImage(a),
+      hasVideo: Boolean(a.videoId),
+      publishedAt: a.publishedAt,
+      dateLabel: formatDate(a.publishedAt, lang),
+      readMinutes: a.readMinutes
+    }));
+    writeOut(`archive-${lang}.json`, JSON.stringify(archivePayload));
   }
 
-  // Client Search Index
+  // Search Index & Latest Feed Poll Manifest
   const searchIndex = articles.flatMap((a) => ['en', 'hi'].map((lang) => ({
     lang,
     slug: a.slug,
@@ -815,24 +1041,34 @@ ${items}
     title: a[lang].title,
     summary: a[lang].summary,
     categoryLabel: getCatLabel(a.category, lang),
+    region: a.region || 'GLOBAL',
+    image: getArticleImage(a),
+    hasVideo: Boolean(a.videoId),
+    publishedAt: a.publishedAt,
     dateLabel: formatDate(a.publishedAt, lang),
     tags: a.tags || []
   })));
   writeOut('search-index.json', JSON.stringify(searchIndex));
+
+  writeOut('latest.json', JSON.stringify({
+    generatedAt: BUILD_ID,
+    totalArticles: articles.length,
+    headlines: articles.slice(0, 10).map((a) => ({
+      slug: a.slug,
+      en: a.en.title,
+      hi: a.hi.title,
+      publishedAt: a.publishedAt
+    }))
+  }));
 }
 
 function buildStaticAssets() {
   fs.copyFileSync(path.join(ROOT, 'src', 'styles', 'main.css'), path.join(DIST, 'assets', 'main.css'));
   fs.copyFileSync(path.join(ROOT, 'src', 'scripts', 'app.js'), path.join(DIST, 'assets', 'app.js'));
 
-  // Minimal fallback assets only used if an external news image fails to load
   writeOut('assets/covers/og-default.svg', generateSvgFallback('GLOBAL & INDIA NEWS'));
   writeOut('assets/covers/fallback.svg', generateSvgFallback('LIVE REPORT'));
-
-  // AdSense ads.txt placeholder
   writeOut('ads.txt', '# Replace pub-0000000000000000 with your approved Google AdSense Publisher ID\n# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n');
-
-  // Cloudflare Pages Security & Edge Cache Headers
   writeOut('_headers', `/*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
@@ -841,6 +1077,9 @@ function buildStaticAssets() {
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/latest.json
+  Cache-Control: public, max-age=60
 
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
@@ -874,6 +1113,7 @@ function main() {
 
   for (const lang of ['en', 'hi']) {
     writeOut(`${lang}/index.html`, renderHomePage(articles, lang));
+    writeOut(`${lang}/search/index.html`, renderSearchPage(articles, lang));
     for (const cat of CATEGORIES) {
       writeOut(`${lang}/category/${cat.id}/index.html`, renderCategoryPage(articles, cat, lang));
     }
@@ -889,7 +1129,7 @@ function main() {
   }
 
   buildSitemapsAndFeeds(articles);
-  console.log(`Built StrataDispatch into ${DIST} (${articles.length} bilingual articles, 2 editions, ${CATEGORIES.length} categories, ${tags.length} tags, sitemaps & RSS).`);
+  console.log(`Built StrataDispatch into ${DIST} (${articles.length} bilingual articles, 2 editions, ${CATEGORIES.length} categories, ${tags.length} tags, search & live archives).`);
 }
 
 main();

@@ -3,7 +3,17 @@
     {
       "id": "bbc-world",
       "name": "BBC World News",
+      "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "category": "world",
+      "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "aljazeera-all",
+      "name": "Al Jazeera Global",
+      "platform": "RSS News Wire",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "category": "world",
       "region": "GLOBAL",
       "enabled": true
@@ -11,6 +21,7 @@
     {
       "id": "bbc-india",
       "name": "BBC India",
+      "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
       "category": "india",
       "region": "IN",
@@ -19,30 +30,88 @@
     {
       "id": "the-hindu-national",
       "name": "The Hindu National",
+      "platform": "RSS News Wire",
       "url": "https://www.thehindu.com/news/national/feeder/default.rss",
       "category": "india",
       "region": "IN",
       "enabled": true
     },
     {
-      "id": "bbc-politics",
-      "name": "BBC UK & Global Politics",
-      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
-      "category": "politics",
-      "region": "GLOBAL",
+      "id": "the-hindu-cities",
+      "name": "The Hindu Cities",
+      "platform": "RSS News Wire",
+      "url": "https://www.thehindu.com/news/cities/feeder/default.rss",
+      "category": "india",
+      "region": "IN",
       "enabled": true
     },
     {
-      "id": "the-hindu-cities",
-      "name": "The Hindu Cities & Local",
-      "url": "https://www.thehindu.com/news/cities/feeder/default.rss",
-      "category": "local",
-      "region": "IN",
+      "id": "bbc-africa",
+      "name": "BBC Africa",
+      "platform": "RSS News Wire",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "category": "africa",
+      "region": "AFRICA",
+      "enabled": true
+    },
+    {
+      "id": "bbc-asia",
+      "name": "BBC Asia-Pacific",
+      "platform": "RSS News Wire",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "category": "asia-pacific",
+      "region": "APAC",
+      "enabled": true
+    },
+    {
+      "id": "bbc-europe",
+      "name": "BBC Europe",
+      "platform": "RSS News Wire",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "category": "europe",
+      "region": "EUROPE",
+      "enabled": true
+    },
+    {
+      "id": "bbc-americas-us",
+      "name": "BBC US & Canada",
+      "platform": "RSS News Wire",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "category": "americas",
+      "region": "US",
+      "enabled": true
+    },
+    {
+      "id": "bbc-latin-america",
+      "name": "BBC Latin America",
+      "platform": "RSS News Wire",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "category": "americas",
+      "region": "AMERICAS",
+      "enabled": true
+    },
+    {
+      "id": "un-news-global",
+      "name": "UN News Global & Developing Nations",
+      "platform": "Official UN Dispatch",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "category": "developing-nations",
+      "region": "DEVELOPING",
+      "enabled": true
+    },
+    {
+      "id": "global-voices",
+      "name": "Global Voices Developing Regions",
+      "platform": "RSS News Wire",
+      "url": "https://globalvoices.org/feed/",
+      "category": "developing-nations",
+      "region": "DEVELOPING",
       "enabled": true
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
+      "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "category": "business",
       "region": "GLOBAL",
@@ -51,6 +120,7 @@
     {
       "id": "livemint-economy",
       "name": "LiveMint Economy",
+      "platform": "RSS News Wire",
       "url": "https://www.livemint.com/rss/economy",
       "category": "business",
       "region": "IN",
@@ -59,6 +129,7 @@
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
+      "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "category": "technology",
       "region": "GLOBAL",
@@ -67,6 +138,7 @@
     {
       "id": "bbc-science",
       "name": "BBC Science & Environment",
+      "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "category": "science",
       "region": "GLOBAL",
@@ -75,6 +147,7 @@
     {
       "id": "nasa-breaking",
       "name": "NASA Breaking News",
+      "platform": "Official Agency Wire",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "category": "science",
       "region": "US",
@@ -83,6 +156,7 @@
     {
       "id": "bbc-sport",
       "name": "BBC Sport",
+      "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "category": "sports",
       "region": "GLOBAL",
@@ -91,6 +165,7 @@
     {
       "id": "bbc-entertainment",
       "name": "BBC Entertainment & Arts",
+      "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
       "category": "entertainment",
       "region": "GLOBAL",
@@ -100,54 +175,118 @@
   "youtubeChannels": [
     {
       "id": "yt-bbc-news",
-      "name": "BBC News YouTube",
+      "name": "BBC News Video",
+      "platform": "YouTube Official Channel",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16niRr50-MSBwiO3YDb3RA",
-      "category": "world",
+      "category": "video",
       "region": "GLOBAL",
-      "enabled": true
-    },
-    {
-      "id": "yt-dd-india",
-      "name": "DD India News",
-      "channelId": "UCGDQNwyBAFVoWM2bN0V7mRw",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGDQNwyBAFVoWM2bN0V7mRw",
-      "category": "india",
-      "region": "IN",
       "enabled": true
     },
     {
       "id": "yt-dw-news",
-      "name": "DW News YouTube",
+      "name": "DW News Video",
+      "platform": "YouTube Official Channel",
       "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCknLrEdhRCp1aegoMqRaCZg",
-      "category": "world",
+      "category": "video",
+      "region": "EUROPE",
+      "enabled": true
+    },
+    {
+      "id": "yt-aljazeera",
+      "name": "Al Jazeera English Video",
+      "platform": "YouTube Official Channel",
+      "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "category": "video",
       "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "yt-france24",
+      "name": "FRANCE 24 English Video",
+      "platform": "YouTube Official Channel",
+      "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "category": "video",
+      "region": "AFRICA",
+      "enabled": true
+    },
+    {
+      "id": "yt-dd-india",
+      "name": "DD India News Video",
+      "platform": "YouTube Official Channel",
+      "channelId": "UCGDQNwyBAFVoWM2bN0V7mRw",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGDQNwyBAFVoWM2bN0V7mRw",
+      "category": "video",
+      "region": "IN",
       "enabled": true
     }
   ],
-  "xAccounts": [
+  "socialFeeds": [
     {
       "id": "x-pib-india",
       "handle": "PIB_India",
-      "name": "PIB India Official",
+      "name": "PIB India (X / Social)",
+      "platform": "X / Twitter Public Feed",
       "category": "india",
       "region": "IN",
       "mirrors": [
         "https://nitter.net/PIB_India/rss",
-        "https://nitter.privacydev.net/PIB_India/rss"
+        "https://nitter.privacydev.net/PIB_India/rss",
+        "https://rsshub.app/twitter/user/PIB_India"
       ],
       "enabled": true
     },
     {
-      "id": "x-isro",
-      "handle": "isro",
-      "name": "ISRO Space Updates",
-      "category": "science",
-      "region": "IN",
+      "id": "x-reuters",
+      "handle": "Reuters",
+      "name": "Reuters Wire (X / Social)",
+      "platform": "X / Twitter Public Feed",
+      "category": "world",
+      "region": "GLOBAL",
       "mirrors": [
-        "https://nitter.net/isro/rss",
-        "https://nitter.privacydev.net/isro/rss"
+        "https://nitter.net/Reuters/rss",
+        "https://nitter.privacydev.net/Reuters/rss",
+        "https://rsshub.app/twitter/user/Reuters"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "x-un",
+      "handle": "UN",
+      "name": "United Nations (X / Social)",
+      "platform": "X / Twitter Public Feed",
+      "category": "developing-nations",
+      "region": "DEVELOPING",
+      "mirrors": [
+        "https://nitter.net/UN/rss",
+        "https://rsshub.app/twitter/user/UN"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "fb-unnews",
+      "handle": "UNNewsCentre",
+      "name": "UN News (Facebook Public Bridge)",
+      "platform": "Facebook Public Page Bridge",
+      "category": "developing-nations",
+      "region": "DEVELOPING",
+      "mirrors": [
+        "https://rsshub.app/facebook/page/UNNewsCentre"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "fb-bbcnews",
+      "handle": "bbcnews",
+      "name": "BBC News (Facebook Public Bridge)",
+      "platform": "Facebook Public Page Bridge",
+      "category": "world",
+      "region": "GLOBAL",
+      "mirrors": [
+        "https://rsshub.app/facebook/page/bbcnews"
       ],
       "enabled": true
     }

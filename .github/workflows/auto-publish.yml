@@ -24,10 +24,10 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Fetch & AI-Rewrite Live News (Web/RSS, YouTube, X)
+      - name: Fetch & AI-Rewrite Live News (Web/RSS, YouTube, X, Facebook)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX_NEW_PER_RUN: "3"
+          MAX_NEW_PER_RUN: "24"
         run: node scripts/fetch-news.mjs
 
       - name: Build Bilingual Portal, Sitemaps & RSS
