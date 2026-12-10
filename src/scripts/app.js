@@ -2,6 +2,30 @@
   const html = document.documentElement;
   const lang = html.getAttribute('lang') || 'en';
 
+  // Live Relative Timestamps ("Just now", "15 mins ago", "2 hrs ago")
+  const formatRelativeTime = (iso) => {
+    const ts = new Date(iso).getTime();
+    if (Number.isNaN(ts)) return '';
+    const diffSec = Math.max(0, Math.floor((Date.now() - ts) / 1000));
+    if (diffSec < 60) return lang === 'hi' ? 'अभी' : 'Just now';
+    const mins = Math.floor(diffSec / 60);
+    if (mins < 60) return lang === 'hi' ? `${mins} मिनट पहले` : `${mins} min${mins === 1 ? '' : 's'} ago`;
+    const hrs = Math.floor(mins / 60);
+    if (hrs < 24) return lang === 'hi' ? `${hrs} घंटे पहले` : `${hrs} hr${hrs === 1 ? '' : 's'} ago`;
+    const days = Math.floor(hrs / 24);
+    if (days < 7) return lang === 'hi' ? `${days} दिन पहले` : `${days} day${days === 1 ? '' : 's'} ago`;
+    return '';
+  };
+
+  document.querySelectorAll('time[data-relative]').forEach((el) => {
+    const iso = el.getAttribute('datetime');
+    const rel = formatRelativeTime(iso);
+    if (rel) {
+      el.setAttribute('title', el.textContent.trim());
+      el.textContent = rel;
+    }
+  });
+
   // Theme Toggle
   const themeBtn = document.getElementById('theme-toggle');
   const applyTheme = (theme) => {

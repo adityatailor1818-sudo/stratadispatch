@@ -9,7 +9,8 @@ import {
   COMPLIANCE_PAGES,
   escapeHtml,
   formatDate,
-  generateSvgCover
+  slugifyTag,
+  generateSvgFallback
 } from './templates.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -245,22 +246,35 @@ function renderShell({
 </html>`;
 }
 
+function getArticleImage(a) {
+  if (a.image && /^https?:\/\//i.test(a.image)) return a.image;
+  if (a.videoId) return `https://i.ytimg.com/vi/${a.videoId}/hqdefault.jpg`;
+  return '/assets/covers/fallback.svg';
+}
+
+function renderThumbMedia(a, lang, { width = 640, height = 360, priority = false } = {}) {
+  const coverUrl = getArticleImage(a);
+  const title = escapeHtml(a[lang].title);
+  const videoBadge = a.videoId ? `<span class="video-badge">▶ ${lang === 'hi' ? 'वीडियो' : 'VIDEO'}</span>` : '';
+  return `<a class="thumb-16x9" href="/${lang}/news/${a.slug}/">
+    <img src="${escapeHtml(coverUrl)}" alt="${title}" loading="${priority ? 'eager' : 'lazy'}" ${priority ? 'fetchpriority="high"' : ''} referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/covers/fallback.svg'" width="${width}" height="${height}">
+    ${videoBadge}
+  </a>`;
+}
+
 function renderFeedCard(a, lang) {
   const t = UI[lang];
   const loc = a[lang];
   const catLabel = getCatLabel(a.category, lang);
-  const coverUrl = a.image || `/assets/covers/${a.id}.svg`;
   return `<article class="feed-card story-card">
-    <a class="thumb-16x9" href="/${lang}/news/${a.slug}/">
-      <img src="${coverUrl}" alt="${escapeHtml(loc.title)}" loading="lazy" width="640" height="360">
-    </a>
+    ${renderThumbMedia(a, lang)}
     <div>
       <h3><a href="/${lang}/news/${a.slug}/">${escapeHtml(loc.title)}</a></h3>
       <p class="feed-summary">${escapeHtml(loc.summary)}</p>
       <div class="story-meta">
         <span class="meta-cat">${escapeHtml(catLabel)}</span>
         <span>·</span>
-        <time datetime="${a.publishedAt}">${formatDate(a.publishedAt, lang)}</time>
+        <time data-relative datetime="${a.publishedAt}">${formatDate(a.publishedAt, lang)}</time>
         <span>·</span>
         <span>${a.readMinutes} ${t.minRead}</span>
       </div>
@@ -323,9 +337,7 @@ function renderHomePage(articles, lang) {
     <section class="hero-section" aria-label="${t.topStories}">
       <div class="hero-grid">
         <article class="hero-lead story-card">
-          <a class="thumb-16x9" href="/${lang}/news/${lead.slug}/">
-            <img src="${lead.image || `/assets/covers/${lead.id}.svg`}" alt="${escapeHtml(leadLoc.title)}" width="1280" height="720" fetchpriority="high">
-          </a>
+          ${renderThumbMedia(lead, lang, { width: 1280, height: 720, priority: true })}
           <h1 class="hero-title"><a href="/${lang}/news/${lead.slug}/">${escapeHtml(leadLoc.title)}</a></h1>
           <p class="hero-deck">${escapeHtml(leadLoc.summary)}</p>
           <div class="takeaways-mini">
@@ -337,20 +349,18 @@ function renderHomePage(articles, lang) {
             <span>·</span>
             <span>${escapeHtml(lead.author.name)}</span>
             <span>·</span>
-            <time datetime="${lead.publishedAt}">${formatDate(lead.publishedAt, lang)}</time>
+            <time data-relative datetime="${lead.publishedAt}">${formatDate(lead.publishedAt, lang)}</time>
           </div>
         </article>
 
         <article class="story-card">
-          <a class="thumb-16x9" href="/${lang}/news/${secondary.slug}/">
-            <img src="${secondary.image || `/assets/covers/${secondary.id}.svg`}" alt="${escapeHtml(secLoc.title)}" width="640" height="360">
-          </a>
+          ${renderThumbMedia(secondary, lang)}
           <h2 class="hero-secondary-title"><a href="/${lang}/news/${secondary.slug}/">${escapeHtml(secLoc.title)}</a></h2>
           <p class="hero-secondary-deck">${escapeHtml(secLoc.summary)}</p>
           <div class="story-meta">
             <span class="meta-cat">${escapeHtml(getCatLabel(secondary.category, lang))}</span>
             <span>·</span>
-            <time datetime="${secondary.publishedAt}">${formatDate(secondary.publishedAt, lang)}</time>
+            <time data-relative datetime="${secondary.publishedAt}">${formatDate(secondary.publishedAt, lang)}</time>
           </div>
         </article>
 
@@ -361,7 +371,7 @@ function renderHomePage(articles, lang) {
               <div class="story-meta" style="margin-bottom:4px;">
                 <span class="meta-cat">${escapeHtml(getCatLabel(a.category, lang))}</span>
                 <span>·</span>
-                <time datetime="${a.publishedAt}">${formatDate(a.publishedAt, lang)}</time>
+                <time data-relative datetime="${a.publishedAt}">${formatDate(a.publishedAt, lang)}</time>
               </div>
               <h3>${escapeHtml(a[lang].title)}</h3>
             </a>
@@ -448,11 +458,45 @@ function renderCategoryPage(articles, cat, lang) {
   });
 }
 
+function renderTagPage(articles, tagInfo, lang) {
+  const t = UI[lang];
+  const filtered = sortArticlesForEdition(articles, lang).filter((a) =>
+    (a.tags || []).some((tg) => slugifyTag(tg) === tagInfo.slug)
+  );
+  const list = filtered.length > 0 ? filtered : sortArticlesForEdition(articles, lang).slice(0, 6);
+
+  const bodyHtml = `
+    <section class="section-block">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/${lang}/">${t.topStories}</a> <span>/</span> <strong>#${escapeHtml(tagInfo.label)}</strong>
+      </nav>
+      <div class="section-header">
+        <h1 class="section-title" style="font-size:1.65rem;">#${escapeHtml(tagInfo.label)}</h1>
+      </div>
+      <div class="feed-grid">
+        ${list.map((a) => renderFeedCard(a, lang)).join('')}
+      </div>
+    </section>
+    ${renderNewsletterBand(lang)}
+  `;
+
+  return renderShell({
+    lang,
+    title: `#${tagInfo.label} — ${BRAND.name}`,
+    description: `Latest news and updates tagged #${tagInfo.label} on ${BRAND.name}.`,
+    canonicalPath: `/${lang}/tag/${tagInfo.slug}/`,
+    altEnPath: `/en/tag/${tagInfo.slug}/`,
+    altHiPath: `/hi/tag/${tagInfo.slug}/`,
+    breakingArticles: sortArticlesForEdition(articles, lang),
+    bodyHtml
+  });
+}
+
 function renderArticlePage(article, allArticles, lang) {
   const t = UI[lang];
   const loc = article[lang];
   const catLabel = getCatLabel(article.category, lang);
-  const coverUrl = article.image || `/assets/covers/${article.id}.svg`;
+  const coverUrl = getArticleImage(article);
   const absCover = coverUrl.startsWith('http') ? coverUrl : `${SITE_URL}${coverUrl}`;
   const articleUrl = `${SITE_URL}/${lang}/news/${article.slug}/`;
 
@@ -520,8 +564,8 @@ function renderArticlePage(article, allArticles, lang) {
             <span style="color:var(--ink-muted);">${escapeHtml(lang === 'hi' ? article.author.roleHi : article.author.roleEn)}</span>
           </div>
           <div style="color:var(--ink-muted);">
-            <span>${t.published}: <time datetime="${article.publishedAt}">${formatDate(article.publishedAt, lang)}</time></span>
-            <span> · ${t.updated}: <time datetime="${article.updatedAt}">${formatDate(article.updatedAt, lang)}</time></span>
+            <span>${t.published}: <time data-relative datetime="${article.publishedAt}">${formatDate(article.publishedAt, lang)}</time></span>
+            <span> · ${t.updated}: <time data-relative datetime="${article.updatedAt}">${formatDate(article.updatedAt, lang)}</time></span>
             <span> · ${article.readMinutes} ${t.minRead}</span>
           </div>
         </div>
@@ -534,10 +578,15 @@ function renderArticlePage(article, allArticles, lang) {
         </div>
 
         <figure style="margin:0 0 20px;">
-          <div class="thumb-16x9">
-            <img src="${coverUrl}" alt="${escapeHtml(loc.title)}" width="1280" height="720" fetchpriority="high">
-          </div>
-          <figcaption style="font-size:12.5px;color:var(--ink-muted);margin-top:6px;">${t.source}: ${escapeHtml(article.source)}</figcaption>
+          ${article.videoId
+            ? `<div class="video-embed-wrap"><iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(article.videoId)}?rel=0" title="${escapeHtml(loc.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`
+            : `<div class="thumb-16x9"><img src="${escapeHtml(coverUrl)}" alt="${escapeHtml(loc.title)}" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/covers/fallback.svg'"></div>`
+          }
+          <figcaption style="font-size:12.5px;color:var(--ink-muted);margin-top:6px;">
+            ${t.source}: ${article.sourceUrl
+              ? `<a href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:var(--link);">${escapeHtml(article.source)} ↗</a>`
+              : escapeHtml(article.source)}
+          </figcaption>
         </figure>
 
         <section class="takeaways-box" aria-label="${t.keyTakeaways}">
@@ -552,7 +601,7 @@ function renderArticlePage(article, allArticles, lang) {
         </div>
 
         <div class="tag-list" aria-label="Tags">
-          ${article.tags.map((tag) => `<span class="tag-chip">#${escapeHtml(tag)}</span>`).join('')}
+          ${(article.tags || []).map((tag) => `<a class="tag-chip" href="/${lang}/tag/${slugifyTag(tag)}/">#${escapeHtml(tag)}</a>`).join('')}
         </div>
 
         <div class="ad-slot" aria-label="Advertisement">
@@ -587,7 +636,7 @@ function renderArticlePage(article, allArticles, lang) {
               <div class="story-meta" style="margin-bottom:4px;">
                 <span class="meta-cat">${escapeHtml(getCatLabel(r.category, lang))}</span>
                 <span>·</span>
-                <time datetime="${r.publishedAt}">${formatDate(r.publishedAt, lang)}</time>
+                <time data-relative datetime="${r.publishedAt}">${formatDate(r.publishedAt, lang)}</time>
               </div>
               <h3>${escapeHtml(r[lang].title)}</h3>
             </a>
@@ -772,20 +821,13 @@ ${items}
   writeOut('search-index.json', JSON.stringify(searchIndex));
 }
 
-function buildStaticAssets(articles) {
+function buildStaticAssets() {
   fs.copyFileSync(path.join(ROOT, 'src', 'styles', 'main.css'), path.join(DIST, 'assets', 'main.css'));
   fs.copyFileSync(path.join(ROOT, 'src', 'scripts', 'app.js'), path.join(DIST, 'assets', 'app.js'));
 
-  // Default OG cover + per-article zero-latency SVG cover art
-  writeOut('assets/covers/og-default.svg', generateSvgCover({
-    id: 'default',
-    category: 'world',
-    en: { title: 'StrataDispatch Verified Global and India Breaking News' }
-  }));
-
-  for (const a of articles) {
-    writeOut(`assets/covers/${a.id}.svg`, generateSvgCover(a));
-  }
+  // Minimal fallback assets only used if an external news image fails to load
+  writeOut('assets/covers/og-default.svg', generateSvgFallback('GLOBAL & INDIA NEWS'));
+  writeOut('assets/covers/fallback.svg', generateSvgFallback('LIVE REPORT'));
 
   // AdSense ads.txt placeholder
   writeOut('ads.txt', '# Replace pub-0000000000000000 with your approved Google AdSense Publisher ID\n# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n');
@@ -810,18 +852,33 @@ function buildStaticAssets(articles) {
 `);
 }
 
+function collectAllTags(articles) {
+  const map = new Map();
+  for (const a of articles) {
+    for (const tg of a.tags || []) {
+      const slug = slugifyTag(tg);
+      if (!map.has(slug)) map.set(slug, { slug, label: tg });
+    }
+  }
+  return [...map.values()];
+}
+
 function main() {
   const articles = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
+  const tags = collectAllTags(articles);
   fs.rmSync(DIST, { recursive: true, force: true });
   ensureDir(path.join(DIST, 'assets', 'covers'));
 
-  buildStaticAssets(articles);
+  buildStaticAssets();
   writeOut('index.html', buildRootGeoRedirect());
 
   for (const lang of ['en', 'hi']) {
     writeOut(`${lang}/index.html`, renderHomePage(articles, lang));
     for (const cat of CATEGORIES) {
       writeOut(`${lang}/category/${cat.id}/index.html`, renderCategoryPage(articles, cat, lang));
+    }
+    for (const tagInfo of tags) {
+      writeOut(`${lang}/tag/${tagInfo.slug}/index.html`, renderTagPage(articles, tagInfo, lang));
     }
     for (const article of articles) {
       writeOut(`${lang}/news/${article.slug}/index.html`, renderArticlePage(article, articles, lang));
@@ -832,7 +889,7 @@ function main() {
   }
 
   buildSitemapsAndFeeds(articles);
-  console.log(`Built StrataDispatch into ${DIST} (${articles.length} bilingual articles, 2 editions, ${CATEGORIES.length} categories, sitemaps & RSS).`);
+  console.log(`Built StrataDispatch into ${DIST} (${articles.length} bilingual articles, 2 editions, ${CATEGORIES.length} categories, ${tags.length} tags, sitemaps & RSS).`);
 }
 
 main();

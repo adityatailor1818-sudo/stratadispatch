@@ -445,6 +445,41 @@ textarea:focus-visible {
   transition: transform 0.3s ease;
 }
 
+.video-badge {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.86);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.video-embed-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #000000;
+}
+
+.video-embed-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .story-card:hover .thumb-16x9 img {
   transform: scale(1.02);
 }
@@ -850,12 +885,19 @@ html[lang="hi"] .article-body {
 }
 
 .tag-chip {
+  display: inline-block;
   padding: 6px 12px;
   border-radius: 999px;
   background: var(--bg-muted);
   font-size: 13px;
   font-weight: 600;
   color: var(--ink-secondary);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tag-chip:hover {
+  background: var(--accent);
+  color: #ffffff;
 }
 
 /* 5-Star Interactive Reader Rating Widget */

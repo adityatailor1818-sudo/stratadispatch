@@ -25,7 +25,31 @@
       "enabled": true
     },
     {
-      "id": "livemint-business",
+      "id": "bbc-politics",
+      "name": "BBC UK & Global Politics",
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+      "category": "politics",
+      "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "the-hindu-cities",
+      "name": "The Hindu Cities & Local",
+      "url": "https://www.thehindu.com/news/cities/feeder/default.rss",
+      "category": "local",
+      "region": "IN",
+      "enabled": true
+    },
+    {
+      "id": "bbc-business",
+      "name": "BBC Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "category": "business",
+      "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "livemint-economy",
       "name": "LiveMint Economy",
       "url": "https://www.livemint.com/rss/economy",
       "category": "business",
@@ -37,6 +61,14 @@
       "name": "BBC Technology",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "category": "technology",
+      "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "bbc-science",
+      "name": "BBC Science & Environment",
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "category": "science",
       "region": "GLOBAL",
       "enabled": true
     },
@@ -55,18 +87,17 @@
       "category": "sports",
       "region": "GLOBAL",
       "enabled": true
+    },
+    {
+      "id": "bbc-entertainment",
+      "name": "BBC Entertainment & Arts",
+      "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+      "category": "entertainment",
+      "region": "GLOBAL",
+      "enabled": true
     }
   ],
   "youtubeChannels": [
-    {
-      "id": "yt-dd-india",
-      "name": "DD India News",
-      "channelId": "UCGDQNwyBAFVoWM2bN0V7mRw",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGDQNwyBAFVoWM2bN0V7mRw",
-      "category": "india",
-      "region": "IN",
-      "enabled": true
-    },
     {
       "id": "yt-bbc-news",
       "name": "BBC News YouTube",
@@ -74,6 +105,15 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16niRr50-MSBwiO3YDb3RA",
       "category": "world",
       "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "yt-dd-india",
+      "name": "DD India News",
+      "channelId": "UCGDQNwyBAFVoWM2bN0V7mRw",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGDQNwyBAFVoWM2bN0V7mRw",
+      "category": "india",
+      "region": "IN",
       "enabled": true
     },
     {

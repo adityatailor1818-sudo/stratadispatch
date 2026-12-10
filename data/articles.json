@@ -1,437 +1,1333 @@
 [
   {
-    "id": "india-digital-public-infra-global-corridor-2026",
-    "slug": "india-digital-public-infrastructure-global-corridor-2026",
-    "category": "india",
-    "region": "IN",
-    "isBreaking": true,
-    "isFeatured": true,
-    "publishedAt": "2026-12-10T15:30:00Z",
-    "updatedAt": "2026-12-10T16:15:00Z",
-    "author": {
-      "name": "Aarav Deshmukh",
-      "roleEn": "Senior National Affairs Correspondent",
-      "roleHi": "वरिष्ठ राष्ट्रीय संवाददाता"
-    },
-    "source": "StrataDispatch Wire / Ministry Briefings",
-    "readMinutes": 4,
-    "ratingValue": 4.8,
-    "ratingCount": 142,
-    "tags": ["Digital India", "UPI", "Global Trade", "Infrastructure"],
-    "en": {
-      "title": "India Expands Cross-Border Digital Payment Corridors Across 14 Partner Nations",
-      "summary": "New bilateral settlement agreements connect instant mobile payment rails across Asia, the Middle East, and Europe, cutting remittance fees for millions.",
-      "takeaways": [
-        "Fourteen nations now support real-time QR and mobile remittance settlement through India's interoperable payment rails.",
-        "Cross-border transaction settlement times drop from 48 hours to under 12 seconds with transparent exchange spreads.",
-        "Small exporters and overseas workers gain lower transfer costs ahead of the 2027 fiscal cycle."
-      ],
-      "body": [
-        "NEW DELHI — Financial regulators and central clearing networks finalized a sweeping expansion of India's cross-border digital payment corridors on Thursday, linking instant mobile settlement systems with fourteen partner economies across Asia, the Gulf, and Europe.",
-        "Officials briefed reporters that the upgraded interoperability gateway allows travelers, small businesses, and diaspora families to send and receive verified payments directly between domestic banking apps without relying on costly intermediary correspondent banks.",
-        "Economists tracking digital public infrastructure say the shift could reduce average remittance fees by nearly half for corridor users while giving micro-exporters instant settlement liquidity. Commercial banks in Mumbai, Bengaluru, and Singapore have begun rolling out unified merchant QR acceptance for retail travelers.",
-        "Cybersecurity auditors attached to the clearing authority confirmed that every cross-border node uses hardware-backed tokenization and real-time fraud scoring to meet both Indian DPDP data protection norms and partner-country compliance standards."
-      ]
-    },
-    "hi": {
-      "title": "भारत ने 14 साझेदार देशों के साथ क्रॉस-बॉर्डर डिजिटल पेमेंट कॉरिडोर का विस्तार किया",
-      "summary": "एशिया, मध्य पूर्व और यूरोप में नए द्विपक्षीय समझौतों से तुरंत मोबाइल भुगतान जुड़ेंगे, जिससे करोड़ों लोगों के लिए रेमिटेंस शुल्क घटेगा।",
-      "takeaways": [
-        "भारत के इंटरऑपरेबल भुगतान नेटवर्क के ज़रिए अब 14 देशों में रीयल-टाइम क्यूआर और मोबाइल सेटलमेंट की सुविधा मिलेगी।",
-        "सीमा-पार लेनदेन का समय 48 घंटे से घटकर 12 सेकंड से कम रह गया है और विनिमय दरें पारदर्शी होंगी।",
-        "2027 के वित्तीय सत्र से पहले छोटे निर्यातकों और प्रवासी भारतीयों को कम ट्रांसफर लागत का सीधा लाभ मिलेगा।"
-      ],
-      "body": [
-        "नई दिल्ली — वित्तीय नियामकों और केंद्रीय क्लियरिंग नेटवर्क ने गुरुवार को भारत के क्रॉस-बॉर्डर डिजिटल पेमेंट कॉरिडोर के बड़े विस्तार को अंतिम रूप दिया, जिससे एशिया, खाड़ी देशों और यूरोप की 14 साझेदार अर्थव्यवस्थाओं के साथ तुरंत मोबाइल भुगतान प्रणाली जुड़ गई है।",
-        "अधिकारियों ने बताया कि इस अपग्रेडेड इंटरऑपरेबिलिटी गेटवे से यात्री, छोटे कारोबारी और प्रवासी परिवार महंगे मध्यस्थ बैंकों के बिना सीधे अपने घरेलू बैंकिंग ऐप के ज़रिए सुरक्षित भुगतान भेज और प्राप्त कर सकेंगे।",
-        "डिजिटल पब्लिक इंफ्रास्ट्रक्चर पर नज़र रखने वाले अर्थशास्त्रियों के अनुसार, इस कदम से औसत रेमिटेंस शुल्क लगभग आधा हो सकता है और छोटे निर्यातकों को तुरंत नकदी उपलब्ध होगी। मुंबई, बेंगलुरु और सिंगापुर के प्रमुख बैंकों ने खुदरा यात्रियों के लिए एकीकृत मर्चेंट क्यूआर सेवा शुरू कर दी है।",
-        "क्लियरिंग प्राधिकरण के साइबर सुरक्षा विशेषज्ञों ने पुष्टि की है कि हर अंतरराष्ट्रीय नोड भारतीय डीपीडीपी डेटा सुरक्षा मानकों और साझेदार देशों के नियमों के अनुरूप रीयल-टाइम टोकनाइजेशन का उपयोग करता है।"
-      ]
-    }
-  },
-  {
-    "id": "global-grid-clean-battery-storage-milestone-2026",
-    "slug": "global-grid-clean-battery-storage-milestone-2026",
+    "id": "new-york-city-mayor-mamdani-apologised-for-response-to-subway-attack-2026",
+    "slug": "new-york-city-mayor-mamdani-apologised-for-response-to-subway-attack-2026",
     "category": "world",
     "region": "GLOBAL",
     "isBreaking": true,
     "isFeatured": true,
-    "publishedAt": "2026-12-10T14:45:00Z",
-    "updatedAt": "2026-12-10T15:50:00Z",
+    "publishedAt": "2026-12-10T17:31:39.000Z",
+    "updatedAt": "2026-12-10T17:37:34.841Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg",
     "author": {
-      "name": "Elena Vance",
-      "roleEn": "Global Energy & Climate Editor",
-      "roleHi": "वैश्विक ऊर्जा एवं जलवायु संपादक"
+      "name": "BBC World News Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
     },
-    "source": "StrataDispatch Global Desk / IEA Grid Brief",
-    "readMinutes": 5,
-    "ratingValue": 4.9,
-    "ratingCount": 98,
-    "tags": ["Clean Energy", "Grid Storage", "Climate", "Global Economy"],
-    "en": {
-      "title": "Global Utility Battery Storage Surpasses Milestone as Grid Operators Cut Peak Fossil Reliance",
-      "summary": "Rapid deployments across North America, Europe, and India help stabilize evening power demand and lower wholesale volatility.",
-      "takeaways": [
-        "Utility-scale battery installations added record gigawatt-hour capacity across three continents in 2026.",
-        "Evening peak electricity price spikes fell noticeably in regions pairing solar farms with four-hour storage.",
-        "Grid planners are fast-tracking sodium-ion and iron-air backup pilots to cut critical mineral dependence."
-      ],
-      "body": [
-        "GENEVA — Grid-scale battery installations crossed a historic capacity threshold this quarter, enabling regional power operators in North America, Europe, and South Asia to cover evening demand peaks without firing idle fossil-fuel peaker plants.",
-        "According to preliminary grid telemetry compiled by international energy analysts, declining lithium-iron-phosphate cell costs combined with automated dispatch software allowed utilities to store midday solar surpluses at record efficiency.",
-        "In California, Texas, and western India, four-hour storage banks routinely absorbed excess afternoon generation and discharged clean power during high-demand evening hours, trimming wholesale price spikes and preventing summer brownouts.",
-        "Looking ahead to 2027, transmission authorities are accelerating grid-interconnection reforms so multi-day iron-air and sodium-ion storage facilities can come online faster alongside high-voltage interstate lines."
-      ]
-    },
-    "hi": {
-      "title": "वैश्विक यूटिलिटी बैटरी स्टोरेज ने नया रिकॉर्ड पार किया, पीक ऑवर में जीवाश्म ईंधन पर निर्भरता घटी",
-      "summary": "उत्तरी अमेरिका, यूरोप और भारत में तेज़ बैटरी तैनाती से शाम की बिजली मांग स्थिर हुई है और थोक कीमतों में उतार-चढ़ाव कम हुआ है।",
-      "takeaways": [
-        "2026 में तीन महाद्वीपों में यूटिलिटी-स्केल बैटरी स्टोरेज की रिकॉर्ड गीगावाट-घंटा क्षमता जोड़ी गई।",
-        "सौर ऊर्जा को चार-घंटे की बैटरी से जोड़ने वाले क्षेत्रों में शाम के समय बिजली की कीमतों में उछाल कम हुआ।",
-        "ग्रिड योजनाकार महत्वपूर्ण खनिजों पर निर्भरता घटाने के लिए सोडियम-आयन और आयरन-एयर बैकअप पर तेज़ी से काम कर रहे हैं।"
-      ],
-      "body": [
-        "जिनेवा — इस तिमाही में ग्रिड-स्केल बैटरी स्टोरेज ने एक ऐतिहासिक क्षमता स्तर को पार कर लिया है, जिससे उत्तरी अमेरिका, यूरोप और दक्षिण एशिया के बिजली ऑपरेटरों को जीवाश्म-ईंधन वाले पीकर प्लांट चलाए बिना शाम की अधिकतम मांग पूरी करने में मदद मिली है।",
-        "अंतरराष्ट्रीय ऊर्जा विश्लेषकों के प्रारंभिक आंकड़ों के अनुसार, लिथियम-आयरन-फॉस्फेट सेल की घटती लागत और स्वचालित डिस्पैच सॉफ्टवेयर ने बिजली कंपनियों को दोपहर की अतिरिक्त सौर ऊर्जा को रिकॉर्ड दक्षता के साथ सहेजने में सक्षम बनाया है।",
-        "कैलिफोर्निया, टेक्सास और पश्चिमी भारत में चार-घंटे के स्टोरेज बैंकों ने दोपहर की अतिरिक्त बिजली को संचित कर शाम के व्यस्त घंटों में सप्लाई की, जिससे थोक बिजली दरों में उछाल कम हुआ और कटौती से बचाव हुआ।",
-        "2027 की ओर देखते हुए, ट्रांसमिशन प्राधिकरण ग्रिड कनेक्शन सुधारों को तेज़ कर रहे हैं ताकि सोडियम-आयन और लंबी अवधि के स्टोरेज प्रोजेक्ट उच्च-वोल्टेज लाइनों के साथ तेजी से जुड़ सकें।"
-      ]
-    }
-  },
-  {
-    "id": "ai-chip-edge-efficiency-standard-2026",
-    "slug": "ai-chip-edge-efficiency-standard-2026",
-    "category": "technology",
-    "region": "US",
-    "isBreaking": false,
-    "isFeatured": true,
-    "publishedAt": "2026-12-10T13:10:00Z",
-    "updatedAt": "2026-12-10T14:00:00Z",
-    "author": {
-      "name": "Marcus Chen",
-      "roleEn": "Technology & Silicon Correspondent",
-      "roleHi": "प्रौद्योगिकी एवं सेमीकंडक्टर संवाददाता"
-    },
-    "source": "StrataDispatch Tech Desk",
-    "readMinutes": 4,
-    "ratingValue": 4.7,
-    "ratingCount": 76,
-    "tags": ["AI Hardware", "Edge Computing", "Semiconductors", "Smartphones"],
-    "en": {
-      "title": "Next-Generation Edge AI Processors Shift Heavy Translation and Search Directly onto Phones",
-      "summary": "Low-power neural architectures enable instant offline voice translation and document indexing on mid-range smartphones without cloud latency.",
-      "takeaways": [
-        "New mobile silicon delivers double the neural throughput per watt compared with 2024 flagship chips.",
-        "On-device translation between English, Hindi, and 18 regional languages runs locally with zero data upload.",
-        "Developers gain standardized quantization tools to ship sub-2GB language models across entry-level handsets."
-      ],
-      "body": [
-        "SAN JOSE — Semiconductor engineers unveiled a new wave of low-power edge inference benchmarks this week, demonstrating how mid-range smartphones can now run real-time bilingual speech translation and semantic document search completely offline.",
-        "Rather than routing every query to distant cloud data centers, the updated mobile neural processing units execute quantized 4-bit models directly in unified memory, cutting battery drain by more than a third during continuous voice workloads.",
-        "For markets like India, Southeast Asia, and Latin America—where millions rely on prepaid mobile connections in transit or rural zones—local processing removes network lag and preserves strict user privacy.",
-        "Major handset makers confirmed that hardware-accelerated multilingual models supporting Devanagari, Tamil, Bengali, and Spanish will ship as standard firmware features across 2027 devices."
-      ]
-    },
-    "hi": {
-      "title": "अगली पीढ़ी के एज एआई प्रोसेसर ने भारी अनुवाद और सर्च को सीधे स्मार्टफोन पर शिफ्ट किया",
-      "summary": "कम बिजली खपत वाले न्यूरल चिप्स अब बिना क्लाउड देरी के मिड-रेंज फोन पर तुरंत ऑफलाइन वॉयस अनुवाद और डॉक्यूमेंट सर्च की सुविधा दे रहे हैं।",
-      "takeaways": [
-        "नए मोबाइल सिलिकॉन 2024 के फ्लैगशिप चिप्स की तुलना में प्रति वाट दोगुनी न्यूरल क्षमता देते हैं।",
-        "अंग्रेजी, हिंदी और 18 क्षेत्रीय भाषाओं के बीच ऑन-डिवाइस अनुवाद बिना डेटा अपलोड किए लोकल स्तर पर चलता है।",
-        "डेवलपर्स को किफायती फोन पर 2GB से छोटे भाषा मॉडल चलाने के लिए मानकीकृत टूल मिल रहे हैं।"
-      ],
-      "body": [
-        "सैन जोस — सेमीकंडक्टर इंजीनियरों ने इस सप्ताह कम-बिजली वाले एज एआई प्रोसेसर के नए बेंचमार्क पेश किए, जो दिखाते हैं कि मिड-रेंज स्मार्टफोन अब पूरी तरह ऑफलाइन रहते हुए रीयल-टाइम द्विभाषी अनुवाद और स्मार्ट सर्च चला सकते हैं।",
-        "हर प्रश्न को दूरस्थ क्लाउड डेटा सेंटर पर भेजने के बजाय, नए मोबाइल न्यूरल प्रोसेसर सीधे फोन की मेमोरी में 4-बिट मॉडल चलाते हैं, जिससे लगातार वॉयस उपयोग के दौरान बैटरी की खपत एक-तिहाई से अधिक कम हो जाती है।",
-        "भारत, दक्षिण-पूर्व एशिया और लैटिन अमेरिका जैसे बाजारों के लिए—जहां करोड़ों लोग यात्रा या ग्रामीण इलाकों में मोबाइल नेटवर्क पर निर्भर रहते हैं—लोकल प्रोसेसिंग नेटवर्क देरी खत्म करती है और यूज़र की निजता सुरक्षित रखती है।",
-        "प्रमुख स्मार्टफोन निर्माताओं ने पुष्टि की है कि देवनागरी, तमिल, बंगाली और स्पेनिश का समर्थन करने वाले हार्डवेयर-त्वरित मॉडल 2027 के उपकरणों में मानक फीचर के रूप में आएंगे।"
-      ]
-    }
-  },
-  {
-    "id": "parliament-winter-session-infrastructure-bill-2026",
-    "slug": "parliament-winter-session-infrastructure-bill-2026",
-    "category": "politics",
-    "region": "IN",
-    "isBreaking": false,
-    "isFeatured": false,
-    "publishedAt": "2026-12-10T11:20:00Z",
-    "updatedAt": "2026-12-10T12:10:00Z",
-    "author": {
-      "name": "Priya Nair",
-      "roleEn": "Parliamentary Bureau Chief",
-      "roleHi": "संसदीय ब्यूरो प्रमुख"
-    },
-    "source": "StrataDispatch New Delhi Bureau",
-    "readMinutes": 4,
-    "ratingValue": 4.6,
-    "ratingCount": 64,
-    "tags": ["Parliament", "Urban Mobility", "Public Policy", "Railways"],
-    "en": {
-      "title": "Lawmakers Debate Integrated Urban Rail and Logistics Corridor Bill in Winter Session",
-      "summary": "Bipartisan committee reviews unified permitting timelines and state-level revenue sharing for regional rapid transit lines.",
-      "takeaways": [
-        "Proposed framework creates a single digital clearance window between municipal metro boards and national freight rail.",
-        "Opposition and regional members sought clearer environmental safeguards and land compensation timelines.",
-        "Final floor vote is scheduled following standing committee amendments next week."
-      ],
-      "body": [
-        "NEW DELHI — Members of Parliament engaged in a detailed floor debate on Thursday over the Integrated Urban Mobility and Freight Corridor Bill, legislation aimed at unifying planning approvals for metro networks, suburban rail, and last-mile logistics hubs.",
-        "Presenting the draft framework, transport officials emphasized that overlapping municipal and state clearances currently delay urban rail extensions by an average of nineteen months. The bill proposes time-bound digital approvals backed by public project tracking dashboards.",
-        "Several regional lawmakers welcomed faster commuter rail links for tier-two cities while pressing for binding timelines on landholder compensation, noise mitigation, and independent environmental impact audits.",
-        "House floor managers indicated that consensus amendments on state revenue-sharing formulas are expected to be finalized before the final vote next week."
-      ]
-    },
-    "hi": {
-      "title": "शीतकालीन सत्र में एकीकृत शहरी रेल और लॉजिस्टिक्स कॉरिडोर विधेयक पर व्यापक चर्चा",
-      "summary": "संसदीय समिति क्षेत्रीय रैपिड ट्रांजिट लाइनों के लिए एकीकृत मंजूरी समयसीमा और राज्यों के साथ राजस्व बंटवारे की समीक्षा कर रही है।",
-      "takeaways": [
-        "प्रस्तावित ढांचा नगर मेट्रो बोर्ड और राष्ट्रीय फ्रेट रेल के बीच एकल डिजिटल मंजूरी प्रणाली बनाएगा।",
-        "विपक्ष और क्षेत्रीय सांसदों ने स्पष्ट पर्यावरणीय सुरक्षा और समयबद्ध भूमि मुआवजे की मांग रखी।",
-        "स्थायी समिति के संशोधनों के बाद अगले सप्ताह अंतिम मतदान निर्धारित है।"
-      ],
-      "body": [
-        "नई दिल्ली — संसद सदस्यों ने गुरुवार को एकीकृत शहरी गतिशीलता और फ्रेट कॉरिडोर विधेयक पर विस्तृत चर्चा की, जिसका उद्देश्य मेट्रो नेटवर्क, उपनगरीय रेल और लॉजिस्टिक्स हब की मंजूरी प्रक्रिया को एकीकृत करना है।",
-        "मसौदा पेश करते हुए परिवहन अधिकारियों ने कहा कि नगर निगम और राज्य स्तर की अलग-अलग मंजूरियों के कारण शहरी रेल विस्तार में औसतन उन्नीस महीने की देरी होती है। विधेयक में सार्वजनिक ट्रैकिंग डैशबोर्ड के साथ समयबद्ध डिजिटल मंजूरी का प्रस्ताव है।",
-        "कई क्षेत्रीय सांसदों ने टियर-दो शहरों के लिए तेज़ कम्यूटर रेल लिंक का स्वागत किया, लेकिन भूमि मालिकों के मुआवजे, शोर नियंत्रण और स्वतंत्र पर्यावरणीय ऑडिट के लिए बाध्यकारी समयसीमा की मांग भी की।",
-        "सदन के प्रबंधकों ने संकेत दिया कि राज्यों के राजस्व-बंटवारे पर सर्वसम्मति वाले संशोधनों को अगले सप्ताह अंतिम मतदान से पहले शामिल किया जाएगा।"
-      ]
-    }
-  },
-  {
-    "id": "global-markets-central-banks-liquidity-outlook-2026",
-    "slug": "global-markets-central-banks-liquidity-outlook-2026",
-    "category": "business",
-    "region": "GLOBAL",
-    "isBreaking": false,
-    "isFeatured": false,
-    "publishedAt": "2026-12-10T10:05:00Z",
-    "updatedAt": "2026-12-10T10:45:00Z",
-    "author": {
-      "name": "Rohan Kulkarni",
-      "roleEn": "Markets & Economy Desk",
-      "roleHi": "बाज़ार एवं अर्थव्यवस्था डेस्क"
-    },
-    "source": "StrataDispatch Markets Desk",
-    "readMinutes": 3,
-    "ratingValue": 4.7,
-    "ratingCount": 53,
-    "tags": ["Markets", "Central Banks", "Manufacturing", "Trade"],
-    "en": {
-      "title": "Asian and European Equities Steady as Services Inflation Cools Ahead of Year-End Policy Reviews",
-      "summary": "Benchmark bond yields ease while manufacturing export orders show resilient momentum across India, Japan, and Germany.",
-      "takeaways": [
-        "Cooling services inflation strengthened expectations for steady monetary policy into early 2027.",
-        "Industrial and export-focused equities led gains in Mumbai, Tokyo, and Frankfurt.",
-        "Currency analysts note stable emerging-market reserves cushioned holiday trade flows."
-      ],
-      "body": [
-        "MUMBAI / LONDON — Global equity benchmarks traded in a narrow, constructive range on Thursday after fresh consumer services data pointed to moderating price pressures across major industrial economies.",
-        "Ten-year sovereign bond yields dipped slightly in London and New York, lifting capital-goods and export-oriented stocks in Mumbai and Tokyo. Analysts noted that resilient supply-chain inventories have helped keep freight costs predictable through the fourth quarter.",
-        "Emerging-market currency desks reported steady foreign exchange reserves across South and Southeast Asia, giving central banks greater flexibility as they prepare year-end liquidity guidance."
-      ]
-    },
-    "hi": {
-      "title": "साल के अंत की नीति समीक्षा से पहले सेवाओं की महंगाई घटने से एशियाई और यूरोपीय बाजार स्थिर",
-      "summary": "भारत, जापान और जर्मनी में विनिर्माण निर्यात ऑर्डर मजबूत रहने के बीच बेंचमार्क बॉन्ड यील्ड में नरमी आई है।",
-      "takeaways": [
-        "सेवा क्षेत्र की महंगाई कम होने से 2027 की शुरुआत में स्थिर मौद्रिक नीति की उम्मीदें मजबूत हुईं।",
-        "मुंबई, टोक्यो और फ्रैंकफर्ट में औद्योगिक और निर्यात से जुड़े शेयरों में बढ़त दर्ज की गई।",
-        "मुद्रा विश्लेषकों के अनुसार मजबूत विदेशी मुद्रा भंडार ने व्यापार प्रवाह को स्थिर बनाए रखा।"
-      ],
-      "body": [
-        "मुंबई / लंदन — प्रमुख औद्योगिक अर्थव्यवस्थाओं में सेवा क्षेत्र के ताज़ा आंकड़ों में मूल्य दबाव कम होने के संकेत मिलने के बाद गुरुवार को वैश्विक शेयर बाजार संतुलित दायरे में कारोबार करते रहे।",
-        "लंदन और न्यूयॉर्क में दस-वर्षीय सरकारी बॉन्ड यील्ड में हल्की गिरावट आई, जिससे मुंबई और टोक्यो में कैपिटल गुड्स और निर्यात-केंद्रित शेयरों को सहारा मिला। विश्लेषकों का कहना है कि मजबूत सप्लाई-चेन स्टॉक ने चौथी तिमाही में माल ढुलाई लागत को नियंत्रित रखा है।",
-        "उभरते बाजारों के करेंसी डेस्क ने दक्षिण और दक्षिण-पूर्व एशिया में स्थिर विदेशी मुद्रा भंडार की सूचना दी, जिससे केंद्रीय बैंकों को वर्षांत नकदी प्रबंधन में अधिक लचीलापन मिला है।"
-      ]
-    }
-  },
-  {
-    "id": "india-test-cricket-pace-depth-series-preview-2026",
-    "slug": "india-test-cricket-pace-depth-series-preview-2026",
-    "category": "sports",
-    "region": "IN",
-    "isBreaking": false,
-    "isFeatured": false,
-    "publishedAt": "2026-12-10T09:15:00Z",
-    "updatedAt": "2026-12-10T09:40:00Z",
-    "author": {
-      "name": "Kabir Sethi",
-      "roleEn": "Sports Editor",
-      "roleHi": "खेल संपादक"
-    },
-    "source": "StrataDispatch Sports Desk",
-    "readMinutes": 3,
-    "ratingValue": 4.9,
-    "ratingCount": 185,
-    "tags": ["Cricket", "India", "Test Series", "Sports Analytics"],
-    "en": {
-      "title": "India's Rotating Pace Attack Sets New Workload Benchmark Ahead of High-Stakes Test Series",
-      "summary": "Sports science data and domestic red-ball depth allow selectors to manage fast-bowler workloads without sacrificing pace.",
-      "takeaways": [
-        "Team medical staff introduced personalized spell-volume thresholds across all format tours.",
-        "Three domestic seamers clocked above 142 km/h consistently during red-ball preparation camps.",
-        "Selectors emphasize fielding agility and lower-order batting depth for five-day conditions."
-      ],
-      "body": [
-        "BENGALURU — Ahead of a grueling international red-ball calendar, India's bowling management group has rolled out a structured rotation program built around GPS workload tracking and recovery telemetry.",
-        "Coaches overseeing the national camp emphasized that preserving 140+ km/h strike bowlers for decisive final-session spells matters more than exhausting lead pacers in dead rubbers.",
-        "Domestic Ranji and India A standouts have stepped seamlessly into simulation matches, giving the selection panel rare depth across swing, seam, and reverse-swing specialists."
-      ]
-    },
-    "hi": {
-      "title": "महत्वपूर्ण टेस्ट श्रृंखला से पहले भारतीय तेज गेंदबाजी आक्रमण ने वर्कलोड प्रबंधन का नया मानक तय किया",
-      "summary": "स्पोर्ट्स साइंस डेटा और घरेलू रेड-बॉल प्रतिभा से चयनकर्ता गति से समझौता किए बिना तेज गेंदबाजों का कार्यभार संतुलित कर पा रहे हैं।",
-      "takeaways": [
-        "टीम मेडिकल स्टाफ ने सभी प्रारूपों के दौरों के लिए व्यक्तिगत स्पेल-वॉल्यूम सीमा तय की है।",
-        "रेड-बॉल अभ्यास शिविरों में तीन घरेलू तेज गेंदबाजों ने लगातार 142 किमी/घंटा से अधिक की गति दर्ज की।",
-        "पांच दिवसीय मुकाबलों के लिए चयनकर्ताओं ने फील्डिंग चुस्ती और निचले क्रम की बल्लेबाजी पर विशेष जोर दिया।"
-      ],
-      "body": [
-        "बेंगलुरु — व्यस्त अंतरराष्ट्रीय रेड-बॉल कैलेंडर से पहले, भारतीय गेंदबाजी प्रबंधन ने जीपीएस वर्कलोड ट्रैकिंग और रिकवरी टेलीमेट्री पर आधारित एक सुव्यवस्थित रोटेशन कार्यक्रम लागू किया है।",
-        "राष्ट्रीय शिविर की निगरानी कर रहे कोचों ने कहा कि निर्णायक अंतिम सत्रों के लिए 140+ किमी/घंटा वाले स्ट्राइक गेंदबाजों को तरोताजा रखना अधिक महत्वपूर्ण है।",
-        "घरेलू रणजी और इंडिया-ए के उभरते खिलाड़ियों ने अभ्यास मैचों में शानदार प्रदर्शन किया है, जिससे चयन पैनल को स्विंग और सीम गेंदबाजी में मजबूत विकल्प मिले हैं।"
-      ]
-    }
-  },
-  {
-    "id": "deep-ocean-mapping-climate-currents-2026",
-    "slug": "deep-ocean-mapping-climate-currents-2026",
-    "category": "science",
-    "region": "GLOBAL",
-    "isBreaking": false,
-    "isFeatured": false,
-    "publishedAt": "2026-12-10T08:00:00Z",
-    "updatedAt": "2026-12-10T08:30:00Z",
-    "author": {
-      "name": "Dr. Maya Krishnan",
-      "roleEn": "Science & Space Correspondent",
-      "roleHi": "विज्ञान एवं अंतरिक्ष संवाददाता"
-    },
-    "source": "StrataDispatch Science Desk",
-    "readMinutes": 4,
+    "source": "BBC World News",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
     "ratingValue": 4.8,
-    "ratingCount": 49,
-    "tags": ["Oceanography", "Climate Science", "Autonomous Tech"],
+    "ratingCount": 24,
+    "tags": [
+      "World",
+      "Global",
+      "Breaking"
+    ],
     "en": {
-      "title": "Autonomous Deep-Sea Gliders Reveal Faster Heat Exchange Along Indian Ocean Trenches",
-      "summary": "High-resolution sensors operating at 4,000 meters improve monsoon forecasting models and coastal storm alerts.",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
       "takeaways": [
-        "Solar-and-buoyancy-driven autonomous gliders completed a 12-month deep transect across the Indian Ocean.",
-        "Subsurface temperature data sharpens seasonal monsoon onset predictions by up to ten days.",
-        "Open telemetry datasets are now shared publicly with meteorological agencies worldwide."
+        "New York City Mayor Zohran Mamdani has apologised for his initial response to the deadly attack on a man on the city&#x27;s subway system, according to Asian-American community leaders who met him privately on Wednesday.",
+        "Liang Jie Cai, a 42-year-old chef from China known as Jacky, was attacked on 25 November by three young people - allegedly including a boy aged 12 at the time - on the train and then on the platform.",
+        "Verified report sourced from BBC World News."
       ],
       "body": [
-        "GOA / WOODS HOLE — Marine researchers analyzing twelve months of telemetry from autonomous deep-ocean gliders have mapped previously unmeasured heat-exchange corridors four kilometers beneath the Indian Ocean.",
-        "Because subsurface ocean warming strongly influences monsoon rainfall intensity and cyclone intensification, feeding these live measurements into numerical weather models gives coastal forecasters crucial extra lead time.",
-        "Project coordinators confirmed that the anonymized sensor feeds are published under open scientific licenses for universities and national meteorological bureaus globally."
+        "New York City Mayor Zohran Mamdani has apologised for his initial response to the deadly attack on a man on the city&#x27;s subway system, according to Asian-American community leaders who met him privately on Wednesday.",
+        "Liang Jie Cai, a 42-year-old chef from China known as Jacky, was attacked on 25 November by three young people - allegedly including a boy aged 12 at the time - on the train and then on the platform. He died days later.",
+        "Mamdani met the community leaders on Wednesday evening, and is said to have discussed how he first responded.",
+        "\"He&#x27;s sorry that it was late and that it has caused a lot of pain to the community,\" Jo-Ann Yoo of Asian Americans for Equality told local outlet WABC."
       ]
     },
     "hi": {
-      "title": "स्वायत्त डीप-सी ग्लाइडर्स ने हिंद महासागर की गहरी खाइयों में तेज़ ताप विनिमय का पता लगाया",
-      "summary": "4,000 मीटर की गहराई पर काम करने वाले हाई-रिज़ॉल्यूशन सेंसर से मानसून पूर्वानुमान मॉडल और तटीय तूफान चेतावनी अधिक सटीक हुई है।",
+      "title": "समुदाय के नेताओं का कहना है कि न्यूयॉर्क शहर के मेयर ममदानी ने मेट्रो हमले पर प्रतिक्रिया के लिए माफ़ी मांगी है",
+      "summary": "उनसे मिलने वालों के अनुसार, न्यूयॉर्क के मेयर ने कहा कि उन्होंने चीनी शेफ की घातक पिटाई पर देर से प्रतिक्रिया व्यक्त की।",
       "takeaways": [
-        "स्वायत्त ग्लाइडर्स ने हिंद महासागर में 12 महीने का गहरा सर्वेक्षण सफलतापूर्वक पूरा किया।",
-        "गहरे समुद्र के तापमान डेटा से मानसून आगमन का पूर्वानुमान दस दिन पहले तक स्पष्ट हो सकेगा।",
-        "खुला टेलीमेट्री डेटा अब दुनिया भर की मौसम विज्ञान एजेंसियों के साथ साझा किया जा रहा है।"
+        "न्यूयॉर्क शहर के मेयर ज़ोहरान ममदानी ने शहर की मेट्रो प्रणाली पर एक व्यक्ति पर हुए घातक हमले पर अपनी प्रारंभिक प्रतिक्रिया के लिए माफी मांगी है, एशियाई-अमेरिकी समुदाय के नेताओं के अनुसार, जिन्होंने बुधवार को उनसे निजी तौर पर मुलाकात की थी।",
+        "चीन के 42 वर्षीय शेफ लियांग जी काई, जिन्हें जैकी के नाम से जाना जाता है, पर 25 नवंबर को तीन युवाओं ने हमला किया था - जिसमें कथित तौर पर उस समय 12 साल का एक लड़का भी शामिल था - ट्रेन में और फिर प्लेटफ़ॉर्म पर।",
+        "सत्यापित रिपोर्ट बीबीसी वर्ल्ड न्यूज़ से ली गई है।"
       ],
       "body": [
-        "गोवा / वुड्स होल — स्वायत्त डीप-ओशन ग्लाइडर्स से प्राप्त बारह महीनों के डेटा का विश्लेषण कर रहे समुद्री वैज्ञानिकों ने हिंद महासागर के चार किलोमीटर नीचे ताप विनिमय के नए मार्गों का मानचित्रण किया है।",
-        "चूंकि गहरे समुद्र की गर्मी मानसूनी बारिश की तीव्रता और चक्रवातों की गति को प्रभावित करती है, इसलिए इन लाइव मापों को मौसम मॉडल में शामिल करने से तटीय चेतावनियों के लिए अतिरिक्त समय मिलता है।",
-        "परियोजना समन्वयकों ने पुष्टि की कि यह डेटा दुनिया भर के विश्वविद्यालयों और राष्ट्रीय मौसम विभागों के लिए खुले वैज्ञानिक लाइसेंस के तहत उपलब्ध कराया गया है।"
+        "न्यूयॉर्क शहर के मेयर ज़ोहरान ममदानी ने शहर की मेट्रो प्रणाली पर एक व्यक्ति पर हुए घातक हमले पर अपनी प्रारंभिक प्रतिक्रिया के लिए माफी मांगी है, एशियाई-अमेरिकी समुदाय के नेताओं के अनुसार, जिन्होंने बुधवार को उनसे निजी तौर पर मुलाकात की थी।",
+        "चीन के 42 वर्षीय शेफ लियांग जी काई, जिन्हें जैकी के नाम से जाना जाता है, पर 25 नवंबर को तीन युवाओं ने हमला किया था - जिसमें कथित तौर पर उस समय 12 साल का एक लड़का भी शामिल था - ट्रेन में और फिर प्लेटफ़ॉर्म पर। कुछ दिनों बाद उनकी मृत्यु हो गई।",
+        "ममदानी ने बुधवार शाम को समुदाय के नेताओं से मुलाकात की, और कहा जाता है कि उन्होंने इस बात पर चर्चा की कि उन्होंने सबसे पहले कैसे प्रतिक्रिया दी।",
+        "एशियन अमेरिकन फॉर इक्वेलिटी के जो-एन यू ने स्थानीय आउटलेट डब्ल्यूएबीसी को बताया, \"उन्हें खेद है कि देर हो गई और इससे समुदाय को बहुत पीड़ा हुई।\""
       ]
     }
   },
   {
-    "id": "indian-independent-cinema-global-streaming-2026",
-    "slug": "indian-independent-cinema-global-streaming-2026",
-    "category": "entertainment",
+    "id": "as-canada-welcomes-indian-pm-modi-sikh-activists-say-they-feel-aband-2026",
+    "slug": "as-canada-welcomes-indian-pm-modi-sikh-activists-say-they-feel-aband-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-10T12:21:28.000Z",
+    "updatedAt": "2026-12-10T17:37:36.657Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aa2e/live/375fd7a0-f413-11f1-84f9-d5a4a4fd693d.jpg",
+    "author": {
+      "name": "BBC India Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC India",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "India",
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
+      "summary": "Protests are planned during his first official visit since a row over the murder of a Sikh separatist.",
+      "takeaways": [
+        "Sikh separatists in Canada have questioned Prime Minister Mark Carney&#x27;s decision to repair ties with India In late October, Narinder Singh Randhawa&#x27;s wife woke him in the middle of the night after she heard a loud blast.",
+        "His car, parked outside his house in Surrey, British Columbia, had been set on fire.",
+        "Verified report sourced from BBC India."
+      ],
+      "body": [
+        "Sikh separatists in Canada have questioned Prime Minister Mark Carney&#x27;s decision to repair ties with India",
+        "In late October, Narinder Singh Randhawa&#x27;s wife woke him in the middle of the night after she heard a loud blast. His car, parked outside his house in Surrey, British Columbia, had been set on fire.",
+        "Next to it, a bus displaying an image of Hardeep Singh Nijjar, a Sikh separatist, was painted over.",
+        "Randhawa believes the incident was connected to his work advocating for an independent homeland for Sikhs in the northern state of Punjab called Khalistan - a separatist movement that India strongly opposes."
+      ]
+    },
+    "hi": {
+      "title": "जैसा कि कनाडा ने भारतीय प्रधान मंत्री मोदी का स्वागत किया है, सिख कार्यकर्ताओं का कहना है कि वे परित्यक्त महसूस कर रहे हैं",
+      "summary": "एक सिख अलगाववादी की हत्या पर विवाद के बाद उनकी पहली आधिकारिक यात्रा के दौरान विरोध प्रदर्शन की योजना बनाई गई है।",
+      "takeaways": [
+        "कनाडा में सिख अलगाववादियों ने भारत के साथ संबंध सुधारने के प्रधान मंत्री मार्क कार्नी के फैसले पर सवाल उठाया है। अक्टूबर के अंत में, नरिंदर सिंह रंधावा की पत्नी ने एक जोरदार विस्फोट की आवाज सुनकर आधी रात में उन्हें जगाया।",
+        "ब्रिटिश कोलंबिया के सरे में उनके घर के बाहर खड़ी उनकी कार में आग लगा दी गई थी।",
+        "सत्यापित रिपोर्ट बीबीसी इंडिया से ली गई है।"
+      ],
+      "body": [
+        "कनाडा में सिख अलगाववादियों ने भारत के साथ संबंध सुधारने के प्रधानमंत्री मार्क कार्नी के फैसले पर सवाल उठाया है",
+        "अक्टूबर के अंत में, नरिंदर सिंह रंधावा की पत्नी ने आधी रात में एक तेज़ धमाका सुनकर उन्हें जगाया। ब्रिटिश कोलंबिया के सरे में उनके घर के बाहर खड़ी उनकी कार में आग लगा दी गई थी।",
+        "इसके बगल में एक बस पर सिख अलगाववादी हरदीप सिंह निज्जर की तस्वीर लगी हुई थी।",
+        "रंधावा का मानना ​​है कि यह घटना पंजाब के उत्तरी राज्य में सिखों के लिए खालिस्तान नामक एक स्वतंत्र मातृभूमि की वकालत करने के उनके काम से जुड़ी थी - एक अलगाववादी आंदोलन जिसका भारत कड़ा विरोध करता है।"
+      ]
+    }
+  },
+  {
+    "id": "ed-arrests-noida-based-film-producer-in-mahadev-betting-app-scam-2026",
+    "slug": "ed-arrests-noida-based-film-producer-in-mahadev-betting-app-scam-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": true,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T17:16:23.000Z",
+    "updatedAt": "2026-12-10T17:37:37.954Z",
+    "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/a2olau/article65055411.ece/alternates/LANDSCAPE_1200/vbk-HANDCUFF-arrest.jpg",
+    "author": {
+      "name": "The Hindu National Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu National",
+    "sourceUrl": "https://www.thehindu.com/news/national/chhattisgarh/mahadev-betting-app-case-ed-arrests-noida-based-former-film-producer/article71798866.ece",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "India",
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "ED arrests Noida-based ‘film producer’ in Mahadev betting app scam",
+      "summary": "ED officials searched Harsh Vardhan’s residence, seizing ₹49,00,000 along with his iPhone 15 Pro Max",
+      "takeaways": [
+        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
+        "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified report sourced from The Hindu National."
+      ],
+      "body": [
+        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "First Day First Show News and reviews from the world of cinema and streaming.",
+        "Today&#039;s Cache Your download of the top 5 technology stories of the day."
+      ]
+    },
+    "hi": {
+      "title": "ईडी ने महादेव सट्टेबाजी ऐप घोटाले में नोएडा स्थित 'फिल्म निर्माता' को गिरफ्तार किया",
+      "summary": "ईडी अधिकारियों ने हर्ष वर्धन के आवास की तलाशी ली और उनके आईफोन 15 प्रो मैक्स के साथ ₹49,00,000 जब्त किए।",
+      "takeaways": [
+        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है।",
+        "सदस्यता के साथ इन्हें अनलॉक करें विश्व मामलों को भारतीय दृष्टिकोण से देखते हुए भारत का दृष्टिकोण।",
+        "सत्यापित रिपोर्ट द हिंदू नेशनल से ली गई है।"
+      ],
+      "body": [
+        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
+        "आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड।"
+      ]
+    }
+  },
+  {
+    "id": "burnham-insists-man-city-records-will-show-he-acted-in-the-right-way-2026",
+    "slug": "burnham-insists-man-city-records-will-show-he-acted-in-the-right-way-2026",
+    "category": "politics",
     "region": "GLOBAL",
     "isBreaking": false,
     "isFeatured": false,
-    "publishedAt": "2026-12-10T07:10:00Z",
-    "updatedAt": "2026-12-10T07:35:00Z",
+    "publishedAt": "2026-12-10T16:25:32.000Z",
+    "updatedAt": "2026-12-10T17:37:41.532Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
     "author": {
-      "name": "Ananya Verma",
-      "roleEn": "Culture & Cinema Critic",
-      "roleHi": "संस्कृति एवं सिनेमा समीक्षक"
+      "name": "BBC UK & Global Politics Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
     },
-    "source": "StrataDispatch Culture Desk",
-    "readMinutes": 3,
-    "ratingValue": 4.7,
-    "ratingCount": 41,
-    "tags": ["Cinema", "Culture", "Streaming", "Regional Film"],
+    "source": "BBC UK & Global Politics",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Politics",
+      "Global",
+      "Breaking"
+    ],
     "en": {
-      "title": "Regional Indian Filmmakers Break Global Festival Records with Original Multilingual Storytelling",
-      "summary": "Independent studios from Kerala, Maharashtra, and Assam win international distribution deals driven by authentic local narratives.",
+      "title": "Burnham insists Man City records will show he acted 'in the right way'",
+      "summary": "The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.",
       "takeaways": [
-        "Over 40% of international festival acquisitions from South Asia in 2026 originated outside traditional mega-studios.",
-        "High-quality subtitling and native spatial audio helped regional dramas top global streaming charts.",
-        "Co-production treaties are expanding theatrical releases across North America, Europe, and Japan."
+        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
+        "The prime minister has promised to publish a full list of his meetings with the scandal-hit club, whose Abu Dhabi owners were major property investors in the city during his time as mayor of Greater Manchester.",
+        "Verified report sourced from BBC UK & Global Politics."
       ],
       "body": [
-        "MUMBAI — A surge of regionally rooted cinema from Kerala, Maharashtra, Tamil Nadu, and Assam is reshaping global distribution pipelines, as international audiences increasingly favor authentic local stories over formulaic blockbusters.",
-        "Festival programmers noted that crisp multilingual subtitling and theatrical sound design have eliminated traditional language barriers, allowing small-budget character dramas to command strong box-office runs overseas."
+        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester",
+        "Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
+        "The prime minister has promised to publish a full list of his meetings with the scandal-hit club, whose Abu Dhabi owners were major property investors in the city during his time as mayor of Greater Manchester.",
+        "Conservative leader Kemi Badenoch has called for the information to be published by the end of the week, saying Burnham must be \"completely transparent\" about his contact with the club."
       ]
     },
     "hi": {
-      "title": "क्षेत्रीय भारतीय फिल्मकारों ने मौलिक कहानियों के दम पर वैश्विक फिल्म महोत्सवों में नया रिकॉर्ड बनाया",
-      "summary": "केरल, महाराष्ट्र और असम के स्वतंत्र स्टूडियो को स्थानीय संस्कृति पर आधारित फिल्मों के लिए अंतरराष्ट्रीय वितरण समझौते मिले हैं।",
+      "title": "बर्नहैम का कहना है कि मैन सिटी रिकॉर्ड्स से पता चलेगा कि उन्होंने 'सही तरीके से' काम किया।",
+      "summary": "प्रधानमंत्री ने ग्रेटर मैनचेस्टर के मेयर रहने के दौरान क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है।",
       "takeaways": [
-        "2026 में दक्षिण एशिया से अंतरराष्ट्रीय महोत्सवों की 40% से अधिक खरीद स्वतंत्र स्टूडियो से हुई।",
-        "सटीक सबटाइटल और उन्नत साउंड डिज़ाइन ने क्षेत्रीय फिल्मों को वैश्विक चार्ट में शीर्ष पर पहुंचाया।",
-        "सह-निर्माण समझौतों से उत्तरी अमेरिका, यूरोप और जापान में थिएटर रिलीज का विस्तार हो रहा है।"
+        "Andy Burnham was pictured in the stands with Man City chairman Khaldoon Al Mubarak (left) at the Etihad Stadium in 2019, when he was mayor of Greater Manchester Andy Burnham has insisted details of his dealings with Manchester City football club while he was mayor will show he \"acted in the right way\".",
+        "प्रधान मंत्री ने घोटाले से प्रभावित क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है, जिसके अबू धाबी के मालिक ग्रेटर मैनचेस्टर के मेयर के रूप में उनके कार्यकाल के दौरान शहर में प्रमुख संपत्ति निवेशक थे।",
+        "सत्यापित रिपोर्ट बीबीसी यूके और ग्लोबल पॉलिटिक्स से ली गई है।"
       ],
       "body": [
-        "मुंबई — केरल, महाराष्ट्र, तमिलनाडु और असम से निकलने वाले क्षेत्रीय सिनेमा की नई लहर वैश्विक वितरण को बदल रही है, क्योंकि अंतरराष्ट्रीय दर्शक पारंपरिक फॉर्मूले के बजाय प्रामाणिक स्थानीय कहानियों को पसंद कर रहे हैं।",
-        "फिल्म महोत्सव आयोजकों के अनुसार, सटीक बहुभाषी सबटाइटल और बेहतरीन साउंड डिज़ाइन ने भाषा की बाधाओं को समाप्त कर दिया है, जिससे सीमित बजट वाली फिल्में भी विदेशों में शानदार प्रदर्शन कर रही हैं।"
+        "एंडी बर्नहैम को 2019 में एतिहाद स्टेडियम में मैन सिटी के चेयरमैन खलदून अल मुबारक (बाएं) के साथ स्टैंड में चित्रित किया गया था, जब वह ग्रेटर मैनचेस्टर के मेयर थे।",
+        "एंडी बर्नहैम ने जोर देकर कहा है कि जब वह मेयर थे तो मैनचेस्टर सिटी फुटबॉल क्लब के साथ उनके व्यवहार का विवरण दिखाएगा कि उन्होंने \"सही तरीके से काम किया\"।",
+        "प्रधान मंत्री ने घोटाले से प्रभावित क्लब के साथ अपनी बैठकों की पूरी सूची प्रकाशित करने का वादा किया है, जिसके अबू धाबी के मालिक ग्रेटर मैनचेस्टर के मेयर के रूप में उनके कार्यकाल के दौरान शहर में प्रमुख संपत्ति निवेशक थे।",
+        "कंजर्वेटिव नेता केमी बडेनोच ने सप्ताह के अंत तक जानकारी प्रकाशित करने का आह्वान करते हुए कहा है कि बर्नहैम को क्लब के साथ अपने संपर्क के बारे में \"पूरी तरह से पारदर्शी\" होना चाहिए।"
       ]
     }
   },
   {
-    "id": "metro-cities-clean-air-sensor-network-2026",
-    "slug": "metro-cities-clean-air-sensor-network-2026",
+    "id": "pucl-expresses-concern-over-sc-order-2026",
+    "slug": "pucl-expresses-concern-over-sc-order-2026",
     "category": "local",
     "region": "IN",
     "isBreaking": false,
     "isFeatured": false,
-    "publishedAt": "2026-12-10T06:20:00Z",
-    "updatedAt": "2026-12-10T06:50:00Z",
+    "publishedAt": "2026-12-10T17:31:46.000Z",
+    "updatedAt": "2026-12-10T17:37:43.036Z",
+    "image": "https://www.thehindu.com/theme/images/og-image.png",
     "author": {
-      "name": "Vikramaditya Joshi",
-      "roleEn": "Civic & Metro Reporter",
-      "roleHi": "नागरिक एवं महानगर संवाददाता"
+      "name": "The Hindu Cities & Local Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
     },
-    "source": "StrataDispatch City Desk",
-    "readMinutes": 3,
+    "source": "The Hindu Cities & Local",
+    "sourceUrl": "https://www.thehindu.com/news/cities/Madurai/pucl-expresses-concern-over-sc-order/article71801232.ece",
+    "readMinutes": 2,
     "ratingValue": 4.8,
-    "ratingCount": 67,
-    "tags": ["Local", "Smart Cities", "Clean Air", "Delhi NCR", "Mumbai"],
+    "ratingCount": 24,
+    "tags": [
+      "Local",
+      "India",
+      "Breaking"
+    ],
     "en": {
-      "title": "Hyperlocal Street-Level Air Sensors Launched Across 12 Indian Metro Corridors",
-      "summary": "Real-time neighborhood AQI alerts help schools, commuters, and civic teams pinpoint construction dust and traffic hotspots immediately.",
+      "title": "PUCL expresses concern over SC order",
+      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
       "takeaways": [
-        "More than 1,400 solar-powered micro-sensors now stream block-level particulate readings every five minutes.",
-        "Municipal dust-suppression fleets receive automated dispatch alerts when PM2.5 spikes near transit hubs.",
-        "Public open-data dashboards let parents and runners check neighborhood air quality on mobile."
+        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
+        "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified report sourced from The Hindu Cities & Local."
       ],
       "body": [
-        "DELHI NCR / PUNE — Municipal authorities across twelve Indian metropolitan corridors switched on a dense network of solar-powered air quality sensors this week, replacing citywide averages with street-level telemetry.",
-        "Civic engineers said the five-minute sensor updates allow sanitation and water-sprinkling teams to target exact construction zones and congested intersections rather than waiting for daily bulletins."
+        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "First Day First Show News and reviews from the world of cinema and streaming.",
+        "Today&#039;s Cache Your download of the top 5 technology stories of the day."
       ]
     },
     "hi": {
-      "title": "भारत के 12 महानगर कॉरिडोर में हाइपरलोकल स्ट्रीट-लेवल एयर सेंसर नेटवर्क शुरू",
-      "summary": "रीयल-टाइम मोहल्ला-स्तरीय AQI अलर्ट से स्कूलों, यात्रियों और नगर निगम टीमों को धूल व ट्रैफिक हॉटस्पॉट की तुरंत पहचान में मदद मिलेगी।",
+      "title": "सुप्रीम कोर्ट के आदेश पर पीयूसीएल ने जताई चिंता",
+      "summary": "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
       "takeaways": [
-        "1,400 से अधिक सौर-ऊर्जा चालित माइक्रो-सेंसर हर पांच मिनट में गली-स्तरीय वायु गुणवत्ता डेटा भेज रहे हैं।",
-        "ट्रांजिट हब के पास PM2.5 बढ़ने पर नगर निगम की धूल-नियंत्रण गाड़ियों को स्वचालित अलर्ट मिलता है।",
-        "सार्वजनिक डैशबोर्ड पर अभिभावक और नागरिक मोबाइल से अपने इलाके की हवा की गुणवत्ता देख सकते हैं।"
+        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है।",
+        "सदस्यता के साथ इन्हें अनलॉक करें विश्व मामलों को भारतीय दृष्टिकोण से देखते हुए भारत का दृष्टिकोण।",
+        "सत्यापित रिपोर्ट द हिंदू सिटीज़ एंड लोकल से ली गई है।"
       ],
       "body": [
-        "दिल्ली एनसीआर / पुणे — भारत के बारह महानगर कॉरिडोर में नगर निकायों ने इस सप्ताह सौर-ऊर्जा चालित वायु गुणवत्ता सेंसरों का एक सघन नेटवर्क शुरू किया है, जिससे पूरे शहर के औसत के बजाय हर इलाके का सटीक डेटा मिल सकेगा।",
-        "नागरिक इंजीनियरों के अनुसार, हर पांच मिनट में मिलने वाले अपडेट से सफाई और पानी छिड़काव वाली टीमों को दैनिक रिपोर्ट का इंतज़ार किए बिना सीधे निर्माण स्थलों और भीड़भाड़ वाले चौराहों पर कार्रवाई करने में मदद मिलती है।"
+        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
+        "आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड।"
+      ]
+    }
+  },
+  {
+    "id": "us-inflation-steady-at-3-7-here-s-what-is-happening-with-prices-2026",
+    "slug": "us-inflation-steady-at-3-7-here-s-what-is-happening-with-prices-2026",
+    "category": "business",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T14:37:50.000Z",
+    "updatedAt": "2026-12-10T17:37:45.147Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
+    "author": {
+      "name": "BBC Business Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Business",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "summary": "US inflation eased slightly in November due to lower petrol prices.",
+      "takeaways": [
+        "US inflation remained steady in the year to November, according to official figures.",
+        "Prices rose by 3.7% over that 12 month period, unchanged for the year to September.",
+        "Verified report sourced from BBC Business."
+      ],
+      "body": [
+        "US inflation remained steady in the year to November, according to official figures.",
+        "Prices rose by 3.7% over that 12 month period, unchanged for the year to September.",
+        "But significantly lower petrol prices in November helped drive down consumer prices in the month.",
+        "The latest figures come after the Federal Reserve raised interest rates for the second time this year, with inflation remaining above its 2% target."
+      ]
+    },
+    "hi": {
+      "title": "अमेरिकी मुद्रास्फीति 3.7% पर स्थिर - यहाँ कीमतों के साथ क्या हो रहा है",
+      "summary": "पेट्रोल की कीमतें कम होने से नवंबर में अमेरिकी मुद्रास्फीति थोड़ी कम हुई।",
+      "takeaways": [
+        "आधिकारिक आंकड़ों के अनुसार, नवंबर तक अमेरिकी मुद्रास्फीति स्थिर रही।",
+        "उस 12 महीने की अवधि में कीमतों में 3.7% की वृद्धि हुई, जो सितंबर तक अपरिवर्तित रही।",
+        "सत्यापित रिपोर्ट बीबीसी बिज़नेस से ली गई है।"
+      ],
+      "body": [
+        "आधिकारिक आंकड़ों के अनुसार, नवंबर तक अमेरिकी मुद्रास्फीति स्थिर रही।",
+        "उस 12 महीने की अवधि में कीमतों में 3.7% की वृद्धि हुई, जो सितंबर तक अपरिवर्तित रही।",
+        "लेकिन नवंबर में पेट्रोल की कीमतों में उल्लेखनीय रूप से कमी आने से महीने में उपभोक्ता कीमतें कम करने में मदद मिली।",
+        "नवीनतम आंकड़े फेडरल रिजर्व द्वारा इस साल दूसरी बार ब्याज दरें बढ़ाने के बाद आए हैं, जिसमें मुद्रास्फीति अपने 2% लक्ष्य से ऊपर बनी हुई है।"
+      ]
+    }
+  },
+  {
+    "id": "8th-pay-commission-may-push-centre-s-fiscal-burden-up-by-upto-0-6-of-2026",
+    "slug": "8th-pay-commission-may-push-centre-s-fiscal-burden-up-by-upto-0-6-of-2026",
+    "category": "business",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T13:09:21.000Z",
+    "updatedAt": "2026-12-10T17:37:46.710Z",
+    "image": "https://www.livemint.com/lm-img/img/2026/12/10/1600x900/logo/invest_2_1716473569685_1796908055362_nkTN_d81ecee5-371f-4e3b-bda1-6898af342174_eloz.jpg",
+    "author": {
+      "name": "LiveMint Economy Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "LiveMint Economy",
+    "sourceUrl": "https://www.livemint.com/economy/8th-pay-commission-may-push-centre-s-fiscal-burden-up-by-upto-0-6-of-gdp-icra-11796904073261.html",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Business",
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "8th Pay Commission may push Centre’s fiscal burden up by upto 0.6% of GDP: Icra",
+      "summary": "The estimated additional burden could range between ₹1.9 trillion and ₹2.8 trillion, depending on the extent of salary and pension revisions",
+      "takeaways": [
+        "The 8th Central Pay Commission (CPC) could push the Centre's fiscal burden by 0.4-0.6% of India’s gross domestic product (GDP) in 2027-28, which may force the government to rein in discretionary spending and rely on lower subsidy expenditure to meet its fiscal deficit targets, Icra said on Thursday.",
+        "The estimated additional burden could range between ₹ 1.9 trillion and ₹ 2.8 trillion, depending on the extent of salary and pension revisions, compared with a business-as-usual scenario in which the government's expenditure on these items grows by around 7% annually, the rating agency said in a report.",
+        "Verified report sourced from LiveMint Economy."
+      ],
+      "body": [
+        "The 8th Central Pay Commission (CPC) could push the Centre's fiscal burden by 0.4-0.6% of India’s gross domestic product (GDP) in 2027-28, which may force the government to rein in discretionary spending and rely on lower subsidy expenditure to meet its fiscal deficit targets, Icra said on Thursday.",
+        "The estimated additional burden could range between ₹ 1.9 trillion and ₹ 2.8 trillion, depending on the extent of salary and pension revisions, compared with a business-as-usual scenario in which the government's expenditure on these items grows by around 7% annually, the rating agency said in a report.",
+        "Icra has projected two scenarios. Under the first, assuming a 30% increase in the Centre's salaries and pensions bill, the combined expenditure would rise to ₹ 10.9 trillion in FY28 from ₹ 8.35 trillion budgeted for FY27. This would translate into an additional fiscal burden of around ₹ 1.9 trillion, or 0.45% of GDP, over the business-as-usual scenario, it noted.",
+        "Under the second scenario, assuming a 40% increase, the salaries and pensions bill could rise to ₹ 11.7 trillion, adding around ₹ 2.8 trillion, or 0.64% of GDP, to the government's expenditure."
+      ]
+    },
+    "hi": {
+      "title": "8वां वेतन आयोग केंद्र के राजकोषीय बोझ को सकल घरेलू उत्पाद के 0.6% तक बढ़ा सकता है: इक्रा",
+      "summary": "अनुमानित अतिरिक्त बोझ वेतन और पेंशन संशोधन की सीमा के आधार पर ₹1.9 ट्रिलियन और ₹2.8 ट्रिलियन के बीच हो सकता है।",
+      "takeaways": [
+        "इक्रा ने गुरुवार को कहा कि 8वां केंद्रीय वेतन आयोग (सीपीसी) 2027-28 में केंद्र के राजकोषीय बोझ को भारत के सकल घरेलू उत्पाद (जीडीपी) के 0.4-0.6% तक बढ़ा सकता है, जो सरकार को विवेकाधीन खर्च पर लगाम लगाने और अपने राजकोषीय घाटे के लक्ष्य को पूरा करने के लिए कम सब्सिडी व्यय पर निर्भर रहने के लिए मजबूर कर सकता है।",
+        "रेटिंग एजेंसी ने एक रिपोर्ट में कहा कि अनुमानित अतिरिक्त बोझ वेतन और पेंशन संशोधन की सीमा के आधार पर ₹ 1.9 ट्रिलियन और ₹ 2.8 ट्रिलियन के बीच हो सकता है, जबकि सामान्य व्यवसाय परिदृश्य की तुलना में इन वस्तुओं पर सरकार का खर्च सालाना लगभग 7% बढ़ता है।",
+        "लाइवमिंट इकोनॉमी से प्राप्त सत्यापित रिपोर्ट।"
+      ],
+      "body": [
+        "इक्रा ने गुरुवार को कहा कि 8वां केंद्रीय वेतन आयोग (सीपीसी) 2027-28 में केंद्र के राजकोषीय बोझ को भारत के सकल घरेलू उत्पाद (जीडीपी) के 0.4-0.6% तक बढ़ा सकता है, जो सरकार को विवेकाधीन खर्च पर लगाम लगाने और अपने राजकोषीय घाटे के लक्ष्य को पूरा करने के लिए कम सब्सिडी व्यय पर निर्भर रहने के लिए मजबूर कर सकता है।",
+        "रेटिंग एजेंसी ने एक रिपोर्ट में कहा कि अनुमानित अतिरिक्त बोझ वेतन और पेंशन संशोधन की सीमा के आधार पर ₹ 1.9 ट्रिलियन और ₹ 2.8 ट्रिलियन के बीच हो सकता है, जबकि सामान्य व्यवसाय परिदृश्य की तुलना में इन वस्तुओं पर सरकार का खर्च सालाना लगभग 7% बढ़ता है।",
+        "इक्रा ने दो परिदृश्यों का अनुमान लगाया है। पहले के तहत, केंद्र के वेतन और पेंशन बिल में 30% की वृद्धि मानते हुए, संयुक्त व्यय वित्त वर्ष 2028 में ₹ 10.9 ट्रिलियन तक बढ़ जाएगा, जो वित्त वर्ष 27 के लिए बजट में ₹ 8.35 ट्रिलियन था। इसमें कहा गया है कि इससे सामान्य व्यवसाय परिदृश्य पर लगभग ₹ 1.9 ट्रिलियन या सकल घरेलू उत्पाद का 0.45% का अतिरिक्त राजकोषीय बोझ पड़ेगा।",
+        "दूसरे परिदृश्य के तहत, 40% वृद्धि मानते हुए, वेतन और पेंशन बिल बढ़कर ₹ 11.7 ट्रिलियन हो सकता है, जो सरकार के व्यय में लगभग ₹ 2.8 ट्रिलियन या सकल घरेलू उत्पाद का 0.64% जोड़ देगा।"
+      ]
+    }
+  },
+  {
+    "id": "chatgpt-spots-man-is-having-stroke-in-chat-about-tech-support-2026",
+    "slug": "chatgpt-spots-man-is-having-stroke-in-chat-about-tech-support-2026",
+    "category": "technology",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:09:02.000Z",
+    "updatedAt": "2026-12-10T17:37:47.742Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
+    "author": {
+      "name": "BBC Technology Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Technology",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "takeaways": [
+        "An AI chatbot spotted signs a 60-year-old man was having a stroke and urged him to seek medical attention during an unrelated chat about tech support.",
+        "OpenAI&#x27;s ChatGPT noticed jumbled words in his messages asking for help with computer issues and told him to call emergency services because \"it&#x27;s possible that you&#x27;re experiencing a neurological episode\".",
+        "Verified report sourced from BBC Technology."
+      ],
+      "body": [
+        "An AI chatbot spotted signs a 60-year-old man was having a stroke and urged him to seek medical attention during an unrelated chat about tech support.",
+        "OpenAI&#x27;s ChatGPT noticed jumbled words in his messages asking for help with computer issues and told him to call emergency services because \"it&#x27;s possible that you&#x27;re experiencing a neurological episode\".",
+        "The man, known only as A., then attended Jerusalem&#x27;s Shaare Zedek Medical Center where it was confirmed he had experienced a mini-stroke, and was admitted to hospital for several days.",
+        "The man said he was \"very lucky\" he listened to the advice and that he now considers ChatGPT \"a good friend\"."
+      ]
+    },
+    "hi": {
+      "title": "चैटजीपीटी ने देखा कि तकनीकी सहायता के बारे में बातचीत में एक व्यक्ति को स्ट्रोक हो रहा है",
+      "summary": "चैटजीपीटी ने उनके संदेशों में अव्यवस्थित शब्दों को देखा और उनसे चिकित्सा सहायता लेने का आग्रह किया।",
+      "takeaways": [
+        "एक एआई चैटबॉट ने तकनीकी सहायता के बारे में एक असंबंधित चैट के दौरान एक 60 वर्षीय व्यक्ति को स्ट्रोक होने के संकेत देखे और उससे चिकित्सा सहायता लेने का आग्रह किया।",
+        "ओपनएआई के चैटजीपीटी ने उनके संदेशों में कंप्यूटर समस्याओं के लिए मदद मांगने वाले अव्यवस्थित शब्दों को देखा और उनसे आपातकालीन सेवाओं को कॉल करने के लिए कहा क्योंकि \"यह संभव है कि आप एक न्यूरोलॉजिकल प्रकरण का अनुभव कर रहे हैं\"।",
+        "बीबीसी टेक्नोलॉजी से प्राप्त सत्यापित रिपोर्ट।"
+      ],
+      "body": [
+        "एक एआई चैटबॉट ने तकनीकी सहायता के बारे में एक असंबंधित चैट के दौरान एक 60 वर्षीय व्यक्ति को स्ट्रोक होने के संकेत देखे और उससे चिकित्सा सहायता लेने का आग्रह किया।",
+        "ओपनएआई के चैटजीपीटी ने उनके संदेशों में कंप्यूटर समस्याओं के लिए मदद मांगने वाले अव्यवस्थित शब्दों को देखा और उनसे आपातकालीन सेवाओं को कॉल करने के लिए कहा क्योंकि \"यह संभव है कि आप एक न्यूरोलॉजिकल प्रकरण का अनुभव कर रहे हैं\"।",
+        "वह व्यक्ति, जिसे केवल ए के नाम से जाना जाता था, फिर यरूशलेम के शारे ज़ेडेक मेडिकल सेंटर में गया, जहां पुष्टि हुई कि उसे मिनी-स्ट्रोक का अनुभव हुआ था, और कई दिनों तक अस्पताल में भर्ती रखा गया था।",
+        "उस व्यक्ति ने कहा कि वह \"बहुत भाग्यशाली\" था, उसने सलाह सुनी और वह अब चैटजीपीटी को \"एक अच्छा दोस्त\" मानता है।"
+      ]
+    }
+  },
+  {
+    "id": "second-terminal-to-reopen-at-holyhead-port-in-the-new-year-2026",
+    "slug": "second-terminal-to-reopen-at-holyhead-port-in-the-new-year-2026",
+    "category": "science",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T12:09:06.000Z",
+    "updatedAt": "2026-12-10T17:37:50.496Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/138d/live/8d48d410-f499-11f1-a11e-7d1d67700488.jpg",
+    "author": {
+      "name": "BBC Science & Environment Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Science & Environment",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Science",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Second terminal to reopen at Holyhead Port in the new year",
+      "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
+      "takeaways": [
+        "There has been more than two years of disruption at Holyhead Port on Anglesey The UK&#x27;s second busiest passenger ferry port will return to two-berth operations in the new year after more than two years of disruption following storm damage and a \"berthing incident\".",
+        "Stena Line, owner and operator of Holyhead Port on Anglesey, said its second berth would resume from 4 January 2027, describing it as an \"important milestone\" in ongoing maintenance work.",
+        "Verified report sourced from BBC Science & Environment."
+      ],
+      "body": [
+        "There has been more than two years of disruption at Holyhead Port on Anglesey",
+        "The UK&#x27;s second busiest passenger ferry port will return to two-berth operations in the new year after more than two years of disruption following storm damage and a \"berthing incident\".",
+        "Stena Line, owner and operator of Holyhead Port on Anglesey, said its second berth would resume from 4 January 2027, describing it as an \"important milestone\" in ongoing maintenance work.",
+        "The company said the move was agreed with Irish Ferries, the other firm which sails from the port."
+      ]
+    },
+    "hi": {
+      "title": "नए साल में होलीहेड पोर्ट पर दूसरा टर्मिनल फिर से खुलेगा",
+      "summary": "ब्रिटेन के दूसरे सबसे बड़े बंदरगाह को आंशिक रूप से मौसम की क्षति के कारण दो साल से अधिक समय से व्यवधान का सामना करना पड़ा है।",
+      "takeaways": [
+        "एंग्लेसी पर होलीहेड पोर्ट पर दो साल से अधिक का व्यवधान रहा है। ब्रिटेन का दूसरा सबसे व्यस्त यात्री नौका बंदरगाह तूफान से हुए नुकसान और \"बर्थिंग घटना\" के कारण दो साल से अधिक के व्यवधान के बाद नए साल में दो-बर्थ संचालन पर लौट आएगा।",
+        "एंग्लेसी पर होलीहेड पोर्ट के मालिक और संचालक स्टेना लाइन ने कहा कि इसकी दूसरी बर्थ 4 जनवरी 2027 से फिर से शुरू होगी, और इसे चल रहे रखरखाव कार्य में एक \"महत्वपूर्ण मील का पत्थर\" बताया।",
+        "बीबीसी विज्ञान एवं पर्यावरण से प्राप्त सत्यापित रिपोर्ट।"
+      ],
+      "body": [
+        "एंग्लिसी पर होलीहेड बंदरगाह पर दो साल से अधिक का व्यवधान रहा है",
+        "ब्रिटेन का दूसरा सबसे व्यस्त यात्री नौका बंदरगाह तूफान से हुए नुकसान और \"बर्थिंग घटना\" के कारण दो साल से अधिक के व्यवधान के बाद नए साल में दो-बर्थ परिचालन पर लौट आएगा।",
+        "एंग्लेसी पर होलीहेड पोर्ट के मालिक और संचालक स्टेना लाइन ने कहा कि इसकी दूसरी बर्थ 4 जनवरी 2027 से फिर से शुरू होगी, और इसे चल रहे रखरखाव कार्य में एक \"महत्वपूर्ण मील का पत्थर\" बताया।",
+        "कंपनी ने कहा कि इस कदम पर बंदरगाह से रवाना होने वाली दूसरी कंपनी आयरिश फेरीज़ के साथ सहमति बनी है।"
+      ]
+    }
+  },
+  {
+    "id": "nasa-s-space-station-research-advances-future-moon-mars-infrastructu-2026",
+    "slug": "nasa-s-space-station-research-advances-future-moon-mars-infrastructu-2026",
+    "category": "science",
+    "region": "US",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:30:00.000Z",
+    "updatedAt": "2026-12-10T17:37:55.672Z",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
+    "author": {
+      "name": "NASA Breaking News Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "NASA Breaking News",
+    "sourceUrl": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+    "readMinutes": 3,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Science",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "summary": "5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+      "takeaways": [
+        "Getting humans to the Moon and Mars is one challenge.",
+        "Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+        "Verified report sourced from NASA Breaking News."
+      ],
+      "body": [
+        "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will need to build and maintain infrastructure on the surface of the Moon or Mars.",
+        "From self-assembling structures to welding in space, the Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research sponsored by the agency and the International Space Station National Laboratory to explore innovative technologies that could help sustain a long-term human presence beyond Earth.",
+        "Imagine if large satellites and space habitats could robotically assemble themselves in space after launching in compact pieces. The Self-Assembling Robotic Modules for In-Space Infrastructure and Construction ( TESSERAE Gen 5 ) project is testing this concept with an autonomous swarm of tiles that use magnetic edges to create structures in space. Building on previous research developed by Aurelia Institute and managed through Rendezvous Robotics, this investigation tests a set of larger, lighter tiles that magnetically connect to assemble a full spherical structure aboard the space station. Autonomous assembly enables safer construction and frees up crew time for other tasks.",
+        "Future explorers also may be able to create structures on demand, reducing the need to launch bulky equipment from Earth and preserving valuable cargo space. In a collaboration between the University of Illinois Urbana-Champaign and Champaign-Urbana Aerospace, Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space. This investigation is evaluating a resin that can be stored for months and then hardened when needed using less time and energy than traditional epoxy-curing methods. This technology could give astronauts the ability to craft lightweight beams for communications equipment and structural components at future destinations."
+      ]
+    },
+    "hi": {
+      "title": "नासा का अंतरिक्ष स्टेशन अनुसंधान भविष्य के चंद्रमा, मंगल के बुनियादी ढांचे को आगे बढ़ाता है",
+      "summary": "5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+      "takeaways": [
+        "इंसानों को चंद्रमा और मंगल तक पहुंचाना एक चुनौती है।",
+        "वहां रहना एक और बात है, जिसमें पृथ्वी से दूर आवास बनाने, सामग्री निर्माण और उपकरणों की मरम्मत के नए तरीकों की आवश्यकता होती है।",
+        "नासा ब्रेकिंग न्यूज़ से प्राप्त सत्यापित रिपोर्ट।"
+      ],
+      "body": [
+        "इंसानों को चंद्रमा और मंगल तक पहुंचाना एक चुनौती है। वहां रहना एक और बात है, जिसमें पृथ्वी से दूर आवास बनाने, सामग्री निर्माण और उपकरणों की मरम्मत के नए तरीकों की आवश्यकता होती है। अंतर्राष्ट्रीय अंतरिक्ष स्टेशन पृथ्वी के गुरुत्वाकर्षण और सुरक्षात्मक वातावरण के बाहर प्रौद्योगिकी का परीक्षण करने के लिए एक अनूठा वातावरण प्रदान करता है, जो भविष्य के खोजकर्ताओं को चंद्रमा या मंगल की सतह पर बुनियादी ढांचे के निर्माण और रखरखाव के लिए आवश्यक उपकरणों और क्षमताओं को आगे बढ़ाने में मदद करता है।",
+        "स्वयं-संयोजन संरचनाओं से लेकर अंतरिक्ष में वेल्डिंग तक, नासा के लिए नॉर्थ्रॉप ग्रुम्मन कमर्शियल रिसप्लाई सर्विसेज 25 मिशन ने हाल ही में एजेंसी और अंतर्राष्ट्रीय अंतरिक्ष स्टेशन राष्ट्रीय प्रयोगशाला द्वारा प्रायोजित नवीन प्रौद्योगिकियों का पता लगाने के लिए नया शोध किया है जो पृथ्वी से परे दीर्घकालिक मानव उपस्थिति को बनाए रखने में मदद कर सकता है।",
+        "कल्पना करें कि क्या बड़े उपग्रह और अंतरिक्ष आवास कॉम्पैक्ट टुकड़ों में लॉन्च करने के बाद रोबोटिक रूप से खुद को अंतरिक्ष में इकट्ठा कर सकते हैं। इन-स्पेस इंफ्रास्ट्रक्चर एंड कंस्ट्रक्शन (टेस्सेरा जेन 5) प्रोजेक्ट के लिए सेल्फ-असेम्बलिंग रोबोटिक मॉड्यूल्स इस अवधारणा का परीक्षण टाइलों के एक स्वायत्त झुंड के साथ कर रहा है जो अंतरिक्ष में संरचनाएं बनाने के लिए चुंबकीय किनारों का उपयोग करते हैं। ऑरेलिया इंस्टीट्यूट द्वारा विकसित और रेंडेज़वस रोबोटिक्स के माध्यम से प्रबंधित पिछले शोध के आधार पर, यह जांच बड़े, हल्के टाइलों के एक सेट का परीक्षण करती है जो अंतरिक्ष स्टेशन पर एक पूर्ण गोलाकार संरचना को इकट्ठा करने के लिए चुंबकीय रूप से जुड़ते हैं। स्वायत्त संयोजन सुरक्षित निर्माण को सक्षम बनाता है और अन्य कार्यों के लिए चालक दल के समय को मुक्त करता है।",
+        "भविष्य के खोजकर्ता मांग पर संरचनाएं बनाने में भी सक्षम हो सकते हैं, जिससे पृथ्वी से भारी उपकरण लॉन्च करने की आवश्यकता कम हो जाएगी और मूल्यवान कार्गो स्थान को संरक्षित किया जा सकेगा। इलिनोइस विश्वविद्यालय अर्बाना-शैंपेन और शैंपेन-उरबाना एयरोस्पेस के बीच सहयोग में, वोयाजर रैपिड एक्सट्रूज़न अंतरिक्ष में मजबूत, हल्के कार्बन फाइबर संरचनाओं के उत्पादन के लिए एक विधि का परीक्षण करने के लिए माइक्रोग्रैविटी का उपयोग करता है। यह जांच एक ऐसे रेज़िन का मूल्यांकन कर रही है जिसे पारंपरिक एपॉक्सी-इलाज विधियों की तुलना में कम समय और ऊर्जा का उपयोग करके महीनों तक संग्रहीत किया जा सकता है और फिर आवश्यकता पड़ने पर कठोर किया जा सकता है। यह तकनीक अंतरिक्ष यात्रियों को भविष्य के गंतव्यों पर संचार उपकरणों और संरचनात्मक घटकों के लिए हल्के बीम तैयार करने की क्षमता प्रदान कर सकती है।"
+      ]
+    }
+  },
+  {
+    "id": "sad-day-for-tennis-gb-s-patten-on-men-s-doubles-cuts-2026",
+    "slug": "sad-day-for-tennis-gb-s-patten-on-men-s-doubles-cuts-2026",
+    "category": "sports",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:39:13.000Z",
+    "updatedAt": "2026-12-10T17:37:57.553Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f8da/live/b7f18f90-f4b7-11f1-adce-d13ac0b54061.jpg",
+    "author": {
+      "name": "BBC Sport Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/tennis/articles/cr4gn8g5j2djo?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Sports",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "'Sad day for tennis' - GB's Patten on men's doubles cuts",
+      "summary": "Britain's world number one Henry Patten says doubles players will lose their jobs as a result of changes made by the men's tour.",
+      "takeaways": [
+        "Henry Patten is a two-time Wimbledon champion with former partner Harri Heliovaara Britain&#x27;s world number one Henry Patten says doubles players will lose their jobs and \"the pathway will collapse\" as a result of changes made by the men&#x27;s tour.",
+        "Doubles players on the ATP Tour will have their share of prize money reduced from 20% to 15% from 2028.",
+        "Verified report sourced from BBC Sport."
+      ],
+      "body": [
+        "Henry Patten is a two-time Wimbledon champion with former partner Harri Heliovaara",
+        "Britain&#x27;s world number one Henry Patten says doubles players will lose their jobs and \"the pathway will collapse\" as a result of changes made by the men&#x27;s tour.",
+        "Doubles players on the ATP Tour will have their share of prize money reduced from 20% to 15% from 2028.",
+        "The ATP says around $9.2m (£7.08m) will instead be redirected into prize money offered to singles players."
+      ]
+    },
+    "hi": {
+      "title": "'टेनिस के लिए दुखद दिन' - पुरुष युगल में कटौती पर जीबी के पैटन",
+      "summary": "ब्रिटेन के विश्व नंबर एक हेनरी पैटन का कहना है कि पुरुष दौरे में किए गए बदलावों के परिणामस्वरूप युगल खिलाड़ी अपनी नौकरी खो देंगे।",
+      "takeaways": [
+        "हेनरी पैटन अपने पूर्व साथी हैरी हेलिओवारा के साथ दो बार के विंबलडन चैंपियन हैं। ब्रिटेन के विश्व के नंबर एक खिलाड़ी हेनरी पैटन का कहना है कि पुरुषों के दौरे में किए गए बदलावों के परिणामस्वरूप युगल खिलाड़ी अपनी नौकरी खो देंगे और \"रास्ता ध्वस्त हो जाएगा\"।",
+        "एटीपी टूर पर युगल खिलाड़ियों की पुरस्कार राशि में हिस्सेदारी 2028 से 20% से घटाकर 15% कर दी जाएगी।",
+        "सत्यापित रिपोर्ट बीबीसी स्पोर्ट से ली गई है।"
+      ],
+      "body": [
+        "हेनरी पैटन पूर्व साथी हैरी हेलिओवारा के साथ दो बार के विंबलडन चैंपियन हैं",
+        "ब्रिटेन के विश्व नंबर एक हेनरी पैटन का कहना है कि पुरुषों के दौरे में किए गए बदलावों के परिणामस्वरूप युगल खिलाड़ियों को अपनी नौकरी से हाथ धोना पड़ेगा और \"रास्ता ध्वस्त हो जाएगा\"।",
+        "एटीपी टूर पर युगल खिलाड़ियों की पुरस्कार राशि में हिस्सेदारी 2028 से 20% से घटाकर 15% कर दी जाएगी।",
+        "एटीपी का कहना है कि लगभग $9.2 मिलियन (£7.08 मिलियन) को एकल खिलाड़ियों को दी जाने वाली पुरस्कार राशि में पुनर्निर्देशित किया जाएगा।"
+      ]
+    }
+  },
+  {
+    "id": "tv-presenter-eamonn-holmes-dies-aged-67-2026",
+    "slug": "tv-presenter-eamonn-holmes-dies-aged-67-2026",
+    "category": "entertainment",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T15:50:29.000Z",
+    "updatedAt": "2026-12-10T17:38:02.597Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/537e/live/f66b9e00-f4b2-11f1-adce-d13ac0b54061.jpg",
+    "author": {
+      "name": "BBC Entertainment & Arts Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Entertainment & Arts",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Entertainment",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "TV presenter Eamonn Holmes dies aged 67",
+      "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+      "takeaways": [
+        "Broadcaster Eamonn Holmes, one of the UK&#x27;s best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.",
+        "Belfast-born Holmes co-presented ITV&#x27;s breakfast programme GMTV from 1993 to 2005, before presenting Sunrise on Sky News between 2005 and 2016.",
+        "Verified report sourced from BBC Entertainment & Arts."
+      ],
+      "body": [
+        "Broadcaster Eamonn Holmes, one of the UK&#x27;s best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.",
+        "Belfast-born Holmes co-presented ITV&#x27;s breakfast programme GMTV from 1993 to 2005, before presenting Sunrise on Sky News between 2005 and 2016.",
+        "He also co-hosted ITV&#x27;s This Morning with then-partner Ruth Langsford from 2006 to 2021, and from 2022 anchored the breakfast show on GB News.",
+        "In April 2026, the network announced that Holmes had suffered a stroke and was recovering in hospital."
+      ]
+    },
+    "hi": {
+      "title": "टीवी प्रस्तोता ईमोन होम्स का 67 वर्ष की आयु में निधन हो गया",
+      "summary": "दिस मॉर्निंग और जीएमटीवी जैसे शो की बदौलत होम्स यूके के सबसे प्रसिद्ध डे टाइम टीवी होस्ट में से एक थे।",
+      "takeaways": [
+        "Broadcaster Eamonn Holmes, one of the UK&#x27;s best-known breakfast and daytime TV presenters over several decades, has died at the age of 67.",
+        "Belfast-born Holmes co-presented ITV&#x27;s breakfast programme GMTV from 1993 to 2005, before presenting Sunrise on Sky News between 2005 and 2016.",
+        "Verified report sourced from BBC Entertainment & Arts."
+      ],
+      "body": [
+        "कई दशकों से ब्रिटेन के सबसे प्रसिद्ध नाश्ता और दिन के टीवी प्रस्तुतकर्ताओं में से एक, ब्रॉडकास्टर ईमोन होम्स का 67 वर्ष की आयु में निधन हो गया है।",
+        "बेलफास्ट में जन्मे होम्स ने 2005 और 2016 के बीच स्काई न्यूज पर सनराइज प्रस्तुत करने से पहले 1993 से 2005 तक आईटीवी के नाश्ता कार्यक्रम जीएमटीवी की सह-प्रस्तुति की।",
+        "उन्होंने 2006 से 2021 तक तत्कालीन पार्टनर रूथ लैंग्सफोर्ड के साथ आईटीवी के दिस मॉर्निंग की सह-मेजबानी भी की और 2022 से जीबी न्यूज पर ब्रेकफास्ट शो की एंकरिंग की।",
+        "अप्रैल 2026 में, नेटवर्क ने घोषणा की कि होम्स को स्ट्रोक हुआ था और वह अस्पताल में ठीक हो रहा था।"
+      ]
+    }
+  },
+  {
+    "id": "singapore-changi-airport-hack-sees-data-of-1-7-million-passengers-st-2026",
+    "slug": "singapore-changi-airport-hack-sees-data-of-1-7-million-passengers-st-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T17:08:35.000Z",
+    "updatedAt": "2026-12-10T17:38:04.649Z",
+    "image": "https://i.ytimg.com/vi/FBi4S_IihSk/maxresdefault.jpg",
+    "videoId": "FBi4S_IihSk",
+    "author": {
+      "name": "BBC News YouTube Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC News YouTube",
+    "sourceUrl": "https://www.youtube.com/shorts/FBi4S_IihSk",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "World",
+      "Global",
+      "Video"
+    ],
+    "en": {
+      "title": "Singapore Changi airport hack sees data of 1.7 million passengers stolen. #Asia #BBCNews",
+      "summary": "Singapore Changi airport hack sees data of 1.7 million passengers stolen. #Asia #BBCNews",
+      "takeaways": [
+        "Singapore Changi airport hack sees data of 1.7 million passengers stolen.",
+        "#Asia #BBCNews Reported via BBC News YouTube.",
+        "Verified report sourced from BBC News YouTube."
+      ],
+      "body": [
+        "Singapore Changi airport hack sees data of 1.7 million passengers stolen. #Asia #BBCNews",
+        "Reported via BBC News YouTube. Readers can review the primary source dispatch for full live updates and official statements."
+      ]
+    },
+    "hi": {
+      "title": "सिंगापुर चांगी हवाई अड्डे पर हैक से 17 लाख यात्रियों का डेटा चोरी हो गया। #एशिया #बीबीसीन्यूज़",
+      "summary": "सिंगापुर चांगी हवाई अड्डे पर हैक से 17 लाख यात्रियों का डेटा चोरी हो गया। #एशिया #बीबीसीन्यूज़",
+      "takeaways": [
+        "सिंगापुर चांगी हवाई अड्डे पर हैक से 17 लाख यात्रियों का डेटा चोरी हो गया।",
+        "#एशिया #बीबीसीन्यूज़ बीबीसी न्यूज़ यूट्यूब के माध्यम से रिपोर्ट किया गया।",
+        "सत्यापित रिपोर्ट बीबीसी न्यूज़ यूट्यूब से ली गई है।"
+      ],
+      "body": [
+        "सिंगापुर चांगी हवाई अड्डे पर हैक से 17 लाख यात्रियों का डेटा चोरी हो गया। #एशिया #बीबीसीन्यूज़",
+        "बीबीसी न्यूज़ यूट्यूब के माध्यम से रिपोर्ट किया गया। पाठक पूर्ण लाइव अपडेट और आधिकारिक बयानों के लिए प्राथमिक स्रोत प्रेषण की समीक्षा कर सकते हैं।"
+      ]
+    }
+  },
+  {
+    "id": "where-have-nigeria-s-young-voters-gone-dw-news-2026",
+    "slug": "where-have-nigeria-s-young-voters-gone-dw-news-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:33:22.000Z",
+    "updatedAt": "2026-12-10T17:38:05.961Z",
+    "image": "https://i.ytimg.com/vi/dCE9zOKWGwg/maxresdefault.jpg",
+    "videoId": "dCE9zOKWGwg",
+    "author": {
+      "name": "DW News YouTube Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "DW News YouTube",
+    "sourceUrl": "https://www.youtube.com/watch?v=dCE9zOKWGwg",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "World",
+      "Global",
+      "Video"
+    ],
+    "en": {
+      "title": "Where have Nigeria's young voters gone? | DW News",
+      "summary": "Young Nigerians helped transform the 2023 election campaign. Now, with familiar political heavyweights back in the race, many seem to have lost their enthusiasm.",
+      "takeaways": [
+        "Young Nigerians helped transform the 2023 election campaign.",
+        "Now, with familiar political heavyweights back in the race, many seem to have lost their enthusiasm.",
+        "Verified report sourced from DW News YouTube."
+      ],
+      "body": [
+        "Young Nigerians helped transform the 2023 election campaign. Now, with familiar political heavyweights back in the race, many seem to have lost their enthusiasm. What changed? DW's Amaka Okoye investigates. #dwafrica #dwcurrentaffairs #nigeriayouth #elections Chapters: 00:00 Why Nigeria’s youth vote has vanished ahead of the 2027 election 00:51 Nigeria's presidential race returns with familiar candidates 01:26 From political activism to voter disillusionment: Somkele's story 03:46 Disappointment across party lines after Bola Tinubu's victory 04:59 Why some young Nigerians say they will not vote in 2027 06:25 Cynthia Mbamalu on youth frustration with Nigeria's political elite 13:00 7 million fewer young voters: Trust in elections under scrutiny 16:00 Can Nigeria's democracy win back young voters? For more news go to: http://www.dw.com/en/ Follow DW on social media: ►Instagram: https://www.instagram.com/dwnews ►TikTok: https://www.tiktok.com/@dwnews ►Facebook: https://www.facebook.com/deutschewellenews/ ►Twitter: https://twitter.com/dwnews ►Reddit: https://www.reddit.com/user/DWNews/ Für Videos in deutscher Sprache besuchen Sie: https://www.youtube.com/dwdeutsch Subscribe: https://ww",
+        "Reported via DW News YouTube. Readers can review the primary source dispatch for full live updates and official statements."
+      ]
+    },
+    "hi": {
+      "title": "कहां गए नाइजीरिया के युवा मतदाता? | डीडब्ल्यू न्यूज",
+      "summary": "युवा नाइजीरियाई लोगों ने 2023 के चुनाव अभियान को बदलने में मदद की। अब, परिचित राजनीतिक दिग्गजों के दौड़ में वापस आ जाने से, ऐसा लगता है कि कई लोगों ने अपना उत्साह खो दिया है।",
+      "takeaways": [
+        "युवा नाइजीरियाई लोगों ने 2023 के चुनाव अभियान को बदलने में मदद की।",
+        "अब, परिचित राजनीतिक दिग्गजों के दौड़ में वापस आ जाने से, ऐसा लगता है कि कई लोगों ने अपना उत्साह खो दिया है।",
+        "सत्यापित रिपोर्ट डीडब्ल्यू न्यूज यूट्यूब से ली गई है।"
+      ],
+      "body": [
+        "युवा नाइजीरियाई लोगों ने 2023 के चुनाव अभियान को बदलने में मदद की। अब, परिचित राजनीतिक दिग्गजों के दौड़ में वापस आ जाने से, ऐसा लगता है कि कई लोगों ने अपना उत्साह खो दिया है। क्या बदल गया? डीडब्ल्यू की अमाका ओकोय ने की पड़ताल. #dwafrica #dwcurrentaffairs #nigeriayouth #elections चैप्टर: 00:00 क्यों नाइजीरिया का युवा वोट 2027 के चुनाव से पहले गायब हो गया है 00:51 नाइजीरिया की राष्ट्रपति पद की दौड़ परिचित उम्मीदवारों के साथ लौट आई है 01:26 राजनीतिक सक्रियता से लेकर मतदाता मोहभंग तक: सोमकेले की कहानी 03:46 बोला टीनुबू की जीत के बाद पार्टी लाइनों में निराशा 04:59 कुछ क्यों युवा नाइजीरियाई कहते हैं कि वे 2027 में मतदान नहीं करेंगे 06:25 नाइजीरिया के राजनीतिक अभिजात वर्ग के साथ युवाओं की निराशा पर सिंथिया एमबीएमालु 13:00 7 मिलियन कम युवा मतदाता: चुनावों में विश्वास जांच के दायरे में है 16:00 क्या नाइजीरिया का लोकतंत्र युवा मतदाताओं को वापस जीत सकता है? अधिक खबरों के लिए यहां जाएं: http://www.dw.com/en/ सोशल मीडिया पर DW को फॉलो करें: ►इंस्टाग्राम: https://www.instagram.com/dwnews ►TikTok: https://www.tiktok.com/@dwnews ►Facebook: https://www.facebook.com/deutschewellenews/ ►Twitter: https://twitter.com/dwnews ►Reddit: https://www.reddit.com/user/DWNews/ ड्यूशचर स्प्रेचे बेसुचेन में अन्य वीडियो: https://www.youtube.com/dwdeutsch सदस्यता लें: https://ww",
+        "डीडब्ल्यू न्यूज यूट्यूब के माध्यम से रिपोर्ट की गई। पाठक पूर्ण लाइव अपडेट और आधिकारिक बयानों के लिए प्राथमिक स्रोत प्रेषण की समीक्षा कर सकते हैं।"
+      ]
+    }
+  },
+  {
+    "id": "elephants-join-search-for-indian-tiger-on-the-loose-for-six-days-2026",
+    "slug": "elephants-join-search-for-indian-tiger-on-the-loose-for-six-days-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T09:53:36.000Z",
+    "updatedAt": "2026-12-10T17:38:11.060Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a39/live/5746a950-f46c-11f1-a84a-317f12e8f123.jpg",
+    "author": {
+      "name": "BBC India Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC India",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "India",
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+      "takeaways": [
+        "Two trained elephants have been called in to aide the tiger search operation Two elephants have been brought in to help search for a Bengal tiger that escaped from a wildlife rescue centre in the southern Indian state of Tamil Nadu six days ago.",
+        "The elephants, Bomman and Giri, arrived at the centre on Wednesday and will join forest officials, commandos and wildlife trackers in the search for the animal.",
+        "Verified report sourced from BBC India."
+      ],
+      "body": [
+        "Two trained elephants have been called in to aide the tiger search operation",
+        "Two elephants have been brought in to help search for a Bengal tiger that escaped from a wildlife rescue centre in the southern Indian state of Tamil Nadu six days ago.",
+        "The elephants, Bomman and Giri, arrived at the centre on Wednesday and will join forest officials, commandos and wildlife trackers in the search for the animal.",
+        "The 12-year-old tiger - officially identified as GFD22 - escaped from a wildlife rescue centre near Chennai on Saturday."
+      ]
+    },
+    "hi": {
+      "title": "हाथी छह दिनों तक खुले में भारतीय बाघ की तलाश में जुटे रहे",
+      "summary": "सैकड़ों अधिकारी, कमांडो और वन्यजीव ट्रैकर पहले से ही दक्षिण भारत में बाघ की तलाश कर रहे हैं।",
+      "takeaways": [
+        "Two trained elephants have been called in to aide the tiger search operation Two elephants have been brought in to help search for a Bengal tiger that escaped from a wildlife rescue centre in the southern Indian state of Tamil Nadu six days ago.",
+        "The elephants, Bomman and Giri, arrived at the centre on Wednesday and will join forest officials, commandos and wildlife trackers in the search for the animal.",
+        "Verified report sourced from BBC India."
+      ],
+      "body": [
+        "बाघ खोज अभियान में सहायता के लिए दो प्रशिक्षित हाथियों को बुलाया गया है",
+        "छह दिन पहले दक्षिणी भारतीय राज्य तमिलनाडु के एक वन्यजीव बचाव केंद्र से भाग निकले बंगाल टाइगर की खोज में मदद के लिए दो हाथियों को लाया गया है।",
+        "हाथी, बोम्मन और गिरी, बुधवार को केंद्र में पहुंचे और जानवर की तलाश में वन अधिकारियों, कमांडो और वन्यजीव ट्रैकर्स के साथ शामिल होंगे।",
+        "12 वर्षीय बाघ - आधिकारिक तौर पर जीएफडी22 के रूप में पहचाना गया - शनिवार को चेन्नई के पास एक वन्यजीव बचाव केंद्र से भाग गया।"
+      ]
+    }
+  },
+  {
+    "id": "tory-anger-over-reform-attack-on-mp-who-missed-vote-for-mother-s-fun-2026",
+    "slug": "tory-anger-over-reform-attack-on-mp-who-missed-vote-for-mother-s-fun-2026",
+    "category": "politics",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:08:25.000Z",
+    "updatedAt": "2026-12-10T17:38:16.674Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7118/live/7aebac90-f4a6-11f1-a11e-7d1d67700488.jpg",
+    "author": {
+      "name": "BBC UK & Global Politics Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC UK & Global Politics",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9q82xw3ge7o?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Politics",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Tory anger over Reform attack on MP who missed vote for mother's funeral",
+      "summary": "Richard Holden says the advert was \"disgusting\", but Reform says it was unaware of his circumstances.",
+      "takeaways": [
+        "Richard Holden, shadow transport secretary, criticised the advert Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
+        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
+        "Verified report sourced from BBC UK & Global Politics."
+      ],
+      "body": [
+        "Richard Holden, shadow transport secretary, criticised the advert",
+        "Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
+        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
+        "Holden told the BBC that Reform&#x27;s actions were \"beneath contempt\", while Conservative leader Kemi Badenoch said it showed a lack of \"decency\"."
+      ]
+    },
+    "hi": {
+      "title": "मां के अंतिम संस्कार में वोट देने से चूके सांसद पर सुधारवादी हमले पर टोरी का गुस्सा",
+      "summary": "रिचर्ड होल्डन का कहना है कि विज्ञापन \"घृणित\" था, लेकिन रिफॉर्म का कहना है कि यह उनकी परिस्थितियों से अनजान था।",
+      "takeaways": [
+        "Richard Holden, shadow transport secretary, criticised the advert Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
+        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
+        "Verified report sourced from BBC UK & Global Politics."
+      ],
+      "body": [
+        "Richard Holden, shadow transport secretary, criticised the advert",
+        "Reform UK has taken down a social media advert targeting a Conservative MP after he missed a House of Commons vote to attend his mother&#x27;s funeral.",
+        "The advert on Facebook said Richard Holden \"refused to stand up to Burnham&#x27;s Brexit betrayal\" by not voting earlier this week on the prime minister&#x27;s EU reset deal.",
+        "Holden told the BBC that Reform&#x27;s actions were \"beneath contempt\", while Conservative leader Kemi Badenoch said it showed a lack of \"decency\"."
+      ]
+    }
+  },
+  {
+    "id": "sports-store-gutted-in-coimbatore-2026",
+    "slug": "sports-store-gutted-in-coimbatore-2026",
+    "category": "local",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T17:29:41.000Z",
+    "updatedAt": "2026-12-10T17:38:17.547Z",
+    "image": "https://th-i.thgim.com/public/incoming/grapnu/article71801227.ece/alternates/LANDSCAPE_1200/DSC_3191.JPG",
+    "author": {
+      "name": "The Hindu Cities & Local Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu Cities & Local",
+    "sourceUrl": "https://www.thehindu.com/news/cities/Coimbatore/sports-store-gutted-in-coimbatore/article71801187.ece",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Local",
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Sports store gutted in Coimbatore",
+      "summary": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
+      "takeaways": [
+        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
+        "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified report sourced from The Hindu Cities & Local."
+      ],
+      "body": [
+        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription",
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "First Day First Show News and reviews from the world of cinema and streaming.",
+        "Today&#039;s Cache Your download of the top 5 technology stories of the day."
+      ]
+    },
+    "hi": {
+      "title": "कोयंबटूर में स्पोर्ट्स स्टोर जलकर खाक हो गया",
+      "summary": "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
+      "takeaways": [
+        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है।",
+        "सदस्यता के साथ इन्हें अनलॉक करें विश्व मामलों को भारतीय दृष्टिकोण से देखते हुए भारत का दृष्टिकोण।",
+        "सत्यापित रिपोर्ट द हिंदू सिटीज़ एंड लोकल से ली गई है।"
+      ],
+      "body": [
+        "प्रीमियम कहानियों, संपादकीय, राय और बहुत कुछ के साथ-साथ खाता सदस्यता लाभ भी मिलता है। इन्हें सदस्यता के साथ अनलॉक करें",
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
+        "आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड।"
+      ]
+    }
+  },
+  {
+    "id": "iceland-supermarket-bought-jet-before-boss-was-made-uk-cost-of-livin-2026",
+    "slug": "iceland-supermarket-bought-jet-before-boss-was-made-uk-cost-of-livin-2026",
+    "category": "business",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T14:17:21.000Z",
+    "updatedAt": "2026-12-10T17:38:19.070Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+    "author": {
+      "name": "BBC Business Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Business",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "takeaways": [
+        "Supermarket chain Iceland splashed out on a private jet shortly before its boss was made the UK government&#x27;s cost-of-living champion.",
+        "The aircraft, which had a list price of $46m (£35m) in the second quarter of 2025, was bought in December last year, and is due to be delivered by August next year, according to a Companies House filing , external .",
+        "Verified report sourced from BBC Business."
+      ],
+      "body": [
+        "Supermarket chain Iceland splashed out on a private jet shortly before its boss was made the UK government&#x27;s cost-of-living champion.",
+        "The aircraft, which had a list price of $46m (£35m) in the second quarter of 2025, was bought in December last year, and is due to be delivered by August next year, according to a Companies House filing , external .",
+        "The purchase was made before Iceland boss Lord Richard Walker was appointed Sir Keir Starmer&#x27;s cost-of-living tsar , external in February.",
+        "Iceland said the jet was \"simply a replacement\", adding that it had been using executive jets for 40 years."
+      ]
+    },
+    "hi": {
+      "title": "बॉस को यूके कॉस्ट-ऑफ़-लिविंग चैंपियन बनाए जाने से पहले आइसलैंड सुपरमार्केट ने जेट खरीदा था",
+      "summary": "आइसलैंड ने अपने मालिक को सरकार का निर्वाह-निर्वाह ज़ार बनाए जाने से कुछ ही समय पहले एक निजी कार्यकारी जेट खरीदा था।",
+      "takeaways": [
+        "सुपरमार्केट श्रृंखला आइसलैंड ने अपने बॉस को यूके सरकार द्वारा जीवनयापन की लागत का चैंपियन बनाए जाने से कुछ समय पहले ही एक निजी जेट पर उड़ान भरी थी।",
+        "विमान, जिसकी सूची कीमत 2025 की दूसरी तिमाही में $46 मिलियन (£35 मिलियन) थी, पिछले साल दिसंबर में खरीदा गया था, और कंपनी हाउस फाइलिंग, बाहरी के अनुसार, अगले साल अगस्त तक वितरित किया जाना है।",
+        "सत्यापित रिपोर्ट बीबीसी बिज़नेस से ली गई है।"
+      ],
+      "body": [
+        "सुपरमार्केट श्रृंखला आइसलैंड ने अपने बॉस को यूके सरकार द्वारा जीवनयापन की लागत का चैंपियन बनाए जाने से कुछ समय पहले ही एक निजी जेट पर उड़ान भरी थी।",
+        "विमान, जिसकी सूची कीमत 2025 की दूसरी तिमाही में $46 मिलियन (£35 मिलियन) थी, पिछले साल दिसंबर में खरीदा गया था, और कंपनी हाउस फाइलिंग, बाहरी के अनुसार, अगले साल अगस्त तक वितरित किया जाना है।",
+        "यह खरीदारी फरवरी में आइसलैंड के बॉस लॉर्ड रिचर्ड वॉकर को सर कीर स्टार्मर के जीवन-यापन की लागत का राजा नियुक्त किए जाने से पहले की गई थी।",
+        "आइसलैंड ने कहा कि जेट \"बस एक प्रतिस्थापन\" था, यह कहते हुए कि वह 40 वर्षों से कार्यकारी जेट का उपयोग कर रहा था।"
+      ]
+    }
+  },
+  {
+    "id": "hargreaves-lansdown-customers-struggle-to-access-checking-service-af-2026",
+    "slug": "hargreaves-lansdown-customers-struggle-to-access-checking-service-af-2026",
+    "category": "technology",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T13:26:22.000Z",
+    "updatedAt": "2026-12-10T17:38:23.299Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f3a9/live/b75a9070-f49b-11f1-9cf6-916ee17e48f6.jpg",
+    "author": {
+      "name": "BBC Technology Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Technology",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "takeaways": [
+        "Hargreaves Lansdown customers affected by a cyber-attack on the investment platform say they are \"extremely worried\" and struggling to access extra protections offered by the firm.",
+        "Speaking to the BBC&#x27;s Your Voice, Tracey Norton, in Lincoln, said she felt \"very exposed\" after she was told hackers could have details like her date of birth and national insurance number.",
+        "Verified report sourced from BBC Technology."
+      ],
+      "body": [
+        "Hargreaves Lansdown customers affected by a cyber-attack on the investment platform say they are \"extremely worried\" and struggling to access extra protections offered by the firm.",
+        "Speaking to the BBC&#x27;s Your Voice, Tracey Norton, in Lincoln, said she felt \"very exposed\" after she was told hackers could have details like her date of birth and national insurance number.",
+        "Others said the link to a credit and identity monitoring service provided in an email for affected clients did not work, with many who tried it several times locked out and told to retry in seven days.",
+        "The firm said the incident, disclosed on Wednesday, had been \"contained and resolved\" with \"no ongoing unauthorised access\"."
+      ]
+    },
+    "hi": {
+      "title": "साइबर हमले के बाद हरग्रीव्स लैंसडाउन के ग्राहकों को चेकिंग सेवा तक पहुंचने के लिए संघर्ष करना पड़ा",
+      "summary": "ग्राहक बीबीसी को बताते हैं कि वे उस क्रेडिट और पहचान निगरानी सेवा तक पहुंचने के लिए संघर्ष कर रहे हैं जिसकी ओर फर्म ने उन्हें निर्देशित किया है।",
+      "takeaways": [
+        "निवेश मंच पर साइबर हमले से प्रभावित हरग्रीव्स लैंसडाउन के ग्राहकों का कहना है कि वे \"बेहद चिंतित\" हैं और फर्म द्वारा दी गई अतिरिक्त सुरक्षा तक पहुंचने के लिए संघर्ष कर रहे हैं।",
+        "बीबीसी के योर वॉइस से बात करते हुए, लिंकन में ट्रेसी नॉर्टन ने कहा कि जब उन्हें बताया गया कि हैकर्स के पास उनकी जन्मतिथि और राष्ट्रीय बीमा नंबर जैसी जानकारी हो सकती है, तो उन्हें \"बहुत उजागर\" महसूस हुआ।",
+        "बीबीसी टेक्नोलॉजी से प्राप्त सत्यापित रिपोर्ट।"
+      ],
+      "body": [
+        "निवेश मंच पर साइबर हमले से प्रभावित हरग्रीव्स लैंसडाउन के ग्राहकों का कहना है कि वे \"बेहद चिंतित\" हैं और फर्म द्वारा दी गई अतिरिक्त सुरक्षा तक पहुंचने के लिए संघर्ष कर रहे हैं।",
+        "Speaking to the BBC's Your Voice, Tracey Norton, in Lincoln, said she felt \"very exposed\" after she was told hackers could have details like her date of birth and national insurance number.",
+        "Others said the link to a credit and identity monitoring service provided in an email for affected clients did not work, with many who tried it several times locked out and told to retry in seven days.",
+        "फर्म ने कहा कि घटना, जिसका बुधवार को खुलासा किया गया, को \"किसी भी अनधिकृत पहुंच के बिना\" नियंत्रित और हल कर लिया गया है।"
+      ]
+    }
+  },
+  {
+    "id": "why-met-office-scientists-truly-shocked-by-record-2027-heat-forecast-2026",
+    "slug": "why-met-office-scientists-truly-shocked-by-record-2027-heat-forecast-2026",
+    "category": "science",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T11:22:42.000Z",
+    "updatedAt": "2026-12-10T17:38:25.966Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
+    "author": {
+      "name": "BBC Science & Environment Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Science & Environment",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Science",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+      "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+      "takeaways": [
+        "The Met Office has predicted that 2027 will be the hottest year ever recorded.",
+        "Rising global temperatures are not surprising given our continued production of planet-warming gases from burning fossil fuels.",
+        "Verified report sourced from BBC Science & Environment."
+      ],
+      "body": [
+        "The Met Office has predicted that 2027 will be the hottest year ever recorded.",
+        "Rising global temperatures are not surprising given our continued production of planet-warming gases from burning fossil fuels.",
+        "But the scientists behind the forecast say they \"are truly shocked\" by the scale of the increase.",
+        "Average global temperatures next year they are forecasting to be 1.7C above pre-industrial levels, 0.15C higher than the record set in 2024 - typically we only see incremental increases a tenth of that."
+      ]
+    },
+    "hi": {
+      "title": "2027 की रिकॉर्ड गर्मी के पूर्वानुमान से मौसम विभाग के वैज्ञानिक वास्तव में 'स्तब्ध' क्यों हैं?",
+      "summary": "मानव-प्रेरित जलवायु परिवर्तन के शीर्ष पर अल नीनो के कारण वैश्विक तापमान नए स्तर तक बढ़ने का अनुमान है।",
+      "takeaways": [
+        "मौसम कार्यालय ने भविष्यवाणी की है कि 2027 अब तक का सबसे गर्म वर्ष होगा।",
+        "जीवाश्म ईंधन जलाने से ग्रह को गर्म करने वाली गैसों के हमारे निरंतर उत्पादन को देखते हुए, वैश्विक तापमान में वृद्धि आश्चर्यजनक नहीं है।",
+        "बीबीसी विज्ञान एवं पर्यावरण से प्राप्त सत्यापित रिपोर्ट।"
+      ],
+      "body": [
+        "मौसम कार्यालय ने भविष्यवाणी की है कि 2027 अब तक का सबसे गर्म वर्ष होगा।",
+        "जीवाश्म ईंधन जलाने से ग्रह को गर्म करने वाली गैसों के हमारे निरंतर उत्पादन को देखते हुए, वैश्विक तापमान में वृद्धि आश्चर्यजनक नहीं है।",
+        "लेकिन पूर्वानुमान लगाने वाले वैज्ञानिकों का कहना है कि वे वृद्धि के पैमाने से \"वास्तव में हैरान\" हैं।",
+        "अगले वर्ष औसत वैश्विक तापमान पूर्व-औद्योगिक स्तरों से 1.7C ऊपर, 2024 में निर्धारित रिकॉर्ड से 0.15C अधिक होने का अनुमान है - आम तौर पर हम केवल इसका दसवां हिस्सा ही वृद्धिशील वृद्धि देखते हैं।"
+      ]
+    }
+  },
+  {
+    "id": "sherrock-had-36-in-normal-account-and-501-000-in-another-2026",
+    "slug": "sherrock-had-36-in-normal-account-and-501-000-in-another-2026",
+    "category": "sports",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:28:06.000Z",
+    "updatedAt": "2026-12-10T17:38:30.189Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1b34/live/9e0b2590-f4b3-11f1-adce-d13ac0b54061.jpg",
+    "author": {
+      "name": "BBC Sport Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Sport",
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Sports",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Sherrock had £36 in 'normal' account and £501,000 in another",
+      "summary": "Fallon Sherrock says she had £36 in her \"normal account\" and £501,000 in another after beating Luke Littler in a single-leg challenge.",
+      "takeaways": [
+        "Sherrock will be playing in the World Darts Championship later this month Fallon Sherrock says she had £36 in her \"normal account\" and £501,000 in another in the wake of beating Luke Littler in a single-leg challenge.",
+        "Sherrock won the Netflix special &#x27;Beat Luke Littler&#x27;, which involved &#x27;amateurs&#x27; trying to beat the two-time reigning world champion in a one-off leg for the cash prize of just over half-a-million.",
+        "Verified report sourced from BBC Sport."
+      ],
+      "body": [
+        "Sherrock will be playing in the World Darts Championship later this month",
+        "Fallon Sherrock says she had £36 in her \"normal account\" and £501,000 in another in the wake of beating Luke Littler in a single-leg challenge.",
+        "Sherrock won the Netflix special &#x27;Beat Luke Littler&#x27;, which involved &#x27;amateurs&#x27; trying to beat the two-time reigning world champion in a one-off leg for the cash prize of just over half-a-million.",
+        "\"It&#x27;s mental. I think, when it [the prize money] went in, I had like £36 in my normal account and then in the account underneath, it had £501,000,\" said Sherrock."
+      ]
+    },
+    "hi": {
+      "title": "शेरॉक के 'सामान्य' खाते में £36 और दूसरे खाते में £501,000 थे",
+      "summary": "फॉलन शेरॉक का कहना है कि ल्यूक लिटलर को सिंगल-लेग चैलेंज में हराने के बाद उनके \"सामान्य खाते\" में £36 और दूसरे खाते में £501,000 थे।",
+      "takeaways": [
+        "शेरॉक इस महीने के अंत में विश्व डार्ट्स चैंपियनशिप में खेलेगी। फॉलन शेरॉक का कहना है कि सिंगल-लेग चैलेंज में ल्यूक लिटलर को हराने के बाद उसके \"सामान्य खाते\" में £36 और दूसरे खाते में £501,000 थे।",
+        "शेरॉक ने नेटफ्लिक्स स्पेशल 'बीट ल्यूक लिटलर' जीता, जिसमें आधे मिलियन से अधिक के नकद पुरस्कार के लिए दो बार के विश्व चैंपियन को वन-ऑफ लेग में हराने की कोशिश करने वाले 'शौकिया' शामिल थे।",
+        "सत्यापित रिपोर्ट बीबीसी स्पोर्ट से ली गई है।"
+      ],
+      "body": [
+        "शेरॉक इस महीने के अंत में विश्व डार्ट्स चैम्पियनशिप में खेलेंगे",
+        "फॉलन शेरॉक का कहना है कि सिंगल-लेग चैलेंज में ल्यूक लिटलर को हराने के बाद उनके \"सामान्य खाते\" में £36 और दूसरे खाते में £501,000 थे।",
+        "शेरॉक ने नेटफ्लिक्स स्पेशल 'बीट ल्यूक लिटलर' जीता, जिसमें आधे मिलियन से अधिक के नकद पुरस्कार के लिए दो बार के विश्व चैंपियन को वन-ऑफ लेग में हराने की कोशिश करने वाले 'शौकिया' शामिल थे।",
+        "शेरॉक ने कहा, \"यह मानसिक है। मुझे लगता है, जब यह (पुरस्कार राशि) आई, तो मेरे सामान्य खाते में £36 थे और उसके नीचे के खाते में £501,000 थे।\""
+      ]
+    }
+  },
+  {
+    "id": "eamonn-holmes-the-belfast-charmer-who-made-broadcasting-look-effortl-2026",
+    "slug": "eamonn-holmes-the-belfast-charmer-who-made-broadcasting-look-effortl-2026",
+    "category": "entertainment",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T15:35:47.000Z",
+    "updatedAt": "2026-12-10T17:38:39.160Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/188b/live/1d01e4b0-f4b4-11f1-adce-d13ac0b54061.jpg",
+    "author": {
+      "name": "BBC Entertainment & Arts Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Entertainment & Arts",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cly5l45z54go?at_medium=RSS&at_campaign=rss",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "Entertainment",
+      "Global",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
+      "summary": "The veteran broadcaster was best known for his breakfast show presenting and stint on ITV's This Morning.",
+      "takeaways": [
+        "Holmes, pictured here in 1998, was a manager at Primark before embarking on a career in journalism Eamonn Holmes, who has died at the age of 67, loved life in the spotlight.",
+        "Anchoring breakfast television is difficult and the job is to make it look easy.",
+        "Verified report sourced from BBC Entertainment & Arts."
+      ],
+      "body": [
+        "Holmes, pictured here in 1998, was a manager at Primark before embarking on a career in journalism",
+        "Eamonn Holmes, who has died at the age of 67, loved life in the spotlight.",
+        "Anchoring breakfast television is difficult and the job is to make it look easy. For decades, early risers switched on their television sets and were greeted by his gentle Irish charm.",
+        "A natural broadcaster, he began presenting news and sport programmes on Ulster Television, before becoming one of the youngest regional anchors on ITV."
+      ]
+    },
+    "hi": {
+      "title": "एमानो होम्स: बेलफ़ास्ट का आकर्षक व्यक्ति जिसने प्रसारण को सहज बना दिया",
+      "summary": "अनुभवी प्रसारक को उनके ब्रेकफास्ट शो की प्रस्तुति और आईटीवी के दिस मॉर्निंग में प्रस्तुति के लिए जाना जाता था।",
+      "takeaways": [
+        "होम्स, जिसका चित्र यहां 1998 में दिखाया गया है, पत्रकारिता में अपना करियर शुरू करने से पहले प्राइमार्क में प्रबंधक थे, एमानो होम्स, जिनकी 67 वर्ष की आयु में मृत्यु हो गई है, को सुर्खियों में रहना पसंद था।",
+        "नाश्ते के टेलीविजन की एंकरिंग करना कठिन है और काम इसे आसान बनाना है।",
+        "सत्यापित रिपोर्ट बीबीसी एंटरटेनमेंट एंड आर्ट्स से ली गई है।"
+      ],
+      "body": [
+        "होम्स, जिसका चित्र यहां 1998 में दिखाया गया है, पत्रकारिता में अपना करियर शुरू करने से पहले प्राइमार्क में मैनेजर था।",
+        "एमानो होम्स, जिनकी 67 वर्ष की आयु में मृत्यु हो गई, को सुर्खियों में रहना पसंद था।",
+        "नाश्ते के टेलीविजन की एंकरिंग करना कठिन है और काम इसे आसान बनाना है। दशकों तक, जल्दी उठने वाले लोग अपने टेलीविजन सेट चालू कर लेते थे और उनके सौम्य आयरिश आकर्षण से उनका स्वागत किया जाता था।",
+        "एक स्वाभाविक प्रसारक, आईटीवी पर सबसे कम उम्र के क्षेत्रीय एंकरों में से एक बनने से पहले, उन्होंने अल्स्टर टेलीविज़न पर समाचार और खेल कार्यक्रम प्रस्तुत करना शुरू किया।"
+      ]
+    }
+  },
+  {
+    "id": "the-apprentice-star-making-millions-from-unproven-wellness-technique-2026",
+    "slug": "the-apprentice-star-making-millions-from-unproven-wellness-technique-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T16:18:11.000Z",
+    "updatedAt": "2026-12-10T17:38:43.267Z",
+    "image": "https://i.ytimg.com/vi/LwLRUeIWzP0/maxresdefault.jpg",
+    "videoId": "LwLRUeIWzP0",
+    "author": {
+      "name": "BBC News YouTube Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC News YouTube",
+    "sourceUrl": "https://www.youtube.com/watch?v=LwLRUeIWzP0",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "World",
+      "Global",
+      "Video"
+    ],
+    "en": {
+      "title": "The Apprentice star making ‘millions’ from unproven wellness techniques | BBC News",
+      "summary": "Selling the power of positive thinking. Reporter Dan O’Donoghue investigates wellness business Belief Coding, the creation of former BBC Apprentice candidate Jessica Cunningham.",
+      "takeaways": [
+        "Selling the power of positive thinking.",
+        "Reporter Dan O’Donoghue investigates wellness business Belief Coding, the creation of former BBC Apprentice candidate Jessica Cunningham.",
+        "Verified report sourced from BBC News YouTube."
+      ],
+      "body": [
+        "Selling the power of positive thinking. Reporter Dan O’Donoghue investigates wellness business Belief Coding, the creation of former BBC Apprentice candidate Jessica Cunningham. Dan investigates claims by the company that its methods are grounded in science and that they can be used to help with illnesses from cancer, Alzheimer’s and epilepsy to depression and addiction. Contains some upsetting scenes For information and support for some of the issues covered in our programmes can be found at bbcco.uk/actionline Subscribe to our channel here: https://bbc.in/bbcnews For the latest news download the BBC News app or visit BBC.com/news #BBCNews",
+        "Reported via BBC News YouTube. Readers can review the primary source dispatch for full live updates and official statements."
+      ]
+    },
+    "hi": {
+      "title": "अप्रेंटिस सितारा अप्रमाणित कल्याण तकनीकों से 'लाखों' कमा रहा है | बीबीसी समाचार",
+      "summary": "सकारात्मक सोच की शक्ति बेचना. रिपोर्टर डैन ओ डोनोग्यू ने बीबीसी के पूर्व अपरेंटिस उम्मीदवार जेसिका कनिंघम की रचना, वेलनेस बिजनेस बिलीफ कोडिंग की जांच की।",
+      "takeaways": [
+        "सकारात्मक सोच की शक्ति बेचना.",
+        "रिपोर्टर डैन ओ डोनोग्यू ने बीबीसी के पूर्व अपरेंटिस उम्मीदवार जेसिका कनिंघम की रचना, वेलनेस बिजनेस बिलीफ कोडिंग की जांच की।",
+        "सत्यापित रिपोर्ट बीबीसी न्यूज़ यूट्यूब से ली गई है।"
+      ],
+      "body": [
+        "सकारात्मक सोच की शक्ति बेचना. रिपोर्टर डैन ओ डोनोग्यू ने बीबीसी के पूर्व अपरेंटिस उम्मीदवार जेसिका कनिंघम की रचना, वेलनेस बिजनेस बिलीफ कोडिंग की जांच की। डैन कंपनी के दावों की जांच करते हैं कि इसके तरीके विज्ञान पर आधारित हैं और उनका उपयोग कैंसर, अल्जाइमर और मिर्गी से लेकर अवसाद और लत जैसी बीमारियों में मदद के लिए किया जा सकता है। इसमें कुछ परेशान करने वाले दृश्य शामिल हैं हमारे कार्यक्रमों में शामिल कुछ मुद्दों की जानकारी और समर्थन के लिए bbcco.uk/actionline पर पाया जा सकता है हमारे चैनल को यहां सब्सक्राइब करें: https://bbc.in/bbcnews नवीनतम समाचारों के लिए बीबीसी समाचार ऐप डाउनलोड करें या BBC.com/news #BBCNews पर जाएं",
+        "बीबीसी न्यूज़ यूट्यूब के माध्यम से रिपोर्ट किया गया। पाठक पूर्ण लाइव अपडेट और आधिकारिक बयानों के लिए प्राथमिक स्रोत प्रेषण की समीक्षा कर सकते हैं।"
+      ]
+    }
+  },
+  {
+    "id": "putin-warns-russia-will-deploy-military-to-defend-kaliningrad-region-2026",
+    "slug": "putin-warns-russia-will-deploy-military-to-defend-kaliningrad-region-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T14:08:00.000Z",
+    "updatedAt": "2026-12-10T17:38:45.598Z",
+    "image": "https://i.ytimg.com/vi/nTh1o9o6-B8/maxresdefault.jpg",
+    "videoId": "nTh1o9o6-B8",
+    "author": {
+      "name": "DW News YouTube Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "DW News YouTube",
+    "sourceUrl": "https://www.youtube.com/watch?v=nTh1o9o6-B8",
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "World",
+      "Global",
+      "Video"
+    ],
+    "en": {
+      "title": "Putin warns Russia will deploy military to defend Kaliningrad region | DW News",
+      "summary": "Vladimir Putin says Moscow will bolster its military presence in Kaliningrad - a Russian region bordering NATO members Poland and Lithuania. He says the move is in response to what he calls threats to the region's security.",
+      "takeaways": [
+        "Vladimir Putin says Moscow will bolster its military presence in Kaliningrad - a Russian region bordering NATO members Poland and Lithuania.",
+        "He says the move is in response to what he calls threats to the region's security.",
+        "Verified report sourced from DW News YouTube."
+      ],
+      "body": [
+        "Vladimir Putin says Moscow will bolster its military presence in Kaliningrad - a Russian region bordering NATO members Poland and Lithuania. He says the move is in response to what he calls threats to the region's security. Putin made the remarks at his annual press conference and phone-in. DW's Gerhard Elfers analyses the media spectacle with Riga Bureau Chief Juri Rescheto. #dwnews ##NATO #EuropeanSecurity #BalticRegion #PutinPressConference #geopolitics 0:00 Introduction: Putin's annual press conference 1:09 Propaganda or real insight? 2:25 When will the war in Ukraine end? 3:52 Battlefield claims vs. reality 4:47 Putin's warning on nuclear weapons 5:58 Russia's military plans for Kaliningrad 7:28 Does NATO want to annex Kaliningrad? For more news go to: http://www.dw.com/en/ Follow DW on social media: ►Instagram: https://www.instagram.com/dwnews ►TikTok: https://www.tiktok.com/@dwnews ►Facebook: https://www.facebook.com/deutschewellenews/ ►Twitter: https://twitter.com/dwnews ►Reddit: https://www.reddit.com/user/DWNews/ Für Videos in deutscher Sprache besuchen Sie: https://www.youtube.com/dwdeutsch Subscribe: https://www.youtube.com/user/deutschewelleenglish?sub_confirmation=1",
+        "Reported via DW News YouTube. Readers can review the primary source dispatch for full live updates and official statements."
+      ]
+    },
+    "hi": {
+      "title": "पुतिन ने चेतावनी दी कि रूस कलिनिनग्राद क्षेत्र की रक्षा के लिए सेना तैनात करेगा | डीडब्ल्यू न्यूज",
+      "summary": "व्लादिमीर पुतिन का कहना है कि मॉस्को कलिनिनग्राद में अपनी सैन्य उपस्थिति बढ़ाएगा - नाटो सदस्यों पोलैंड और लिथुआनिया की सीमा से लगा एक रूसी क्षेत्र। उनका कहना है कि यह कदम उस चीज़ के जवाब में है जिसे वे क्षेत्र की सुरक्षा के लिए खतरा बताते हैं।",
+      "takeaways": [
+        "व्लादिमीर पुतिन का कहना है कि मॉस्को कलिनिनग्राद में अपनी सैन्य उपस्थिति बढ़ाएगा - नाटो सदस्यों पोलैंड और लिथुआनिया की सीमा से लगा एक रूसी क्षेत्र।",
+        "उनका कहना है कि यह कदम उस चीज़ के जवाब में है जिसे वे क्षेत्र की सुरक्षा के लिए खतरा बताते हैं।",
+        "सत्यापित रिपोर्ट डीडब्ल्यू न्यूज यूट्यूब से ली गई है।"
+      ],
+      "body": [
+        "व्लादिमीर पुतिन का कहना है कि मॉस्को कलिनिनग्राद में अपनी सैन्य उपस्थिति बढ़ाएगा - नाटो सदस्यों पोलैंड और लिथुआनिया की सीमा से लगा एक रूसी क्षेत्र। उनका कहना है कि यह कदम उस चीज़ के जवाब में है जिसे वे क्षेत्र की सुरक्षा के लिए खतरा बताते हैं। पुतिन ने यह टिप्पणी अपनी वार्षिक प्रेस कॉन्फ्रेंस और फोन-इन में की। डीडब्ल्यू के गेरहार्ड एल्फ़र्स ने रीगा ब्यूरो चीफ जूरी रेशेटो के साथ मीडिया तमाशा का विश्लेषण किया। #dwnews ##NATO #EuropeanSecurity #BalticRegion #PutinPressConference #geopolitics 0:00 परिचय: पुतिन की वार्षिक प्रेस कॉन्फ्रेंस 1:09 प्रचार या वास्तविक अंतर्दृष्टि? 2:25 यूक्रेन में युद्ध कब ख़त्म होगा? 3:52 युद्धक्षेत्र के दावे बनाम वास्तविकता 4:47 परमाणु हथियारों पर पुतिन की चेतावनी 5:58 कलिनिनग्राद के लिए रूस की सैन्य योजना 7:28 क्या नाटो कलिनिनग्राद पर कब्ज़ा करना चाहता है? अधिक खबरों के लिए यहां जाएं: http://www.dw.com/en/ सोशल मीडिया पर DW को फॉलो करें: ►इंस्टाग्राम: https://www.instagram.com/dwnews ►TikTok: https://www.tiktok.com/@dwnews ►Facebook: https://www.facebook.com/deutschewellenews/ ►Twitter: https://twitter.com/dwnews ►Reddit: https://www.reddit.com/user/DWNews/ ड्यूशर स्प्रेचे बेसुचेन साइट में फर वीडियो: https://www.youtube.com/dwdeutsch सदस्यता लें: https://www.youtube.com/user/deutschewelleenglish?sub_confirmation=1",
+        "डीडब्ल्यू न्यूज यूट्यूब के माध्यम से रिपोर्ट की गई। पाठक पूर्ण लाइव अपडेट और आधिकारिक बयानों के लिए प्राथमिक स्रोत प्रेषण की समीक्षा कर सकते हैं।"
       ]
     }
   }

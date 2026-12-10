@@ -49,6 +49,7 @@ function main() {
 
   const htmlFiles = walkHtml(DIST);
   let checkedJsonLd = 0;
+  let checkedLinks = 0;
 
   for (const file of htmlFiles) {
     const rel = path.relative(DIST, file);
@@ -69,6 +70,19 @@ function main() {
       }
     }
 
+    // Verify all internal links resolve cleanly (zero 404s)
+    const linkMatches = [...html.matchAll(/href="(\/[^"#?]*)"/g)];
+    for (const m of linkMatches) {
+      const target = m[1];
+      if (target === '/') continue;
+      const cleanRel = target.slice(1);
+      const diskPath = target.endsWith('/')
+        ? path.join(DIST, cleanRel, 'index.html')
+        : path.join(DIST, cleanRel);
+      assert(fs.existsSync(diskPath), `Broken internal link ${target} in ${rel}`, errors);
+      checkedLinks += 1;
+    }
+
     // Verify local asset references exist
     const srcMatches = [...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)];
     for (const m of srcMatches) {
@@ -82,7 +96,7 @@ function main() {
     process.exit(1);
   }
 
-  console.log(`Health check PASSED: ${htmlFiles.length} HTML pages, ${checkedJsonLd} JSON-LD schemas, sitemaps, RSS feeds, and assets verified.`);
+  console.log(`Health check PASSED: ${htmlFiles.length} HTML pages, ${checkedJsonLd} JSON-LD schemas, ${checkedLinks} internal links, sitemaps, RSS feeds, and assets verified.`);
 }
 
 main();
