@@ -363,11 +363,12 @@ function renderHomePage(articles, lang) {
 
   const topDesk = pickSection(sorted, used, () => true, 6);
   const indiaDesk = pickSection(sorted, used, (a) => a.category === 'india' || a.region === 'IN', 6);
+  const usaDesk = pickSection(sorted, used, (a) => a.category === 'usa' || a.region === 'US', 6);
   const videoDesk = pickSection(sorted, used, (a) => Boolean(a.videoId) || a.category === 'video', 6);
   const regionDesk = pickSection(
     sorted,
     used,
-    (a) => ['africa', 'asia-pacific', 'europe', 'americas', 'developing-nations', 'world'].includes(a.category),
+    (a) => ['usa', 'asia-pacific', 'europe', 'americas', 'developing-nations', 'world'].includes(a.category),
     6
   );
   const bizTechDesk = pickSection(sorted, used, (a) => ['business', 'technology'].includes(a.category), 6);
@@ -394,7 +395,7 @@ function renderHomePage(articles, lang) {
   const leadLoc = lead[lang];
   const secLoc = secondary[lang];
 
-  const regionDesks = ['africa', 'asia-pacific', 'europe', 'americas', 'developing-nations'];
+  const regionDesks = ['usa', 'asia-pacific', 'europe', 'americas', 'developing-nations'];
 
   const bodyHtml = `
     <div class="edition-strip">
@@ -455,6 +456,7 @@ function renderHomePage(articles, lang) {
 
     ${renderSectionBand(t.topStories, 'world', topDesk, lang)}
     ${renderSectionBand(getCatLabel('india', lang), 'india', indiaDesk, lang)}
+    ${renderSectionBand(t.usaDesk, 'usa', usaDesk, lang)}
 
     <section class="video-showcase" aria-label="${t.videoDesk}">
       <div class="section-header">
@@ -547,6 +549,8 @@ function renderCategoryPage(articles, cat, lang) {
     direct = sorted.filter((a) => Boolean(a.videoId) || a.category === 'video');
   } else if (cat.id === 'india') {
     direct = sorted.filter((a) => a.category === 'india' || a.region === 'IN');
+  } else if (cat.id === 'usa') {
+    direct = sorted.filter((a) => a.category === 'usa' || a.region === 'US' || ['europe', 'business', 'technology'].includes(a.category));
   } else {
     direct = sorted.filter((a) => a.category === cat.id);
   }
@@ -785,10 +789,11 @@ function renderArticlePage(article, allArticles, lang) {
             ? `<div class="video-embed-wrap"><iframe src="https://www.youtube-nocookie.com/embed/${escapeHtml(article.videoId)}?rel=0" title="${escapeHtml(loc.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`
             : `<div class="thumb-16x9"><img src="${escapeHtml(coverUrl)}" alt="${escapeHtml(loc.title)}" width="1280" height="720" fetchpriority="high" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/covers/fallback.svg'"></div>`
           }
-          <figcaption style="font-size:12.5px;color:var(--ink-muted);margin-top:6px;">
-            ${t.source}: ${article.sourceUrl
-              ? `<a href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:var(--link);">${escapeHtml(article.source)} ↗</a>`
-              : escapeHtml(article.source)}
+          <figcaption style="font-size:12.5px;color:var(--ink-muted);margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
+            <span>${t.source}: ${escapeHtml(article.source)}</span>
+            ${article.videoId && article.sourceUrl
+              ? `<a class="btn-outline" href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="min-height:34px;padding:4px 12px;font-size:12.5px;">${t.watchYoutube}</a>`
+              : ''}
           </figcaption>
         </figure>
 
@@ -811,7 +816,7 @@ function renderArticlePage(article, allArticles, lang) {
             <div style="grid-column:1 / -1;">
               <strong>${t.proofLabel}:</strong>
               ${article.sourceUrl
-                ? `<a href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--link);text-decoration:underline;word-break:break-all;">${escapeHtml(article.source)} — ${escapeHtml(article.sourceUrl)} ↗</a>`
+                ? `<a href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--link);text-decoration:underline;">${escapeHtml(article.source)} — ${article.videoId ? t.watchYoutube : t.openProofReport}</a>`
                 : escapeHtml(article.source)}
             </div>
           </div>

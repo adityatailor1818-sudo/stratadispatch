@@ -46,12 +46,48 @@
       "enabled": true
     },
     {
-      "id": "bbc-africa",
-      "name": "BBC Africa",
-      "platform": "RSS News Wire",
-      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-      "category": "africa",
-      "region": "AFRICA",
+      "id": "bbc-usa",
+      "name": "BBC US & Canada",
+      "platform": "Tier-1 US News Wire",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "category": "usa",
+      "region": "US",
+      "enabled": true
+    },
+    {
+      "id": "npr-us",
+      "name": "NPR National US",
+      "platform": "Tier-1 US News Wire",
+      "url": "https://feeds.npr.org/1003/rss.xml",
+      "category": "usa",
+      "region": "US",
+      "enabled": true
+    },
+    {
+      "id": "npr-politics",
+      "name": "NPR US Politics",
+      "platform": "Tier-1 US News Wire",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "category": "usa",
+      "region": "US",
+      "enabled": true
+    },
+    {
+      "id": "nytimes-us",
+      "name": "The New York Times US",
+      "platform": "Tier-1 US News Wire",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
+      "category": "usa",
+      "region": "US",
+      "enabled": true
+    },
+    {
+      "id": "bbc-uk",
+      "name": "BBC UK Tier-1 Desk",
+      "platform": "Tier-1 Western Wire",
+      "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+      "category": "europe",
+      "region": "EUROPE",
       "enabled": true
     },
     {
@@ -73,17 +109,8 @@
       "enabled": true
     },
     {
-      "id": "bbc-americas-us",
-      "name": "BBC US & Canada",
-      "platform": "RSS News Wire",
-      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "category": "americas",
-      "region": "US",
-      "enabled": true
-    },
-    {
       "id": "bbc-latin-america",
-      "name": "BBC Latin America",
+      "name": "BBC Americas & Latin America",
       "platform": "RSS News Wire",
       "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
       "category": "americas",
@@ -204,23 +231,13 @@
       "enabled": true
     },
     {
-      "id": "yt-france24",
-      "name": "FRANCE 24 English Video",
+      "id": "yt-nbc-news",
+      "name": "NBC News US Video",
       "platform": "YouTube Official Channel",
-      "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeY0bbntWzzVIaj2z3QigXg",
       "category": "video",
-      "region": "AFRICA",
-      "enabled": true
-    },
-    {
-      "id": "yt-dd-india",
-      "name": "DD India News Video",
-      "platform": "YouTube Official Channel",
-      "channelId": "UCGDQNwyBAFVoWM2bN0V7mRw",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGDQNwyBAFVoWM2bN0V7mRw",
-      "category": "video",
-      "region": "IN",
+      "region": "US",
       "enabled": true
     }
   ],
@@ -263,30 +280,6 @@
       "mirrors": [
         "https://nitter.net/UN/rss",
         "https://rsshub.app/twitter/user/UN"
-      ],
-      "enabled": true
-    },
-    {
-      "id": "fb-unnews",
-      "handle": "UNNewsCentre",
-      "name": "UN News (Facebook Public Bridge)",
-      "platform": "Facebook Public Page Bridge",
-      "category": "developing-nations",
-      "region": "DEVELOPING",
-      "mirrors": [
-        "https://rsshub.app/facebook/page/UNNewsCentre"
-      ],
-      "enabled": true
-    },
-    {
-      "id": "fb-bbcnews",
-      "handle": "bbcnews",
-      "name": "BBC News (Facebook Public Bridge)",
-      "platform": "Facebook Public Page Bridge",
-      "category": "world",
-      "region": "GLOBAL",
-      "mirrors": [
-        "https://rsshub.app/facebook/page/bbcnews"
       ],
       "enabled": true
     }

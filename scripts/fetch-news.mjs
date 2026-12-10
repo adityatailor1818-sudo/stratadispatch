@@ -31,11 +31,54 @@ function stripTags(html = '') {
     .trim();
 }
 
+function cleanEditorialText(text = '') {
+  if (!text) return '';
+  let out = String(text);
+  const cutPatterns = [
+    /\bSubscribe to\b/i,
+    /\bFollow us on\b/i,
+    /\bFind us on\b/i,
+    /\bCheck our website\b/i,
+    /\bFor more news go to\b/i,
+    /\bDownload [A-Za-z0-9 ]+ App\b/i,
+    /\bLike us on Facebook\b/i,
+    /\bWatch [A-Z0-9 ]+ LIVE\b/i,
+    /🔔\s*Subscribe/i,
+    /🔴\s*LIVE/i,
+    /►\s*Instagram/i,
+    /\bFür Videos in deutscher\b/i,
+    /\bChapters:\s*0{1,2}:00\b/i,
+    /\b0{1,2}:00\s+[A-Z]/
+  ];
+  for (const re of cutPatterns) {
+    const idx = out.search(re);
+    if (idx !== -1) out = out.slice(0, idx);
+  }
+  out = out
+    .replace(/https?:\/\/\S+/gi, '')
+    .replace(/\bwww\.\S+/gi, '')
+    .replace(/(?:^|\s)#[A-Za-z0-9_]+/g, '')
+    .replace(/[🔔🔴🌍►]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return out;
+}
+
+function cleanHeadline(title = '') {
+  return String(title)
+    .replace(/\s*-\s*BBC News$/i, '')
+    .replace(/\s*•\s*FRANCE 24 English$/i, '')
+    .replace(/\s*\|\s*DW News$/i, '')
+    .replace(/(?:\s*#[A-Za-z0-9_]+)+\s*$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 function decodeAttr(str = '') {
   return str
     .replace(/&amp;/g, '&')
     .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
+    .replace(/&#39;|&apos;|&#x27;/gi, "'")
     .trim();
 }
 
@@ -50,7 +93,8 @@ function parseFeedItems(xml, sourceMeta) {
   const itemMatches = xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
 
   for (const block of itemMatches.slice(0, 12)) {
-    const title = stripTags((block.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '');
+    const rawTitle = stripTags((block.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '');
+    const title = cleanHeadline(rawTitle);
     const linkMatch =
       block.match(/<link[^>]*href=["']([^"']+)["'][^>]*\/?>/i) ||
       block.match(/<link[^>]*>([\s\S]*?)<\/link>/i);
@@ -60,7 +104,7 @@ function parseFeedItems(xml, sourceMeta) {
       (block.match(/<content:encoded[^>]*>([\s\S]*?)<\/content:encoded>/i) || [])[1] ||
       (block.match(/<(description|summary|media:description)[^>]*>([\s\S]*?)<\/\1>/i) || [])[2] ||
       '';
-    const description = stripTags(rawDesc);
+    const description = cleanEditorialText(stripTags(rawDesc));
 
     const pub = stripTags(
       (block.match(/<(pubDate|published|updated)[^>]*>([\s\S]*?)<\/\1>/i) || [])[2] || ''
@@ -309,16 +353,28 @@ async function buildFactualBilingualStory(item) {
     return aiStory;
   }
 
-  const cleanTitle = item.title.replace(/\s*-\s*BBC News$/i, '').trim();
-  const bodyParas = item.paragraphs?.length
-    ? item.paragraphs.slice(0, 5)
-    : [
-        item.description || cleanTitle,
-        `Primary dispatch recorded via ${item.sourceMeta.name} (${item.sourceMeta.platform || 'News Wire'}). Readers can inspect the verified original report via the source proof reference below.`
-      ];
+  const cleanTitle = cleanHeadline(item.title);
+  const rawDescClean = cleanEditorialText(item.description);
+  const cleanedParas = (item.paragraphs || [])
+    .map((p) => cleanEditorialText(p))
+    .filter((p) => p.length > 45);
 
-  const summary = item.description
-    ? splitSentences(item.description).slice(0, 2).join(' ') || item.description.slice(0, 220)
+  const bodyParas = cleanedParas.length
+    ? cleanedParas.slice(0, 5)
+    : item.videoId
+      ? [
+          rawDescClean && rawDescClean.length > 45
+            ? rawDescClean
+            : `${cleanTitle}. Watch the official broadcast video report from ${item.sourceMeta.name} above for verified updates.`,
+          `Broadcast report attributed to ${item.sourceMeta.name}. Watch directly in the player above or use the YouTube button below to open the original channel broadcast.`
+        ]
+      : [
+          rawDescClean && rawDescClean.length > 45 ? rawDescClean : cleanTitle,
+          `Verified wire dispatch sourced from ${item.sourceMeta.name}.`
+        ];
+
+  const summary = rawDescClean && rawDescClean.length > 35
+    ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 220)
     : bodyParas[0].slice(0, 220);
 
   const takeaways = [
