@@ -1,0 +1,26 @@
+{
+  "name": "stratadispatch",
+  "version": "1.0.0",
+  "description": "StrataDispatch — 24/7 Automated Bilingual (Global English & India Hindi) News Portal",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-news.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/health-check.mjs",
+    "syndicate": "node scripts/syndicate-blogger.mjs",
+    "preview": "node scripts/preview.mjs",
+    "pipeline": "node scripts/fetch-news.mjs && node scripts/build.mjs && node scripts/health-check.mjs"
+  },
+  "keywords": [
+    "news",
+    "global-news",
+    "hindi-news",
+    "google-news-seo",
+    "cloudflare-pages",
+    "24-7-automation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

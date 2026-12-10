@@ -1,0 +1,115 @@
+{
+  "rssFeeds": [
+    {
+      "id": "bbc-world",
+      "name": "BBC World News",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "category": "world",
+      "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "bbc-india",
+      "name": "BBC India",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+      "category": "india",
+      "region": "IN",
+      "enabled": true
+    },
+    {
+      "id": "the-hindu-national",
+      "name": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "category": "india",
+      "region": "IN",
+      "enabled": true
+    },
+    {
+      "id": "livemint-business",
+      "name": "LiveMint Economy",
+      "url": "https://www.livemint.com/rss/economy",
+      "category": "business",
+      "region": "IN",
+      "enabled": true
+    },
+    {
+      "id": "bbc-tech",
+      "name": "BBC Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "category": "technology",
+      "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "nasa-breaking",
+      "name": "NASA Breaking News",
+      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "category": "science",
+      "region": "US",
+      "enabled": true
+    },
+    {
+      "id": "bbc-sport",
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "category": "sports",
+      "region": "GLOBAL",
+      "enabled": true
+    }
+  ],
+  "youtubeChannels": [
+    {
+      "id": "yt-dd-india",
+      "name": "DD India News",
+      "channelId": "UCGDQNwyBAFVoWM2bN0V7mRw",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGDQNwyBAFVoWM2bN0V7mRw",
+      "category": "india",
+      "region": "IN",
+      "enabled": true
+    },
+    {
+      "id": "yt-bbc-news",
+      "name": "BBC News YouTube",
+      "channelId": "UC16niRr50-MSBwiO3YDb3RA",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16niRr50-MSBwiO3YDb3RA",
+      "category": "world",
+      "region": "GLOBAL",
+      "enabled": true
+    },
+    {
+      "id": "yt-dw-news",
+      "name": "DW News YouTube",
+      "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCknLrEdhRCp1aegoMqRaCZg",
+      "category": "world",
+      "region": "GLOBAL",
+      "enabled": true
+    }
+  ],
+  "xAccounts": [
+    {
+      "id": "x-pib-india",
+      "handle": "PIB_India",
+      "name": "PIB India Official",
+      "category": "india",
+      "region": "IN",
+      "mirrors": [
+        "https://nitter.net/PIB_India/rss",
+        "https://nitter.privacydev.net/PIB_India/rss"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "x-isro",
+      "handle": "isro",
+      "name": "ISRO Space Updates",
+      "category": "science",
+      "region": "IN",
+      "mirrors": [
+        "https://nitter.net/isro/rss",
+        "https://nitter.privacydev.net/isro/rss"
+      ],
+      "enabled": true
+    }
+  ]
+}

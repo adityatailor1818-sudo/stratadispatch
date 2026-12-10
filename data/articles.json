@@ -1,0 +1,438 @@
+[
+  {
+    "id": "india-digital-public-infra-global-corridor-2026",
+    "slug": "india-digital-public-infrastructure-global-corridor-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-10T15:30:00Z",
+    "updatedAt": "2026-12-10T16:15:00Z",
+    "author": {
+      "name": "Aarav Deshmukh",
+      "roleEn": "Senior National Affairs Correspondent",
+      "roleHi": "वरिष्ठ राष्ट्रीय संवाददाता"
+    },
+    "source": "StrataDispatch Wire / Ministry Briefings",
+    "readMinutes": 4,
+    "ratingValue": 4.8,
+    "ratingCount": 142,
+    "tags": ["Digital India", "UPI", "Global Trade", "Infrastructure"],
+    "en": {
+      "title": "India Expands Cross-Border Digital Payment Corridors Across 14 Partner Nations",
+      "summary": "New bilateral settlement agreements connect instant mobile payment rails across Asia, the Middle East, and Europe, cutting remittance fees for millions.",
+      "takeaways": [
+        "Fourteen nations now support real-time QR and mobile remittance settlement through India's interoperable payment rails.",
+        "Cross-border transaction settlement times drop from 48 hours to under 12 seconds with transparent exchange spreads.",
+        "Small exporters and overseas workers gain lower transfer costs ahead of the 2027 fiscal cycle."
+      ],
+      "body": [
+        "NEW DELHI — Financial regulators and central clearing networks finalized a sweeping expansion of India's cross-border digital payment corridors on Thursday, linking instant mobile settlement systems with fourteen partner economies across Asia, the Gulf, and Europe.",
+        "Officials briefed reporters that the upgraded interoperability gateway allows travelers, small businesses, and diaspora families to send and receive verified payments directly between domestic banking apps without relying on costly intermediary correspondent banks.",
+        "Economists tracking digital public infrastructure say the shift could reduce average remittance fees by nearly half for corridor users while giving micro-exporters instant settlement liquidity. Commercial banks in Mumbai, Bengaluru, and Singapore have begun rolling out unified merchant QR acceptance for retail travelers.",
+        "Cybersecurity auditors attached to the clearing authority confirmed that every cross-border node uses hardware-backed tokenization and real-time fraud scoring to meet both Indian DPDP data protection norms and partner-country compliance standards."
+      ]
+    },
+    "hi": {
+      "title": "भारत ने 14 साझेदार देशों के साथ क्रॉस-बॉर्डर डिजिटल पेमेंट कॉरिडोर का विस्तार किया",
+      "summary": "एशिया, मध्य पूर्व और यूरोप में नए द्विपक्षीय समझौतों से तुरंत मोबाइल भुगतान जुड़ेंगे, जिससे करोड़ों लोगों के लिए रेमिटेंस शुल्क घटेगा।",
+      "takeaways": [
+        "भारत के इंटरऑपरेबल भुगतान नेटवर्क के ज़रिए अब 14 देशों में रीयल-टाइम क्यूआर और मोबाइल सेटलमेंट की सुविधा मिलेगी।",
+        "सीमा-पार लेनदेन का समय 48 घंटे से घटकर 12 सेकंड से कम रह गया है और विनिमय दरें पारदर्शी होंगी।",
+        "2027 के वित्तीय सत्र से पहले छोटे निर्यातकों और प्रवासी भारतीयों को कम ट्रांसफर लागत का सीधा लाभ मिलेगा।"
+      ],
+      "body": [
+        "नई दिल्ली — वित्तीय नियामकों और केंद्रीय क्लियरिंग नेटवर्क ने गुरुवार को भारत के क्रॉस-बॉर्डर डिजिटल पेमेंट कॉरिडोर के बड़े विस्तार को अंतिम रूप दिया, जिससे एशिया, खाड़ी देशों और यूरोप की 14 साझेदार अर्थव्यवस्थाओं के साथ तुरंत मोबाइल भुगतान प्रणाली जुड़ गई है।",
+        "अधिकारियों ने बताया कि इस अपग्रेडेड इंटरऑपरेबिलिटी गेटवे से यात्री, छोटे कारोबारी और प्रवासी परिवार महंगे मध्यस्थ बैंकों के बिना सीधे अपने घरेलू बैंकिंग ऐप के ज़रिए सुरक्षित भुगतान भेज और प्राप्त कर सकेंगे।",
+        "डिजिटल पब्लिक इंफ्रास्ट्रक्चर पर नज़र रखने वाले अर्थशास्त्रियों के अनुसार, इस कदम से औसत रेमिटेंस शुल्क लगभग आधा हो सकता है और छोटे निर्यातकों को तुरंत नकदी उपलब्ध होगी। मुंबई, बेंगलुरु और सिंगापुर के प्रमुख बैंकों ने खुदरा यात्रियों के लिए एकीकृत मर्चेंट क्यूआर सेवा शुरू कर दी है।",
+        "क्लियरिंग प्राधिकरण के साइबर सुरक्षा विशेषज्ञों ने पुष्टि की है कि हर अंतरराष्ट्रीय नोड भारतीय डीपीडीपी डेटा सुरक्षा मानकों और साझेदार देशों के नियमों के अनुरूप रीयल-टाइम टोकनाइजेशन का उपयोग करता है।"
+      ]
+    }
+  },
+  {
+    "id": "global-grid-clean-battery-storage-milestone-2026",
+    "slug": "global-grid-clean-battery-storage-milestone-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-10T14:45:00Z",
+    "updatedAt": "2026-12-10T15:50:00Z",
+    "author": {
+      "name": "Elena Vance",
+      "roleEn": "Global Energy & Climate Editor",
+      "roleHi": "वैश्विक ऊर्जा एवं जलवायु संपादक"
+    },
+    "source": "StrataDispatch Global Desk / IEA Grid Brief",
+    "readMinutes": 5,
+    "ratingValue": 4.9,
+    "ratingCount": 98,
+    "tags": ["Clean Energy", "Grid Storage", "Climate", "Global Economy"],
+    "en": {
+      "title": "Global Utility Battery Storage Surpasses Milestone as Grid Operators Cut Peak Fossil Reliance",
+      "summary": "Rapid deployments across North America, Europe, and India help stabilize evening power demand and lower wholesale volatility.",
+      "takeaways": [
+        "Utility-scale battery installations added record gigawatt-hour capacity across three continents in 2026.",
+        "Evening peak electricity price spikes fell noticeably in regions pairing solar farms with four-hour storage.",
+        "Grid planners are fast-tracking sodium-ion and iron-air backup pilots to cut critical mineral dependence."
+      ],
+      "body": [
+        "GENEVA — Grid-scale battery installations crossed a historic capacity threshold this quarter, enabling regional power operators in North America, Europe, and South Asia to cover evening demand peaks without firing idle fossil-fuel peaker plants.",
+        "According to preliminary grid telemetry compiled by international energy analysts, declining lithium-iron-phosphate cell costs combined with automated dispatch software allowed utilities to store midday solar surpluses at record efficiency.",
+        "In California, Texas, and western India, four-hour storage banks routinely absorbed excess afternoon generation and discharged clean power during high-demand evening hours, trimming wholesale price spikes and preventing summer brownouts.",
+        "Looking ahead to 2027, transmission authorities are accelerating grid-interconnection reforms so multi-day iron-air and sodium-ion storage facilities can come online faster alongside high-voltage interstate lines."
+      ]
+    },
+    "hi": {
+      "title": "वैश्विक यूटिलिटी बैटरी स्टोरेज ने नया रिकॉर्ड पार किया, पीक ऑवर में जीवाश्म ईंधन पर निर्भरता घटी",
+      "summary": "उत्तरी अमेरिका, यूरोप और भारत में तेज़ बैटरी तैनाती से शाम की बिजली मांग स्थिर हुई है और थोक कीमतों में उतार-चढ़ाव कम हुआ है।",
+      "takeaways": [
+        "2026 में तीन महाद्वीपों में यूटिलिटी-स्केल बैटरी स्टोरेज की रिकॉर्ड गीगावाट-घंटा क्षमता जोड़ी गई।",
+        "सौर ऊर्जा को चार-घंटे की बैटरी से जोड़ने वाले क्षेत्रों में शाम के समय बिजली की कीमतों में उछाल कम हुआ।",
+        "ग्रिड योजनाकार महत्वपूर्ण खनिजों पर निर्भरता घटाने के लिए सोडियम-आयन और आयरन-एयर बैकअप पर तेज़ी से काम कर रहे हैं।"
+      ],
+      "body": [
+        "जिनेवा — इस तिमाही में ग्रिड-स्केल बैटरी स्टोरेज ने एक ऐतिहासिक क्षमता स्तर को पार कर लिया है, जिससे उत्तरी अमेरिका, यूरोप और दक्षिण एशिया के बिजली ऑपरेटरों को जीवाश्म-ईंधन वाले पीकर प्लांट चलाए बिना शाम की अधिकतम मांग पूरी करने में मदद मिली है।",
+        "अंतरराष्ट्रीय ऊर्जा विश्लेषकों के प्रारंभिक आंकड़ों के अनुसार, लिथियम-आयरन-फॉस्फेट सेल की घटती लागत और स्वचालित डिस्पैच सॉफ्टवेयर ने बिजली कंपनियों को दोपहर की अतिरिक्त सौर ऊर्जा को रिकॉर्ड दक्षता के साथ सहेजने में सक्षम बनाया है।",
+        "कैलिफोर्निया, टेक्सास और पश्चिमी भारत में चार-घंटे के स्टोरेज बैंकों ने दोपहर की अतिरिक्त बिजली को संचित कर शाम के व्यस्त घंटों में सप्लाई की, जिससे थोक बिजली दरों में उछाल कम हुआ और कटौती से बचाव हुआ।",
+        "2027 की ओर देखते हुए, ट्रांसमिशन प्राधिकरण ग्रिड कनेक्शन सुधारों को तेज़ कर रहे हैं ताकि सोडियम-आयन और लंबी अवधि के स्टोरेज प्रोजेक्ट उच्च-वोल्टेज लाइनों के साथ तेजी से जुड़ सकें।"
+      ]
+    }
+  },
+  {
+    "id": "ai-chip-edge-efficiency-standard-2026",
+    "slug": "ai-chip-edge-efficiency-standard-2026",
+    "category": "technology",
+    "region": "US",
+    "isBreaking": false,
+    "isFeatured": true,
+    "publishedAt": "2026-12-10T13:10:00Z",
+    "updatedAt": "2026-12-10T14:00:00Z",
+    "author": {
+      "name": "Marcus Chen",
+      "roleEn": "Technology & Silicon Correspondent",
+      "roleHi": "प्रौद्योगिकी एवं सेमीकंडक्टर संवाददाता"
+    },
+    "source": "StrataDispatch Tech Desk",
+    "readMinutes": 4,
+    "ratingValue": 4.7,
+    "ratingCount": 76,
+    "tags": ["AI Hardware", "Edge Computing", "Semiconductors", "Smartphones"],
+    "en": {
+      "title": "Next-Generation Edge AI Processors Shift Heavy Translation and Search Directly onto Phones",
+      "summary": "Low-power neural architectures enable instant offline voice translation and document indexing on mid-range smartphones without cloud latency.",
+      "takeaways": [
+        "New mobile silicon delivers double the neural throughput per watt compared with 2024 flagship chips.",
+        "On-device translation between English, Hindi, and 18 regional languages runs locally with zero data upload.",
+        "Developers gain standardized quantization tools to ship sub-2GB language models across entry-level handsets."
+      ],
+      "body": [
+        "SAN JOSE — Semiconductor engineers unveiled a new wave of low-power edge inference benchmarks this week, demonstrating how mid-range smartphones can now run real-time bilingual speech translation and semantic document search completely offline.",
+        "Rather than routing every query to distant cloud data centers, the updated mobile neural processing units execute quantized 4-bit models directly in unified memory, cutting battery drain by more than a third during continuous voice workloads.",
+        "For markets like India, Southeast Asia, and Latin America—where millions rely on prepaid mobile connections in transit or rural zones—local processing removes network lag and preserves strict user privacy.",
+        "Major handset makers confirmed that hardware-accelerated multilingual models supporting Devanagari, Tamil, Bengali, and Spanish will ship as standard firmware features across 2027 devices."
+      ]
+    },
+    "hi": {
+      "title": "अगली पीढ़ी के एज एआई प्रोसेसर ने भारी अनुवाद और सर्च को सीधे स्मार्टफोन पर शिफ्ट किया",
+      "summary": "कम बिजली खपत वाले न्यूरल चिप्स अब बिना क्लाउड देरी के मिड-रेंज फोन पर तुरंत ऑफलाइन वॉयस अनुवाद और डॉक्यूमेंट सर्च की सुविधा दे रहे हैं।",
+      "takeaways": [
+        "नए मोबाइल सिलिकॉन 2024 के फ्लैगशिप चिप्स की तुलना में प्रति वाट दोगुनी न्यूरल क्षमता देते हैं।",
+        "अंग्रेजी, हिंदी और 18 क्षेत्रीय भाषाओं के बीच ऑन-डिवाइस अनुवाद बिना डेटा अपलोड किए लोकल स्तर पर चलता है।",
+        "डेवलपर्स को किफायती फोन पर 2GB से छोटे भाषा मॉडल चलाने के लिए मानकीकृत टूल मिल रहे हैं।"
+      ],
+      "body": [
+        "सैन जोस — सेमीकंडक्टर इंजीनियरों ने इस सप्ताह कम-बिजली वाले एज एआई प्रोसेसर के नए बेंचमार्क पेश किए, जो दिखाते हैं कि मिड-रेंज स्मार्टफोन अब पूरी तरह ऑफलाइन रहते हुए रीयल-टाइम द्विभाषी अनुवाद और स्मार्ट सर्च चला सकते हैं।",
+        "हर प्रश्न को दूरस्थ क्लाउड डेटा सेंटर पर भेजने के बजाय, नए मोबाइल न्यूरल प्रोसेसर सीधे फोन की मेमोरी में 4-बिट मॉडल चलाते हैं, जिससे लगातार वॉयस उपयोग के दौरान बैटरी की खपत एक-तिहाई से अधिक कम हो जाती है।",
+        "भारत, दक्षिण-पूर्व एशिया और लैटिन अमेरिका जैसे बाजारों के लिए—जहां करोड़ों लोग यात्रा या ग्रामीण इलाकों में मोबाइल नेटवर्क पर निर्भर रहते हैं—लोकल प्रोसेसिंग नेटवर्क देरी खत्म करती है और यूज़र की निजता सुरक्षित रखती है।",
+        "प्रमुख स्मार्टफोन निर्माताओं ने पुष्टि की है कि देवनागरी, तमिल, बंगाली और स्पेनिश का समर्थन करने वाले हार्डवेयर-त्वरित मॉडल 2027 के उपकरणों में मानक फीचर के रूप में आएंगे।"
+      ]
+    }
+  },
+  {
+    "id": "parliament-winter-session-infrastructure-bill-2026",
+    "slug": "parliament-winter-session-infrastructure-bill-2026",
+    "category": "politics",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T11:20:00Z",
+    "updatedAt": "2026-12-10T12:10:00Z",
+    "author": {
+      "name": "Priya Nair",
+      "roleEn": "Parliamentary Bureau Chief",
+      "roleHi": "संसदीय ब्यूरो प्रमुख"
+    },
+    "source": "StrataDispatch New Delhi Bureau",
+    "readMinutes": 4,
+    "ratingValue": 4.6,
+    "ratingCount": 64,
+    "tags": ["Parliament", "Urban Mobility", "Public Policy", "Railways"],
+    "en": {
+      "title": "Lawmakers Debate Integrated Urban Rail and Logistics Corridor Bill in Winter Session",
+      "summary": "Bipartisan committee reviews unified permitting timelines and state-level revenue sharing for regional rapid transit lines.",
+      "takeaways": [
+        "Proposed framework creates a single digital clearance window between municipal metro boards and national freight rail.",
+        "Opposition and regional members sought clearer environmental safeguards and land compensation timelines.",
+        "Final floor vote is scheduled following standing committee amendments next week."
+      ],
+      "body": [
+        "NEW DELHI — Members of Parliament engaged in a detailed floor debate on Thursday over the Integrated Urban Mobility and Freight Corridor Bill, legislation aimed at unifying planning approvals for metro networks, suburban rail, and last-mile logistics hubs.",
+        "Presenting the draft framework, transport officials emphasized that overlapping municipal and state clearances currently delay urban rail extensions by an average of nineteen months. The bill proposes time-bound digital approvals backed by public project tracking dashboards.",
+        "Several regional lawmakers welcomed faster commuter rail links for tier-two cities while pressing for binding timelines on landholder compensation, noise mitigation, and independent environmental impact audits.",
+        "House floor managers indicated that consensus amendments on state revenue-sharing formulas are expected to be finalized before the final vote next week."
+      ]
+    },
+    "hi": {
+      "title": "शीतकालीन सत्र में एकीकृत शहरी रेल और लॉजिस्टिक्स कॉरिडोर विधेयक पर व्यापक चर्चा",
+      "summary": "संसदीय समिति क्षेत्रीय रैपिड ट्रांजिट लाइनों के लिए एकीकृत मंजूरी समयसीमा और राज्यों के साथ राजस्व बंटवारे की समीक्षा कर रही है।",
+      "takeaways": [
+        "प्रस्तावित ढांचा नगर मेट्रो बोर्ड और राष्ट्रीय फ्रेट रेल के बीच एकल डिजिटल मंजूरी प्रणाली बनाएगा।",
+        "विपक्ष और क्षेत्रीय सांसदों ने स्पष्ट पर्यावरणीय सुरक्षा और समयबद्ध भूमि मुआवजे की मांग रखी।",
+        "स्थायी समिति के संशोधनों के बाद अगले सप्ताह अंतिम मतदान निर्धारित है।"
+      ],
+      "body": [
+        "नई दिल्ली — संसद सदस्यों ने गुरुवार को एकीकृत शहरी गतिशीलता और फ्रेट कॉरिडोर विधेयक पर विस्तृत चर्चा की, जिसका उद्देश्य मेट्रो नेटवर्क, उपनगरीय रेल और लॉजिस्टिक्स हब की मंजूरी प्रक्रिया को एकीकृत करना है।",
+        "मसौदा पेश करते हुए परिवहन अधिकारियों ने कहा कि नगर निगम और राज्य स्तर की अलग-अलग मंजूरियों के कारण शहरी रेल विस्तार में औसतन उन्नीस महीने की देरी होती है। विधेयक में सार्वजनिक ट्रैकिंग डैशबोर्ड के साथ समयबद्ध डिजिटल मंजूरी का प्रस्ताव है।",
+        "कई क्षेत्रीय सांसदों ने टियर-दो शहरों के लिए तेज़ कम्यूटर रेल लिंक का स्वागत किया, लेकिन भूमि मालिकों के मुआवजे, शोर नियंत्रण और स्वतंत्र पर्यावरणीय ऑडिट के लिए बाध्यकारी समयसीमा की मांग भी की।",
+        "सदन के प्रबंधकों ने संकेत दिया कि राज्यों के राजस्व-बंटवारे पर सर्वसम्मति वाले संशोधनों को अगले सप्ताह अंतिम मतदान से पहले शामिल किया जाएगा।"
+      ]
+    }
+  },
+  {
+    "id": "global-markets-central-banks-liquidity-outlook-2026",
+    "slug": "global-markets-central-banks-liquidity-outlook-2026",
+    "category": "business",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T10:05:00Z",
+    "updatedAt": "2026-12-10T10:45:00Z",
+    "author": {
+      "name": "Rohan Kulkarni",
+      "roleEn": "Markets & Economy Desk",
+      "roleHi": "बाज़ार एवं अर्थव्यवस्था डेस्क"
+    },
+    "source": "StrataDispatch Markets Desk",
+    "readMinutes": 3,
+    "ratingValue": 4.7,
+    "ratingCount": 53,
+    "tags": ["Markets", "Central Banks", "Manufacturing", "Trade"],
+    "en": {
+      "title": "Asian and European Equities Steady as Services Inflation Cools Ahead of Year-End Policy Reviews",
+      "summary": "Benchmark bond yields ease while manufacturing export orders show resilient momentum across India, Japan, and Germany.",
+      "takeaways": [
+        "Cooling services inflation strengthened expectations for steady monetary policy into early 2027.",
+        "Industrial and export-focused equities led gains in Mumbai, Tokyo, and Frankfurt.",
+        "Currency analysts note stable emerging-market reserves cushioned holiday trade flows."
+      ],
+      "body": [
+        "MUMBAI / LONDON — Global equity benchmarks traded in a narrow, constructive range on Thursday after fresh consumer services data pointed to moderating price pressures across major industrial economies.",
+        "Ten-year sovereign bond yields dipped slightly in London and New York, lifting capital-goods and export-oriented stocks in Mumbai and Tokyo. Analysts noted that resilient supply-chain inventories have helped keep freight costs predictable through the fourth quarter.",
+        "Emerging-market currency desks reported steady foreign exchange reserves across South and Southeast Asia, giving central banks greater flexibility as they prepare year-end liquidity guidance."
+      ]
+    },
+    "hi": {
+      "title": "साल के अंत की नीति समीक्षा से पहले सेवाओं की महंगाई घटने से एशियाई और यूरोपीय बाजार स्थिर",
+      "summary": "भारत, जापान और जर्मनी में विनिर्माण निर्यात ऑर्डर मजबूत रहने के बीच बेंचमार्क बॉन्ड यील्ड में नरमी आई है।",
+      "takeaways": [
+        "सेवा क्षेत्र की महंगाई कम होने से 2027 की शुरुआत में स्थिर मौद्रिक नीति की उम्मीदें मजबूत हुईं।",
+        "मुंबई, टोक्यो और फ्रैंकफर्ट में औद्योगिक और निर्यात से जुड़े शेयरों में बढ़त दर्ज की गई।",
+        "मुद्रा विश्लेषकों के अनुसार मजबूत विदेशी मुद्रा भंडार ने व्यापार प्रवाह को स्थिर बनाए रखा।"
+      ],
+      "body": [
+        "मुंबई / लंदन — प्रमुख औद्योगिक अर्थव्यवस्थाओं में सेवा क्षेत्र के ताज़ा आंकड़ों में मूल्य दबाव कम होने के संकेत मिलने के बाद गुरुवार को वैश्विक शेयर बाजार संतुलित दायरे में कारोबार करते रहे।",
+        "लंदन और न्यूयॉर्क में दस-वर्षीय सरकारी बॉन्ड यील्ड में हल्की गिरावट आई, जिससे मुंबई और टोक्यो में कैपिटल गुड्स और निर्यात-केंद्रित शेयरों को सहारा मिला। विश्लेषकों का कहना है कि मजबूत सप्लाई-चेन स्टॉक ने चौथी तिमाही में माल ढुलाई लागत को नियंत्रित रखा है।",
+        "उभरते बाजारों के करेंसी डेस्क ने दक्षिण और दक्षिण-पूर्व एशिया में स्थिर विदेशी मुद्रा भंडार की सूचना दी, जिससे केंद्रीय बैंकों को वर्षांत नकदी प्रबंधन में अधिक लचीलापन मिला है।"
+      ]
+    }
+  },
+  {
+    "id": "india-test-cricket-pace-depth-series-preview-2026",
+    "slug": "india-test-cricket-pace-depth-series-preview-2026",
+    "category": "sports",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T09:15:00Z",
+    "updatedAt": "2026-12-10T09:40:00Z",
+    "author": {
+      "name": "Kabir Sethi",
+      "roleEn": "Sports Editor",
+      "roleHi": "खेल संपादक"
+    },
+    "source": "StrataDispatch Sports Desk",
+    "readMinutes": 3,
+    "ratingValue": 4.9,
+    "ratingCount": 185,
+    "tags": ["Cricket", "India", "Test Series", "Sports Analytics"],
+    "en": {
+      "title": "India's Rotating Pace Attack Sets New Workload Benchmark Ahead of High-Stakes Test Series",
+      "summary": "Sports science data and domestic red-ball depth allow selectors to manage fast-bowler workloads without sacrificing pace.",
+      "takeaways": [
+        "Team medical staff introduced personalized spell-volume thresholds across all format tours.",
+        "Three domestic seamers clocked above 142 km/h consistently during red-ball preparation camps.",
+        "Selectors emphasize fielding agility and lower-order batting depth for five-day conditions."
+      ],
+      "body": [
+        "BENGALURU — Ahead of a grueling international red-ball calendar, India's bowling management group has rolled out a structured rotation program built around GPS workload tracking and recovery telemetry.",
+        "Coaches overseeing the national camp emphasized that preserving 140+ km/h strike bowlers for decisive final-session spells matters more than exhausting lead pacers in dead rubbers.",
+        "Domestic Ranji and India A standouts have stepped seamlessly into simulation matches, giving the selection panel rare depth across swing, seam, and reverse-swing specialists."
+      ]
+    },
+    "hi": {
+      "title": "महत्वपूर्ण टेस्ट श्रृंखला से पहले भारतीय तेज गेंदबाजी आक्रमण ने वर्कलोड प्रबंधन का नया मानक तय किया",
+      "summary": "स्पोर्ट्स साइंस डेटा और घरेलू रेड-बॉल प्रतिभा से चयनकर्ता गति से समझौता किए बिना तेज गेंदबाजों का कार्यभार संतुलित कर पा रहे हैं।",
+      "takeaways": [
+        "टीम मेडिकल स्टाफ ने सभी प्रारूपों के दौरों के लिए व्यक्तिगत स्पेल-वॉल्यूम सीमा तय की है।",
+        "रेड-बॉल अभ्यास शिविरों में तीन घरेलू तेज गेंदबाजों ने लगातार 142 किमी/घंटा से अधिक की गति दर्ज की।",
+        "पांच दिवसीय मुकाबलों के लिए चयनकर्ताओं ने फील्डिंग चुस्ती और निचले क्रम की बल्लेबाजी पर विशेष जोर दिया।"
+      ],
+      "body": [
+        "बेंगलुरु — व्यस्त अंतरराष्ट्रीय रेड-बॉल कैलेंडर से पहले, भारतीय गेंदबाजी प्रबंधन ने जीपीएस वर्कलोड ट्रैकिंग और रिकवरी टेलीमेट्री पर आधारित एक सुव्यवस्थित रोटेशन कार्यक्रम लागू किया है।",
+        "राष्ट्रीय शिविर की निगरानी कर रहे कोचों ने कहा कि निर्णायक अंतिम सत्रों के लिए 140+ किमी/घंटा वाले स्ट्राइक गेंदबाजों को तरोताजा रखना अधिक महत्वपूर्ण है।",
+        "घरेलू रणजी और इंडिया-ए के उभरते खिलाड़ियों ने अभ्यास मैचों में शानदार प्रदर्शन किया है, जिससे चयन पैनल को स्विंग और सीम गेंदबाजी में मजबूत विकल्प मिले हैं।"
+      ]
+    }
+  },
+  {
+    "id": "deep-ocean-mapping-climate-currents-2026",
+    "slug": "deep-ocean-mapping-climate-currents-2026",
+    "category": "science",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T08:00:00Z",
+    "updatedAt": "2026-12-10T08:30:00Z",
+    "author": {
+      "name": "Dr. Maya Krishnan",
+      "roleEn": "Science & Space Correspondent",
+      "roleHi": "विज्ञान एवं अंतरिक्ष संवाददाता"
+    },
+    "source": "StrataDispatch Science Desk",
+    "readMinutes": 4,
+    "ratingValue": 4.8,
+    "ratingCount": 49,
+    "tags": ["Oceanography", "Climate Science", "Autonomous Tech"],
+    "en": {
+      "title": "Autonomous Deep-Sea Gliders Reveal Faster Heat Exchange Along Indian Ocean Trenches",
+      "summary": "High-resolution sensors operating at 4,000 meters improve monsoon forecasting models and coastal storm alerts.",
+      "takeaways": [
+        "Solar-and-buoyancy-driven autonomous gliders completed a 12-month deep transect across the Indian Ocean.",
+        "Subsurface temperature data sharpens seasonal monsoon onset predictions by up to ten days.",
+        "Open telemetry datasets are now shared publicly with meteorological agencies worldwide."
+      ],
+      "body": [
+        "GOA / WOODS HOLE — Marine researchers analyzing twelve months of telemetry from autonomous deep-ocean gliders have mapped previously unmeasured heat-exchange corridors four kilometers beneath the Indian Ocean.",
+        "Because subsurface ocean warming strongly influences monsoon rainfall intensity and cyclone intensification, feeding these live measurements into numerical weather models gives coastal forecasters crucial extra lead time.",
+        "Project coordinators confirmed that the anonymized sensor feeds are published under open scientific licenses for universities and national meteorological bureaus globally."
+      ]
+    },
+    "hi": {
+      "title": "स्वायत्त डीप-सी ग्लाइडर्स ने हिंद महासागर की गहरी खाइयों में तेज़ ताप विनिमय का पता लगाया",
+      "summary": "4,000 मीटर की गहराई पर काम करने वाले हाई-रिज़ॉल्यूशन सेंसर से मानसून पूर्वानुमान मॉडल और तटीय तूफान चेतावनी अधिक सटीक हुई है।",
+      "takeaways": [
+        "स्वायत्त ग्लाइडर्स ने हिंद महासागर में 12 महीने का गहरा सर्वेक्षण सफलतापूर्वक पूरा किया।",
+        "गहरे समुद्र के तापमान डेटा से मानसून आगमन का पूर्वानुमान दस दिन पहले तक स्पष्ट हो सकेगा।",
+        "खुला टेलीमेट्री डेटा अब दुनिया भर की मौसम विज्ञान एजेंसियों के साथ साझा किया जा रहा है।"
+      ],
+      "body": [
+        "गोवा / वुड्स होल — स्वायत्त डीप-ओशन ग्लाइडर्स से प्राप्त बारह महीनों के डेटा का विश्लेषण कर रहे समुद्री वैज्ञानिकों ने हिंद महासागर के चार किलोमीटर नीचे ताप विनिमय के नए मार्गों का मानचित्रण किया है।",
+        "चूंकि गहरे समुद्र की गर्मी मानसूनी बारिश की तीव्रता और चक्रवातों की गति को प्रभावित करती है, इसलिए इन लाइव मापों को मौसम मॉडल में शामिल करने से तटीय चेतावनियों के लिए अतिरिक्त समय मिलता है।",
+        "परियोजना समन्वयकों ने पुष्टि की कि यह डेटा दुनिया भर के विश्वविद्यालयों और राष्ट्रीय मौसम विभागों के लिए खुले वैज्ञानिक लाइसेंस के तहत उपलब्ध कराया गया है।"
+      ]
+    }
+  },
+  {
+    "id": "indian-independent-cinema-global-streaming-2026",
+    "slug": "indian-independent-cinema-global-streaming-2026",
+    "category": "entertainment",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T07:10:00Z",
+    "updatedAt": "2026-12-10T07:35:00Z",
+    "author": {
+      "name": "Ananya Verma",
+      "roleEn": "Culture & Cinema Critic",
+      "roleHi": "संस्कृति एवं सिनेमा समीक्षक"
+    },
+    "source": "StrataDispatch Culture Desk",
+    "readMinutes": 3,
+    "ratingValue": 4.7,
+    "ratingCount": 41,
+    "tags": ["Cinema", "Culture", "Streaming", "Regional Film"],
+    "en": {
+      "title": "Regional Indian Filmmakers Break Global Festival Records with Original Multilingual Storytelling",
+      "summary": "Independent studios from Kerala, Maharashtra, and Assam win international distribution deals driven by authentic local narratives.",
+      "takeaways": [
+        "Over 40% of international festival acquisitions from South Asia in 2026 originated outside traditional mega-studios.",
+        "High-quality subtitling and native spatial audio helped regional dramas top global streaming charts.",
+        "Co-production treaties are expanding theatrical releases across North America, Europe, and Japan."
+      ],
+      "body": [
+        "MUMBAI — A surge of regionally rooted cinema from Kerala, Maharashtra, Tamil Nadu, and Assam is reshaping global distribution pipelines, as international audiences increasingly favor authentic local stories over formulaic blockbusters.",
+        "Festival programmers noted that crisp multilingual subtitling and theatrical sound design have eliminated traditional language barriers, allowing small-budget character dramas to command strong box-office runs overseas."
+      ]
+    },
+    "hi": {
+      "title": "क्षेत्रीय भारतीय फिल्मकारों ने मौलिक कहानियों के दम पर वैश्विक फिल्म महोत्सवों में नया रिकॉर्ड बनाया",
+      "summary": "केरल, महाराष्ट्र और असम के स्वतंत्र स्टूडियो को स्थानीय संस्कृति पर आधारित फिल्मों के लिए अंतरराष्ट्रीय वितरण समझौते मिले हैं।",
+      "takeaways": [
+        "2026 में दक्षिण एशिया से अंतरराष्ट्रीय महोत्सवों की 40% से अधिक खरीद स्वतंत्र स्टूडियो से हुई।",
+        "सटीक सबटाइटल और उन्नत साउंड डिज़ाइन ने क्षेत्रीय फिल्मों को वैश्विक चार्ट में शीर्ष पर पहुंचाया।",
+        "सह-निर्माण समझौतों से उत्तरी अमेरिका, यूरोप और जापान में थिएटर रिलीज का विस्तार हो रहा है।"
+      ],
+      "body": [
+        "मुंबई — केरल, महाराष्ट्र, तमिलनाडु और असम से निकलने वाले क्षेत्रीय सिनेमा की नई लहर वैश्विक वितरण को बदल रही है, क्योंकि अंतरराष्ट्रीय दर्शक पारंपरिक फॉर्मूले के बजाय प्रामाणिक स्थानीय कहानियों को पसंद कर रहे हैं।",
+        "फिल्म महोत्सव आयोजकों के अनुसार, सटीक बहुभाषी सबटाइटल और बेहतरीन साउंड डिज़ाइन ने भाषा की बाधाओं को समाप्त कर दिया है, जिससे सीमित बजट वाली फिल्में भी विदेशों में शानदार प्रदर्शन कर रही हैं।"
+      ]
+    }
+  },
+  {
+    "id": "metro-cities-clean-air-sensor-network-2026",
+    "slug": "metro-cities-clean-air-sensor-network-2026",
+    "category": "local",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-10T06:20:00Z",
+    "updatedAt": "2026-12-10T06:50:00Z",
+    "author": {
+      "name": "Vikramaditya Joshi",
+      "roleEn": "Civic & Metro Reporter",
+      "roleHi": "नागरिक एवं महानगर संवाददाता"
+    },
+    "source": "StrataDispatch City Desk",
+    "readMinutes": 3,
+    "ratingValue": 4.8,
+    "ratingCount": 67,
+    "tags": ["Local", "Smart Cities", "Clean Air", "Delhi NCR", "Mumbai"],
+    "en": {
+      "title": "Hyperlocal Street-Level Air Sensors Launched Across 12 Indian Metro Corridors",
+      "summary": "Real-time neighborhood AQI alerts help schools, commuters, and civic teams pinpoint construction dust and traffic hotspots immediately.",
+      "takeaways": [
+        "More than 1,400 solar-powered micro-sensors now stream block-level particulate readings every five minutes.",
+        "Municipal dust-suppression fleets receive automated dispatch alerts when PM2.5 spikes near transit hubs.",
+        "Public open-data dashboards let parents and runners check neighborhood air quality on mobile."
+      ],
+      "body": [
+        "DELHI NCR / PUNE — Municipal authorities across twelve Indian metropolitan corridors switched on a dense network of solar-powered air quality sensors this week, replacing citywide averages with street-level telemetry.",
+        "Civic engineers said the five-minute sensor updates allow sanitation and water-sprinkling teams to target exact construction zones and congested intersections rather than waiting for daily bulletins."
+      ]
+    },
+    "hi": {
+      "title": "भारत के 12 महानगर कॉरिडोर में हाइपरलोकल स्ट्रीट-लेवल एयर सेंसर नेटवर्क शुरू",
+      "summary": "रीयल-टाइम मोहल्ला-स्तरीय AQI अलर्ट से स्कूलों, यात्रियों और नगर निगम टीमों को धूल व ट्रैफिक हॉटस्पॉट की तुरंत पहचान में मदद मिलेगी।",
+      "takeaways": [
+        "1,400 से अधिक सौर-ऊर्जा चालित माइक्रो-सेंसर हर पांच मिनट में गली-स्तरीय वायु गुणवत्ता डेटा भेज रहे हैं।",
+        "ट्रांजिट हब के पास PM2.5 बढ़ने पर नगर निगम की धूल-नियंत्रण गाड़ियों को स्वचालित अलर्ट मिलता है।",
+        "सार्वजनिक डैशबोर्ड पर अभिभावक और नागरिक मोबाइल से अपने इलाके की हवा की गुणवत्ता देख सकते हैं।"
+      ],
+      "body": [
+        "दिल्ली एनसीआर / पुणे — भारत के बारह महानगर कॉरिडोर में नगर निकायों ने इस सप्ताह सौर-ऊर्जा चालित वायु गुणवत्ता सेंसरों का एक सघन नेटवर्क शुरू किया है, जिससे पूरे शहर के औसत के बजाय हर इलाके का सटीक डेटा मिल सकेगा।",
+        "नागरिक इंजीनियरों के अनुसार, हर पांच मिनट में मिलने वाले अपडेट से सफाई और पानी छिड़काव वाली टीमों को दैनिक रिपोर्ट का इंतज़ार किए बिना सीधे निर्माण स्थलों और भीड़भाड़ वाले चौराहों पर कार्रवाई करने में मदद मिलती है।"
+      ]
+    }
+  }
+]

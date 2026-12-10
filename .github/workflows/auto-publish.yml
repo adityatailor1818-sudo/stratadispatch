@@ -1,0 +1,67 @@
+name: 24/7 Automated News Monitor & Cloudflare Deploy
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  deployments: write
+
+jobs:
+  monitor-build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch & AI-Rewrite Live News (Web/RSS, YouTube, X)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_NEW_PER_RUN: "3"
+        run: node scripts/fetch-news.mjs
+
+      - name: Build Bilingual Portal, Sitemaps & RSS
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.pages.dev' }}
+        run: node scripts/build.mjs
+
+      - name: Run Self-Healing SEO & Schema Health Check
+        run: node scripts/health-check.mjs
+
+      - name: Commit New Articles to Repository
+        run: |
+          git config user.name "StrataDispatch Bot"
+          git config user.email "bot@stratadispatch.com"
+          git add data/articles.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(news): automated 24/7 news update [skip ci]"
+            git push
+          fi
+
+      - name: Deploy to Cloudflare Pages
+        if: secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != ''
+        uses: cloudflare/pages-action@v1
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          projectName: stratadispatch
+          directory: dist
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Optional Blogger API Syndication
+        if: secrets.BLOGGER_BLOG_ID != '' && secrets.BLOGGER_ACCESS_TOKEN != ''
+        env:
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_ACCESS_TOKEN: ${{ secrets.BLOGGER_ACCESS_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.pages.dev' }}
+        run: node scripts/syndicate-blogger.mjs
