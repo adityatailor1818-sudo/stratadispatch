@@ -230,8 +230,19 @@ export function formatDate(iso, lang) {
 export function generateSvgCover(article) {
   const cat = CATEGORIES.find((c) => c.id === article.category) || CATEGORIES[0];
   const label = cat.en.toUpperCase();
-  const titleWords = article.en.title.split(' ').slice(0, 6).join(' ');
-  const safeSub = escapeHtml(titleWords);
+  const words = article.en.title.split(' ');
+  let line1 = '';
+  let line2 = '';
+  for (const w of words) {
+    if ((line1 + ' ' + w).trim().length <= 30) {
+      line1 = (line1 + ' ' + w).trim();
+    } else if ((line2 + ' ' + w).trim().length <= 28) {
+      line2 = (line2 + ' ' + w).trim();
+    } else {
+      line2 = line2 + '…';
+      break;
+    }
+  }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="${escapeHtml(article.en.title)}">
   <defs>
     <linearGradient id="g-${article.id}" x1="0" y1="0" x2="1" y2="1">
@@ -247,9 +258,10 @@ export function generateSvgCover(article) {
   <rect width="1280" height="720" fill="url(#grid-${article.id})"/>
   <circle cx="1060" cy="180" r="220" fill="rgba(255,255,255,0.06)"/>
   <circle cx="220" cy="590" r="170" fill="rgba(255,255,255,0.05)"/>
-  <rect x="72" y="72" width="180" height="44" rx="6" fill="rgba(255,255,255,0.16)"/>
-  <text x="162" y="101" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="3">${label}</text>
-  <text x="72" y="545" fill="#ffffff" font-family="Georgia, serif" font-size="44" font-weight="700">${safeSub}...</text>
-  <text x="72" y="615" fill="rgba(255,255,255,0.8)" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600">STRATADISPATCH · VERIFIED DESK REPORT</text>
+  <rect x="72" y="72" width="210" height="44" rx="6" fill="rgba(255,255,255,0.18)"/>
+  <text x="177" y="101" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="3">${label}</text>
+  <text x="72" y="485" fill="#ffffff" font-family="Georgia, serif" font-size="46" font-weight="700">${escapeHtml(line1)}</text>
+  ${line2 ? `<text x="72" y="548" fill="#ffffff" font-family="Georgia, serif" font-size="46" font-weight="700">${escapeHtml(line2)}</text>` : ''}
+  <text x="72" y="625" fill="rgba(255,255,255,0.82)" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600">STRATADISPATCH · VERIFIED DESK REPORT</text>
 </svg>`;
 }

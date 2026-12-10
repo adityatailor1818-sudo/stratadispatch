@@ -155,16 +155,17 @@ textarea:focus-visible {
 .header-left, .header-right {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  flex-shrink: 0;
 }
 
 .icon-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 42px;
-  min-height: 42px;
-  padding: 0 10px;
+  min-width: 36px;
+  min-height: 38px;
+  padding: 0 6px;
   border: 1px solid transparent;
   border-radius: var(--radius);
   background: transparent;
@@ -176,6 +177,11 @@ textarea:focus-visible {
   transition: background 0.15s ease, border-color 0.15s ease;
 }
 
+@media (min-width: 640px) {
+  .header-left, .header-right { gap: 6px; }
+  .icon-btn { min-width: 42px; min-height: 42px; padding: 0 10px; }
+}
+
 .icon-btn:hover {
   background: var(--bg-muted);
 }
@@ -183,32 +189,38 @@ textarea:focus-visible {
 .brand-logo {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   font-family: var(--font-serif);
   font-weight: 800;
-  font-size: 1.15rem;
+  font-size: 1rem;
   letter-spacing: -0.02em;
   color: var(--ink);
   white-space: nowrap;
+  min-width: 0;
 }
 
 @media (min-width: 768px) {
-  .brand-logo { font-size: 1.45rem; }
+  .brand-logo { font-size: 1.45rem; gap: 8px; }
 }
 
 .brand-mark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   border-radius: 6px;
   background: var(--accent);
   color: #fff;
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .brand-mark { width: 28px; height: 28px; font-size: 0.8rem; }
 }
 
 .brand-edition {
@@ -240,11 +252,15 @@ textarea:focus-visible {
 }
 
 .lang-pill a {
-  padding: 6px 10px;
-  font-size: 12px;
+  padding: 5px 8px;
+  font-size: 11.5px;
   font-weight: 700;
   color: var(--ink-muted);
   transition: background 0.15s ease, color 0.15s ease;
+}
+
+@media (min-width: 640px) {
+  .lang-pill a { padding: 6px 10px; font-size: 12px; }
 }
 
 .lang-pill a.active {
@@ -411,6 +427,7 @@ textarea:focus-visible {
 }
 
 .thumb-16x9 {
+  display: block;
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -420,6 +437,8 @@ textarea:focus-visible {
 }
 
 .thumb-16x9 img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -664,6 +683,11 @@ textarea:focus-visible {
     align-items: center;
     padding: 28px;
   }
+}
+
+aside .newsletter-band {
+  grid-template-columns: 1fr;
+  padding: 20px;
 }
 
 .newsletter-form {

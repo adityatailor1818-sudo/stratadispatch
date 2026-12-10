@@ -236,7 +236,7 @@ function renderShell({
 
   <!-- DPDP Cookie Consent Banner -->
   <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie Consent">
-    <p style="margin:0;font-size:13px;color:var(--ink-secondary);flex:1 1 280px;">${t.cookieText} <a href="/${lang}/privacy-policy/" style="text-decoration:underline;color:var(--link);">Privacy Policy</a></p>
+    <p style="margin:0;font-size:13px;color:var(--ink-secondary);flex:1 1 280px;">${t.cookieText} <a href="/${lang}/privacy-policy/" style="text-decoration:underline;color:var(--link);">${lang === 'hi' ? 'गोपनीयता नीति' : 'Privacy Policy'}</a></p>
     <button id="cookie-accept" class="btn-primary" type="button">${t.cookieBtn}</button>
   </div>
 

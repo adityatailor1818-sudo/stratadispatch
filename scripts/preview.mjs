@@ -4,7 +4,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const DIST = path.resolve(__dirname, '..', 'dist');
+const ROOT = path.resolve(__dirname, '..');
+const DIST = path.join(ROOT, 'dist');
 const PORT = Number(process.env.PORT || 4321);
 
 const MIME = {
@@ -21,6 +22,14 @@ const MIME = {
 };
 
 const ratingStore = new Map();
+try {
+  const articles = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'articles.json'), 'utf8'));
+  for (const a of articles) {
+    const count = Number(a.ratingCount || 10);
+    const val = Number(a.ratingValue || 4.8);
+    ratingStore.set(a.slug, { sum: val * count, count });
+  }
+} catch (_) {}
 
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || '/', `http://localhost:${PORT}`);
