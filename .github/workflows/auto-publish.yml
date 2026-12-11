@@ -28,6 +28,11 @@ jobs:
           MAX_NEW_PER_RUN: "24"
         run: node scripts/fetch-news.mjs
 
+      - name: Gradual Historical Backfill Batch (Appends Past News Safely)
+        env:
+          BACKFILL_LIMIT: "12"
+        run: node scripts/backfill-archive.mjs
+
       - name: Build Full Bilingual Portal, Search Index, Sitemaps & GA4
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}

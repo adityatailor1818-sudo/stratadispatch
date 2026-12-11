@@ -167,12 +167,13 @@ function renderShell({
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Serif+Devanagari:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/main.css">
   <script>
-    (function(){try{var t=localStorage.getItem('sd_theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();
+    (function(){try{var r=document.documentElement;var m=localStorage.getItem('sd_theme_mode')||localStorage.getItem('sd_theme')||'light';if(m==='dark'||(m==='auto'&&window.matchMedia('(prefers-color-scheme:dark)').matches))r.setAttribute('data-theme','dark');var f=localStorage.getItem('sd_font');if(f)r.setAttribute('data-font',f);var d=localStorage.getItem('sd_density');if(d)r.setAttribute('data-density',d);var tk=localStorage.getItem('sd_ticker');if(tk)r.setAttribute('data-ticker',tk);}catch(e){}})();
   </script>
   ${schemasHtml}
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="google_translate_element" style="display:none;" aria-hidden="true"></div>
 
   <button id="live-refresh-toast" class="live-refresh-toast" type="button">
     <span class="pulse-dot"></span> ${t.liveToast}
@@ -181,8 +182,12 @@ function renderShell({
   <header class="site-header">
     <div class="container header-row">
       <div class="header-left">
-        <button id="open-menu-btn" class="icon-btn" type="button" aria-label="${t.menu}">☰</button>
-        <button id="open-search-btn" class="icon-btn" type="button" aria-label="${t.search}">🔍</button>
+        <button id="open-menu-btn" class="icon-btn" type="button" aria-label="${t.menu}">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <button id="open-search-btn" class="icon-btn" type="button" aria-label="${t.search}">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
+        </button>
       </div>
       <a class="brand-logo" href="/${lang}/">
         <span class="brand-mark">${BRAND.mark}</span>
@@ -193,14 +198,75 @@ function renderShell({
         <form class="header-search-form" action="/${lang}/search/" method="get" role="search">
           <label class="sr-only" for="header-search-input">${t.search}</label>
           <input id="header-search-input" class="header-search-input" name="q" type="search" autocomplete="off" placeholder="${t.searchPlaceholder}">
-          <button class="header-search-submit" type="submit" aria-label="${t.searchBtn}">→</button>
+          <button class="header-search-submit" type="submit" aria-label="${t.searchBtn}">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
+          </button>
           <div id="header-search-dropdown" class="header-search-dropdown"></div>
         </form>
-        <nav class="lang-pill" aria-label="Language Edition">
-          <a href="${altEnPath}" data-set-lang="en" class="${lang === 'en' ? 'active' : ''}">EN</a>
-          <a href="${altHiPath}" data-set-lang="hi" class="${lang === 'hi' ? 'active' : ''}">हिं</a>
-        </nav>
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+        <div class="lang-controls">
+          <nav class="lang-pill" aria-label="Primary Editions">
+            <a href="${altEnPath}" data-set-lang="en" class="${lang === 'en' ? 'active' : ''}">EN</a>
+            <a href="${altHiPath}" data-set-lang="hi" class="${lang === 'hi' ? 'active' : ''}">हिं</a>
+          </nav>
+          <label class="sr-only" for="world-lang-select">World Languages</label>
+          <select id="world-lang-select" class="world-lang-select" aria-label="World Languages">
+            <option value="en">🌐 English</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="ar">العربية (Arabic)</option>
+            <option value="zh-CN">中文 (Chinese)</option>
+            <option value="ja">日本語 (Japanese)</option>
+            <option value="pt">Português</option>
+            <option value="ru">Русский</option>
+            <option value="bn">বাংলা (Bengali)</option>
+            <option value="ta">தமிழ் (Tamil)</option>
+            <option value="ur">اردو (Urdu)</option>
+            <option value="ko">한국어 (Korean)</option>
+            <option value="it">Italiano</option>
+            <option value="tr">Türkçe</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="nl">Nederlands</option>
+          </select>
+        </div>
+        <div class="settings-wrap">
+          <button id="settings-btn" class="icon-btn" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg>
+          </button>
+          <div id="settings-panel" class="settings-panel" role="dialog" aria-label="${lang === 'hi' ? 'सेटिंग्स' : 'Reader Settings'}">
+            <div class="settings-group">
+              <span class="settings-label">${lang === 'hi' ? 'थीम (Theme)' : 'Appearance'}</span>
+              <div class="seg-row">
+                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="light">☀️ ${lang === 'hi' ? 'लाइट' : 'Light'}</button>
+                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="dark">🌙 ${lang === 'hi' ? 'डार्क' : 'Dark'}</button>
+                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="auto">Auto</button>
+              </div>
+            </div>
+            <div class="settings-group">
+              <span class="settings-label">${lang === 'hi' ? 'फ़ॉन्ट आकार (Font Size)' : 'Text Size'}</span>
+              <div class="seg-row">
+                <button class="seg-btn" type="button" data-pref="sd_font" data-val="md">A</button>
+                <button class="seg-btn" type="button" data-pref="sd_font" data-val="lg">A+</button>
+                <button class="seg-btn" type="button" data-pref="sd_font" data-val="xl">A++</button>
+              </div>
+            </div>
+            <div class="settings-group">
+              <span class="settings-label">${lang === 'hi' ? 'लेआउट (Layout Density)' : 'Layout Density'}</span>
+              <div class="seg-row">
+                <button class="seg-btn" type="button" data-pref="sd_density" data-val="comfortable">${lang === 'hi' ? 'आरामदायक' : 'Standard'}</button>
+                <button class="seg-btn" type="button" data-pref="sd_density" data-val="compact">${lang === 'hi' ? 'सघन' : 'Compact'}</button>
+              </div>
+            </div>
+            <div class="settings-group">
+              <span class="settings-label">${lang === 'hi' ? 'ब्रेकिंग न्यूज़ बार' : 'Breaking Ticker'}</span>
+              <div class="seg-row">
+                <button class="seg-btn" type="button" data-pref="sd_ticker" data-val="show">${lang === 'hi' ? 'दिखाएं' : 'Show'}</button>
+                <button class="seg-btn" type="button" data-pref="sd_ticker" data-val="hide">${lang === 'hi' ? 'छुपाएं' : 'Hide'}</button>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
     <nav class="category-nav-wrap" aria-label="Primary News Categories">
@@ -213,7 +279,11 @@ function renderShell({
 
   <div class="breaking-bar" role="region" aria-label="${t.breaking}">
     <div class="container breaking-inner">
-      <span class="live-badge"><span class="pulse-dot"></span>${t.breaking}</span>
+      <span class="live-badge">
+        <span class="pulse-dot"></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12a10 10 0 0 1 18-6"/><path d="M5 12a7 7 0 0 1 12.6-4.2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+        ${t.breaking}
+      </span>
       <div class="breaking-scroll">${breakingHtml}</div>
     </div>
   </div>

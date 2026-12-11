@@ -30,34 +30,128 @@
   refreshTimestamps();
   setInterval(refreshTimestamps, 60000);
 
-  // Theme Toggle
-  const themeBtn = document.getElementById('theme-toggle');
-  const applyTheme = (theme) => {
-    html.setAttribute('data-theme', theme);
-    try { localStorage.setItem('sd_theme', theme); } catch (_) {}
-    if (themeBtn) {
-      themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
-      themeBtn.textContent = theme === 'dark' ? '☀️' : '🌙';
+  // Settings Menu & Preferences (Theme, Font Size, Layout Density, Breaking Bar)
+  const settingsBtn = document.getElementById('settings-btn');
+  const settingsPanel = document.getElementById('settings-panel');
+
+  const applyPref = (attr, key, val) => {
+    if (attr === 'data-theme') {
+      const resolved = val === 'auto'
+        ? (window.matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light')
+        : val;
+      html.setAttribute('data-theme', resolved);
+    } else {
+      html.setAttribute(attr, val);
     }
+    try { localStorage.setItem(key, val); } catch (_) {}
+    document.querySelectorAll(`[data-pref="${key}"]`).forEach((b) => {
+      b.classList.toggle('active', b.getAttribute('data-val') === val);
+    });
   };
-  if (themeBtn) {
-    applyTheme(html.getAttribute('data-theme') || 'light');
-    themeBtn.addEventListener('click', () => {
-      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      applyTheme(next);
+
+  try {
+    applyPref('data-theme', 'sd_theme_mode', localStorage.getItem('sd_theme_mode') || 'light');
+    applyPref('data-font', 'sd_font', localStorage.getItem('sd_font') || 'md');
+    applyPref('data-density', 'sd_density', localStorage.getItem('sd_density') || 'comfortable');
+    applyPref('data-ticker', 'sd_ticker', localStorage.getItem('sd_ticker') || 'show');
+  } catch (_) {}
+
+  document.querySelectorAll('[data-pref]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const key = btn.getAttribute('data-pref');
+      const val = btn.getAttribute('data-val');
+      const attrMap = { sd_theme_mode: 'data-theme', sd_font: 'data-font', sd_density: 'data-density', sd_ticker: 'data-ticker' };
+      applyPref(attrMap[key], key, val);
+    });
+  });
+
+  if (settingsBtn && settingsPanel) {
+    settingsBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = settingsPanel.classList.toggle('open');
+      settingsBtn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (e) => {
+      if (!settingsPanel.contains(e.target) && !settingsBtn.contains(e.target)) {
+        settingsPanel.classList.remove('open');
+        settingsBtn.setAttribute('aria-expanded', 'false');
+      }
     });
   }
 
-  // Persist Manual Language Switch Choice
+  // Persist Manual Native Language Switch Choice & Clear Translate Cookie
+  const clearTranslateCookie = () => {
+    document.cookie = 'googtrans=; path=/; max-age=0';
+    document.cookie = `googtrans=; domain=${location.hostname}; path=/; max-age=0`;
+    try { localStorage.removeItem('sd_world_lang'); } catch (_) {}
+  };
+
   document.querySelectorAll('[data-set-lang]').forEach((link) => {
     link.addEventListener('click', () => {
       const targetLang = link.getAttribute('data-set-lang');
+      clearTranslateCookie();
       try {
         localStorage.setItem('sd_lang', targetLang);
         document.cookie = `sd_lang=${targetLang}; path=/; max-age=2592000; SameSite=Lax`;
       } catch (_) {}
     });
   });
+
+  // World Languages Selector (Native EN/HI + Global Languages via Background Translator)
+  const worldLangSelect = document.getElementById('world-lang-select');
+  const loadGoogleTranslate = (targetCode) => {
+    if (!targetCode || targetCode === 'en' || targetCode === 'hi') return;
+    document.cookie = `googtrans=/${lang}/${targetCode}; path=/; max-age=2592000; SameSite=Lax`;
+    if (!document.getElementById('gt-script')) {
+      window.sdGoogleTranslateInit = function () {
+        if (window.google && window.google.translate) {
+          new window.google.translate.TranslateElement({
+            pageLanguage: lang,
+            autoDisplay: false
+          }, 'google_translate_element');
+        }
+      };
+      const s = document.createElement('script');
+      s.id = 'gt-script';
+      s.src = 'https://translate.google.com/translate_a/element.js?cb=sdGoogleTranslateInit';
+      s.async = true;
+      document.head.appendChild(s);
+    } else {
+      const combo = document.querySelector('.goog-te-combo');
+      if (combo) {
+        combo.value = targetCode;
+        combo.dispatchEvent(new Event('change'));
+      }
+    }
+  };
+
+  if (worldLangSelect) {
+    try {
+      const savedWorld = localStorage.getItem('sd_world_lang');
+      if (savedWorld && savedWorld !== 'en' && savedWorld !== 'hi') {
+        worldLangSelect.value = savedWorld;
+        loadGoogleTranslate(savedWorld);
+      } else {
+        worldLangSelect.value = lang;
+      }
+    } catch (_) {}
+
+    worldLangSelect.addEventListener('change', () => {
+      const code = worldLangSelect.value;
+      if (code === 'en' || code === 'hi') {
+        clearTranslateCookie();
+        try {
+          localStorage.setItem('sd_lang', code);
+          document.cookie = `sd_lang=${code}; path=/; max-age=2592000; SameSite=Lax`;
+        } catch (_) {}
+        const targetHref = document.querySelector(`[data-set-lang="${code}"]`)?.getAttribute('href') || `/${code}/`;
+        window.location.href = targetHref;
+        return;
+      }
+      try { localStorage.setItem('sd_world_lang', code); } catch (_) {}
+      loadGoogleTranslate(code);
+    });
+  }
 
   // Mobile Drawer
   const drawer = document.getElementById('nav-drawer');
