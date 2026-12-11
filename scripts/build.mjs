@@ -226,38 +226,39 @@ function renderShell({
           </button>
           <div id="header-search-dropdown" class="header-search-dropdown"></div>
         </form>
-        <div class="lang-controls">
-          <nav class="lang-pill" aria-label="Primary Editions">
-            <a href="${altEnPath}" data-set-lang="en" class="${lang === 'en' ? 'active' : ''}">EN</a>
-            <a href="${altHiPath}" data-set-lang="hi" class="${lang === 'hi' ? 'active' : ''}">हिं</a>
-          </nav>
-          <label class="sr-only" for="world-lang-select">World Languages</label>
-          <select id="world-lang-select" class="world-lang-select" aria-label="World Languages">
-            <option value="en">🌐 English</option>
-            <option value="hi">हिन्दी (Hindi)</option>
-            <option value="es">Español</option>
-            <option value="fr">Français</option>
-            <option value="de">Deutsch</option>
-            <option value="ar">العربية (Arabic)</option>
-            <option value="zh-CN">中文 (Chinese)</option>
-            <option value="ja">日本語 (Japanese)</option>
-            <option value="pt">Português</option>
-            <option value="ru">Русский</option>
-            <option value="bn">বাংলা (Bengali)</option>
-            <option value="ta">தமிழ் (Tamil)</option>
-            <option value="ur">اردو (Urdu)</option>
-            <option value="ko">한국어 (Korean)</option>
-            <option value="it">Italiano</option>
-            <option value="tr">Türkçe</option>
-            <option value="id">Bahasa Indonesia</option>
-            <option value="nl">Nederlands</option>
-          </select>
-        </div>
         <div class="settings-wrap">
           <button id="settings-btn" class="icon-btn" type="button" aria-label="Settings" aria-expanded="false" aria-controls="settings-panel">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg>
           </button>
           <div id="settings-panel" class="settings-panel" role="dialog" aria-label="${lang === 'hi' ? 'सेटिंग्स' : 'Reader Settings'}">
+            <div class="settings-group">
+              <span class="settings-label">${lang === 'hi' ? 'भाषा चुनें (Language)' : 'Language'}</span>
+              <div class="seg-row" style="margin-bottom:8px;">
+                <a class="seg-btn ${lang === 'en' ? 'active' : ''}" href="${altEnPath}" data-set-lang="en" style="display:inline-flex;align-items:center;justify-content:center;">English</a>
+                <a class="seg-btn ${lang === 'hi' ? 'active' : ''}" href="${altHiPath}" data-set-lang="hi" style="display:inline-flex;align-items:center;justify-content:center;">हिन्दी (Hindi)</a>
+              </div>
+              <label class="sr-only" for="world-lang-select">All World Languages</label>
+              <select id="world-lang-select" class="world-lang-select" style="width:100%;max-width:100%;height:36px;border-radius:8px;padding:0 10px;" aria-label="All World Languages">
+                <option value="en">🌐 English (Default)</option>
+                <option value="hi">हिन्दी (Hindi)</option>
+                <option value="es">Español (Spanish)</option>
+                <option value="fr">Français (French)</option>
+                <option value="de">Deutsch (German)</option>
+                <option value="ar">العربية (Arabic)</option>
+                <option value="zh-CN">中文 (Chinese)</option>
+                <option value="ja">日本語 (Japanese)</option>
+                <option value="pt">Português (Portuguese)</option>
+                <option value="ru">Русский (Russian)</option>
+                <option value="bn">বাংলা (Bengali)</option>
+                <option value="ta">தமிழ் (Tamil)</option>
+                <option value="ur">اردو (Urdu)</option>
+                <option value="ko">한국어 (Korean)</option>
+                <option value="it">Italiano (Italian)</option>
+                <option value="tr">Türkçe (Turkish)</option>
+                <option value="id">Bahasa Indonesia</option>
+                <option value="nl">Nederlands (Dutch)</option>
+              </select>
+            </div>
             <div class="settings-group">
               <span class="settings-label">${lang === 'hi' ? 'थीम (Theme)' : 'Appearance'}</span>
               <div class="seg-row">
@@ -1035,12 +1036,6 @@ function buildRootGeoRedirect() {
       try {
         var saved = localStorage.getItem('sd_lang');
         if (saved === 'hi' || saved === 'en') { window.location.replace('/' + saved + '/'); return; }
-        var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-        var navLang = (navigator.language || '').toLowerCase();
-        if (tz.indexOf('Kolkata') !== -1 || tz.indexOf('Calcutta') !== -1 || navLang.startsWith('hi')) {
-          window.location.replace('/hi/');
-          return;
-        }
       } catch (e) {}
       window.location.replace('/en/');
     })();

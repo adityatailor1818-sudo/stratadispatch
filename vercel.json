@@ -18,26 +18,7 @@
     },
     {
       "source": "/",
-      "has": [
-        {
-          "type": "cookie",
-          "key": "sd_lang",
-          "value": "en"
-        }
-      ],
       "destination": "/en/",
-      "permanent": false
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "x-vercel-ip-country",
-          "value": "IN"
-        }
-      ],
-      "destination": "/hi/",
       "permanent": false
     }
   ],
