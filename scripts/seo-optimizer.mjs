@@ -6,6 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const ARTICLES_PATH = path.join(ROOT, 'data', 'articles.json');
 const KEYWORDS_PATH = path.join(ROOT, 'data', 'seo-keywords.json');
+const ANALYTICS_PATH = path.join(ROOT, 'data', 'analytics-report.json');
 
 const CORE_USA_GLOBAL_KEYWORDS = [
   'US breaking news today',
@@ -96,16 +97,27 @@ async function main() {
   ]);
 
   const globalTrends = [...new Set([...usTrends, ...gbTrends, ...inTrends])];
+  let topSlugs = new Set();
+  try {
+    if (fs.existsSync(ANALYTICS_PATH)) {
+      const report = JSON.parse(fs.readFileSync(ANALYTICS_PATH, 'utf8'));
+      for (const p of report.topPages || []) {
+        const m = String(p.path || '').match(/\/news\/([^/]+)\//);
+        if (m) topSlugs.add(m[1]);
+      }
+    }
+  } catch (_) {}
   let updatedCount = 0;
 
   for (const article of articles) {
     const seoKeywords = extractArticleKeywords(article, usTrends, globalTrends);
     const hasTrendMatch = seoKeywords.some((k) => usTrends.includes(k));
     const isUsaOrGlobal = article.region === 'US' || article.category === 'usa' || article.category === 'world';
+    const isTopGaPage = topSlugs.has(article.slug);
 
     const prevJson = JSON.stringify(article.seoKeywords || []);
     article.seoKeywords = seoKeywords;
-    article.trendingScore = (hasTrendMatch ? 50 : 0) + (isUsaOrGlobal ? 20 : 0) + (article.videoId ? 10 : 0) + (article.ratingCount || 0);
+    article.trendingScore = (hasTrendMatch ? 50 : 0) + (isUsaOrGlobal ? 20 : 0) + (isTopGaPage ? 30 : 0) + (article.videoId ? 10 : 0) + (article.ratingCount || 0);
 
     // Ensure crisp, high-CTR SEO summary length (120-160 chars preferred for Google SERPs)
     if (!article.en.seoDescription || article.en.seoDescription.length < 60) {

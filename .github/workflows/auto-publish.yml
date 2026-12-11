@@ -50,6 +50,13 @@ jobs:
             echo "New verified stories arrived — updating SEO, building, and publishing live."
           fi
 
+      - name: Pull Live Google Analytics 4 (GA4) Report (Optional if GA4_PROPERTY_ID configured)
+        if: steps.check_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID || vars.GA4_PROPERTY_ID }}
+          GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
+        run: node scripts/analytics-report.mjs
+
       - name: Self-Optimizing USA & Global SEO Keywords
         if: steps.check_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         run: node scripts/seo-optimizer.mjs
@@ -72,6 +79,7 @@ jobs:
           git config user.name "StrataDispatch Bot"
           git config user.email "bot@stratadispatch.com"
           git add data/articles.json data/seo-keywords.json
+          [ -f data/analytics-report.json ] && git add data/analytics-report.json || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(news): automated 15-min global news & proof update"
             git pull --rebase origin main || true
