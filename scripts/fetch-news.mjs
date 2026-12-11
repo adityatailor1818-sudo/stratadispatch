@@ -524,7 +524,9 @@ async function main() {
   // Enrich & translate concurrently
   const processed = await runPool(selected, async ({ rawItem, slug, cat }, idx) => {
     const enriched = await enrichFromSourcePage(rawItem);
-    if ((!enriched.image || isGenericSiteLogo(enriched.image)) && !enriched.videoId) return null;
+    const validImg = enriched.image && /^https?:\/\//i.test(enriched.image) && !isGenericSiteLogo(enriched.image);
+    if (!validImg && !enriched.videoId) return null;
+    const finalImage = validImg ? enriched.image : `https://i.ytimg.com/vi/${enriched.videoId}/hqdefault.jpg`;
 
     const story = await buildFactualBilingualStory(enriched);
     const nowIso = new Date().toISOString();
@@ -539,7 +541,7 @@ async function main() {
       publishedAt: enriched.publishedAt || nowIso,
       updatedAt: nowIso,
       factCheckedAt: nowIso,
-      image: enriched.image,
+      image: finalImage,
       videoId: enriched.videoId || undefined,
       author: {
         name: `${enriched.sourceMeta.name} Desk`,
