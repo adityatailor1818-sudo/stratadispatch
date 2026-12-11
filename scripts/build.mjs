@@ -475,7 +475,7 @@ function renderHomePage(articles, lang) {
   const regionDesk = pickSection(
     sorted,
     used,
-    (a) => ['usa', 'asia-pacific', 'europe', 'americas', 'developing-nations', 'world'].includes(a.category),
+    (a) => ['usa', 'africa', 'asia-pacific', 'europe', 'americas', 'developing-nations', 'world'].includes(a.category),
     6
   );
   const bizTechDesk = pickSection(sorted, used, (a) => ['business', 'technology'].includes(a.category), 6);
@@ -502,7 +502,7 @@ function renderHomePage(articles, lang) {
   const leadLoc = lead[lang];
   const secLoc = secondary[lang];
 
-  const regionDesks = ['usa', 'asia-pacific', 'europe', 'americas', 'developing-nations'];
+  const regionDesks = ['usa', 'africa', 'asia-pacific', 'europe', 'americas', 'developing-nations'];
 
   const bodyHtml = `
     <div class="edition-strip">

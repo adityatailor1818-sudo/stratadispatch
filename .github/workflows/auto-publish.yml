@@ -22,43 +22,63 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Fetch & Append Live News (RSS, YouTube, X, Facebook — Non-Destructive)
+      - name: Fetch & Append Live News Across All Regions (India, USA, Asia, Africa, Europe, Americas, Developing)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_NEW_PER_RUN: "24"
         run: node scripts/fetch-news.mjs
 
-      - name: Gradual Historical Backfill Batch (Appends Past News Safely)
+      - name: Gradual Historical Backfill (Only while archive < 250 stories)
         env:
-          BACKFILL_LIMIT: "12"
-        run: node scripts/backfill-archive.mjs
+          BACKFILL_LIMIT: "10"
+        run: |
+          COUNT=$(node -e "console.log(require('./data/articles.json').length)")
+          if [ "$COUNT" -lt 250 ]; then
+            node scripts/backfill-archive.mjs
+          else
+            echo "Archive has $COUNT articles; skipping backfill."
+          fi
 
-      - name: Self-Optimizing USA & Global SEO Keywords (Google Trends + Archive)
+      - name: Check Whether New News Arrived
+        id: check_news
+        run: |
+          if git diff --quiet data/articles.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new stories arrived in this 15-minute window — skipping update."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "New verified stories arrived — updating SEO, building, and publishing live."
+          fi
+
+      - name: Self-Optimizing USA & Global SEO Keywords
+        if: steps.check_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         run: node scripts/seo-optimizer.mjs
 
       - name: Build Full Bilingual Portal, Search Index, Sitemaps & GA4
+        if: steps.check_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
           GA_MEASUREMENT_ID: ${{ secrets.GA_MEASUREMENT_ID || vars.GA_MEASUREMENT_ID || 'G-H8TG2S93BY' }}
         run: node scripts/build.mjs
 
       - name: Run Strict SEO, Schema & Link Integrity Check
+        if: steps.check_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         run: node scripts/health-check.mjs
 
       - name: Commit Appended News Archive & SEO Keywords (Triggers Automatic Vercel Deployment)
+        if: steps.check_news.outputs.changed == 'true'
         run: |
           git config user.name "StrataDispatch Bot"
           git config user.email "bot@stratadispatch.com"
           git add data/articles.json data/seo-keywords.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore(news): automated 15-min live news archive update"
+            git commit -m "chore(news): automated 15-min global news & proof update"
             git pull --rebase origin main || true
             git push origin main
-          else
-            echo "No new stories since last 15-min check."
           fi
 
       - name: Direct Vercel Production Deploy (Optional if VERCEL_TOKEN is configured)
+        if: steps.check_news.outputs.changed == 'true'
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}

@@ -91,6 +91,15 @@
       "enabled": true
     },
     {
+      "id": "bbc-africa",
+      "name": "BBC Africa",
+      "platform": "RSS News Wire",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "category": "africa",
+      "region": "AFRICA",
+      "enabled": true
+    },
+    {
       "id": "bbc-asia",
       "name": "BBC Asia-Pacific",
       "platform": "RSS News Wire",
@@ -238,6 +247,16 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeY0bbntWzzVIaj2z3QigXg",
       "category": "video",
       "region": "US",
+      "enabled": true
+    },
+    {
+      "id": "yt-france24",
+      "name": "FRANCE 24 English Video",
+      "platform": "YouTube Official Channel",
+      "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQfwfsi5VrQ8yKZ-UWmAEFg",
+      "category": "video",
+      "region": "AFRICA",
       "enabled": true
     }
   ],

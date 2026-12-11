@@ -33,6 +33,7 @@ export const CATEGORIES = [
   { id: 'world', en: 'World', hi: 'दुनिया', color: '#1d4ed8' },
   { id: 'india', en: 'India', hi: 'भारत', color: '#b91c1c' },
   { id: 'usa', en: 'USA', hi: 'यूएसए', color: '#1e3a8a' },
+  { id: 'africa', en: 'Africa', hi: 'अफ्रीका', color: '#047857' },
   { id: 'asia-pacific', en: 'Asia-Pacific', hi: 'एशिया-प्रशांत', color: '#0369a1' },
   { id: 'europe', en: 'Europe', hi: 'यूरोप', color: '#4338ca' },
   { id: 'americas', en: 'Americas', hi: 'अमेरिका', color: '#7c2d12' },
