@@ -59,6 +59,7 @@ jobs:
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
           GA_MEASUREMENT_ID: ${{ secrets.GA_MEASUREMENT_ID || vars.GA_MEASUREMENT_ID || 'G-H8TG2S93BY' }}
+          GOOGLE_SITE_VERIFICATION: ${{ secrets.GOOGLE_SITE_VERIFICATION || vars.GOOGLE_SITE_VERIFICATION }}
         run: node scripts/build.mjs
 
       - name: Run Strict SEO, Schema & Link Integrity Check
@@ -89,3 +90,9 @@ jobs:
           else
             echo "Vercel GitHub integration auto-deploys on push to main."
           fi
+
+      - name: Notify Search Engines Instantly via IndexNow (Bing, DuckDuckGo, Yahoo)
+        if: steps.check_news.outputs.changed == 'true'
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
+        run: node scripts/ping-search-engines.mjs

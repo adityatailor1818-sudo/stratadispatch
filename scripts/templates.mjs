@@ -20,6 +20,8 @@ export const SITE_URL = (
 ).replace(/\/+$/, '');
 
 export const GA_MEASUREMENT_ID = (process.env.GA_MEASUREMENT_ID || siteConfig.gaMeasurementId || '').trim();
+export const GOOGLE_SITE_VERIFICATION = (process.env.GOOGLE_SITE_VERIFICATION || siteConfig.googleSiteVerification || '').trim();
+export const INDEXNOW_KEY = (process.env.INDEXNOW_KEY || siteConfig.indexNowKey || '4a8e9c7d2f1b4e6a9c3d8f0e2a1b5c7d').trim();
 export const BRAND = {
   name: 'StrataDispatch',
   mark: 'SD',
@@ -45,6 +47,93 @@ export const CATEGORIES = [
   { id: 'entertainment', en: 'Entertainment', hi: 'मनोरंजन', color: '#9d174d' },
   { id: 'video', en: 'Video Reports', hi: 'वीडियो रिपोर्ट्स', color: '#dc2626' }
 ];
+
+export const CATEGORY_SEO = {
+  world: {
+    enTitle: 'World Breaking News Today, Geopolitics & Live Global Headlines',
+    enDesc: 'Live international breaking news, diplomacy, UN dispatches, and global developments updated every 15 minutes.',
+    hiTitle: 'दुनिया की ताज़ा खबरें, अंतरराष्ट्रीय राजनीति और वैश्विक समाचार 24/7',
+    hiDesc: 'विश्व की ताज़ा ब्रेकिंग न्यूज़, अंतरराष्ट्रीय घटनाएं और सत्यापित रिपोर्ट हर 15 मिनट में।'
+  },
+  india: {
+    enTitle: 'India Breaking News Today, New Delhi Updates & National Headlines',
+    enDesc: 'Latest breaking news from India, New Delhi policy, economy, states, and India-US relations updated 24/7.',
+    hiTitle: 'भारत की ताज़ा खबरें, दिल्ली, राजनीति और राष्ट्रीय ब्रेकिंग न्यूज़',
+    hiDesc: 'भारत की हर बड़ी खबर, राष्ट्रीय नीति, शहर समाचार और लाइव अपडेट 24/7।'
+  },
+  usa: {
+    enTitle: 'USA Breaking News Today, Washington Politics & US Headlines Live',
+    enDesc: 'Breaking US news today, White House & Congress updates, US economy, Supreme Court, and American national headlines.',
+    hiTitle: 'अमेरिका (USA) की ताज़ा खबरें, वाशिंगटन राजनीति और मुख्य समाचार',
+    hiDesc: 'यूएसए की ब्रेकिंग न्यूज़, व्हाइट हाउस अपडेट, अमेरिकी अर्थव्यवस्था और प्रमुख खबरें।'
+  },
+  africa: {
+    enTitle: 'Africa Breaking News Today, Regional Politics & Economy Updates',
+    enDesc: 'Latest news from across Africa—politics, trade, climate, technology, and verified regional dispatches.',
+    hiTitle: 'अफ्रीका की ताज़ा खबरें, क्षेत्रीय राजनीति और आर्थिक समाचार',
+    hiDesc: 'अफ्रीका महाद्वीप की ताज़ा खबरें, विकास और अंतरराष्ट्रीय रिपोर्ट्स।'
+  },
+  'asia-pacific': {
+    enTitle: 'Asia-Pacific News Today, Indo-Pacific & East Asia Breaking Updates',
+    enDesc: 'Breaking news across Asia-Pacific, Japan, South Korea, Southeast Asia, Australia, and regional security.',
+    hiTitle: 'एशिया-प्रशांत समाचार, इंडो-पैसिफिक और पूर्वी एशिया की ताज़ा खबरें',
+    hiDesc: 'एशिया-प्रशांत क्षेत्र की प्रमुख राजनीतिक, आर्थिक और सुरक्षा खबरें।'
+  },
+  europe: {
+    enTitle: 'Europe Breaking News Today, UK & EU Politics and Economy',
+    enDesc: 'Live European Union, United Kingdom, and continental Europe breaking news, security, and markets.',
+    hiTitle: 'यूरोप की ताज़ा खबरें, यूके व यूरोपीय संघ (EU) के मुख्य समाचार',
+    hiDesc: 'यूरोप और ब्रिटेन की ब्रेकिंग न्यूज़, राजनीति और बाजार अपडेट।'
+  },
+  americas: {
+    enTitle: 'Americas News Today — North, Central & South America Headlines',
+    enDesc: 'Breaking news from Canada, Mexico, Brazil, Latin America, and Western Hemisphere affairs.',
+    hiTitle: 'अमेरिकी महाद्वीप समाचार — कनाडा और लैटिन अमेरिका की ताज़ा खबरें',
+    hiDesc: 'उत्तर और दक्षिण अमेरिका से जुड़े प्रमुख समाचार और विश्लेषण।'
+  },
+  'developing-nations': {
+    enTitle: 'Developing Nations & Global South News, UN Aid & Economy',
+    enDesc: 'Verified coverage of emerging economies, UN humanitarian dispatches, climate resilience, and global south development.',
+    hiTitle: 'विकासशील देशों के समाचार, संयुक्त राष्ट्र रिपोर्ट और वैश्विक विकास',
+    hiDesc: 'उभरती अर्थव्यवस्थाओं, जलवायु और संयुक्त राष्ट्र की ताज़ा रिपोर्ट्स।'
+  },
+  business: {
+    enTitle: 'Business & Wall Street News Today, Global Markets & Economy Live',
+    enDesc: 'Real-time US and global stock markets, central banks, inflation, startups, and corporate earnings news.',
+    hiTitle: 'व्यापार, शेयर बाज़ार, वॉल स्ट्रीट और वैश्विक अर्थव्यवस्था की ताज़ा खबरें',
+    hiDesc: 'बाज़ार, मुद्रास्फीति, केंद्रीय बैंक नीतियां और कॉर्पोरेट समाचार।'
+  },
+  technology: {
+    enTitle: 'AI & Technology News Today, Silicon Valley & Cybersecurity Updates',
+    enDesc: 'Latest artificial intelligence breakthroughs, US big tech, semiconductors, startups, and cybersecurity alerts.',
+    hiTitle: 'टेक्नोलॉजी और AI समाचार, सिलिकॉन वैली व साइबर सुरक्षा अपडेट',
+    hiDesc: 'आर्टिफिशियल इंटेलिजेंस, स्मार्टफोन, सेमीकंडक्टर और टेक दुनिया की खबरें।'
+  },
+  sports: {
+    enTitle: 'Sports Breaking News Today — NBA, NFL, Cricket & Global Athletics',
+    enDesc: 'Live US and global sports scores, NBA/NFL highlights, international cricket, football, and tournament news.',
+    hiTitle: 'खेल समाचार — क्रिकेट, NBA, फुटबॉल और अंतरराष्ट्रीय टूर्नामेंट अपडेट',
+    hiDesc: 'क्रिकेट, बास्केटबॉल, फुटबॉल और विश्व खेल जगत की ताज़ा खबरें।'
+  },
+  science: {
+    enTitle: 'Science, NASA Space & Climate News Today — Latest Discoveries',
+    enDesc: 'NASA missions, space exploration, climate research, physics, and medical breakthroughs updated daily.',
+    hiTitle: 'विज्ञान, NASA अंतरिक्ष मिशन और जलवायु अनुसंधान की ताज़ा खबरें',
+    hiDesc: 'अंतरिक्ष खोज, मौसम विज्ञान और नई वैज्ञानिक उपलब्धियां।'
+  },
+  entertainment: {
+    enTitle: 'Entertainment, Film & Global Culture News Today',
+    enDesc: 'Breaking entertainment headlines, cinema, streaming releases, music, and cultural awards worldwide.',
+    hiTitle: 'मनोरंजन, सिनेमा, स्ट्रीमिंग और कला-संस्कृति की ताज़ा खबरें',
+    hiDesc: 'फिल्म, संगीत, ओटीटी और वैश्विक मनोरंजन जगत के मुख्य समाचार।'
+  },
+  video: {
+    enTitle: 'Breaking News Video Reports & Official Broadcasts 24/7',
+    enDesc: 'Watch verified breaking news video reports from BBC News, DW News, NBC News, Al Jazeera, and France 24.',
+    hiTitle: 'ब्रेकिंग न्यूज़ वीडियो रिपोर्ट्स और आधिकारिक प्रसारण 24/7',
+    hiDesc: 'प्रमुख अंतरराष्ट्रीय चैनलों की सत्यापित वीडियो समाचार रिपोर्ट्स देखें।'
+  }
+};
 
 export const UI = {
   en: {

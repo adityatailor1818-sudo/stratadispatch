@@ -4,8 +4,11 @@ import { fileURLToPath } from 'node:url';
 import {
   SITE_URL,
   GA_MEASUREMENT_ID,
+  GOOGLE_SITE_VERIFICATION,
+  INDEXNOW_KEY,
   BRAND,
   CATEGORIES,
+  CATEGORY_SEO,
   UI,
   COMPLIANCE_PAGES,
   escapeHtml,
@@ -158,6 +161,7 @@ function renderShell({
   <title>${escapeHtml(title)}</title>
   ${gaSnippet}
   <meta name="description" content="${escapeHtml(description)}">
+  ${GOOGLE_SITE_VERIFICATION ? `<meta name="google-site-verification" content="${escapeHtml(GOOGLE_SITE_VERIFICATION)}">` : ''}
   <meta name="keywords" content="${escapeHtml(metaKeywords)}">
   <meta name="news_keywords" content="${escapeHtml(metaKeywords)}">
   <meta name="geo.region" content="${lang === 'hi' ? 'IN' : 'US'}">
@@ -631,6 +635,18 @@ function renderHomePage(articles, lang) {
     ${renderNewsletterBand(lang)}
   `;
 
+  const homeItemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: lang === 'hi' ? 'प्रमुख वैश्विक और भारतीय खबरें' : 'Top US & Global Breaking News',
+    itemListElement: sorted.slice(0, 15).map((a, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      url: `${SITE_URL}/${lang}/news/${a.slug}/`,
+      name: a[lang].title
+    }))
+  };
+
   return renderShell({
     lang,
     title: lang === 'hi'
@@ -643,7 +659,7 @@ function renderHomePage(articles, lang) {
     altEnPath: '/en/',
     altHiPath: '/hi/',
     keywords: seoKeywordStore.coreKeywords,
-    jsonLd: [webSiteSchema],
+    jsonLd: [webSiteSchema, homeItemListSchema],
     breakingArticles: sorted.filter((a) => a.isBreaking).concat(sorted),
     bodyHtml
   });
@@ -730,15 +746,37 @@ function renderCategoryPage(articles, cat, lang) {
     ${renderNewsletterBand(lang)}
   `;
 
+  const catSeo = CATEGORY_SEO[cat.id] || {};
+  const catTitle = lang === 'hi'
+    ? (catSeo.hiTitle ? `${catSeo.hiTitle} — ${BRAND.name}` : `${cat[lang]} — ${BRAND.name}`)
+    : (catSeo.enTitle ? `${catSeo.enTitle} — ${BRAND.name}` : `${cat[lang]} — ${BRAND.name}`);
+  const catDesc = lang === 'hi'
+    ? (catSeo.hiDesc || `${cat[lang]} breaking news, verified reports, and full archive on ${BRAND.name}.`)
+    : (catSeo.enDesc || `${cat[lang]} breaking news, verified reports, and full archive on ${BRAND.name}.`);
+  const catKeywords = seoKeywordStore.categoryKeywords?.[cat.id] || seoKeywordStore.coreKeywords;
+
+  const catItemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: cat[lang],
+    itemListElement: direct.concat(relatedPool).slice(0, 15).map((a, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      url: `${SITE_URL}/${lang}/news/${a.slug}/`,
+      name: a[lang].title
+    }))
+  };
+
   return renderShell({
     lang,
-    title: `${cat[lang]} — ${BRAND.name}`,
-    description: `${cat[lang]} breaking news, verified reports, and full archive on ${BRAND.name}.`,
+    title: catTitle,
+    description: catDesc,
     canonicalPath: `/${lang}/category/${cat.id}/`,
     altEnPath: `/en/category/${cat.id}/`,
     altHiPath: `/hi/category/${cat.id}/`,
     activeCat: cat.id,
-    jsonLd: [breadcrumbSchema],
+    keywords: catKeywords,
+    jsonLd: [breadcrumbSchema, catItemListSchema],
     breakingArticles: sorted,
     bodyHtml
   });
@@ -1055,12 +1093,13 @@ function buildRootGeoRedirect() {
 
 function buildSitemapsAndFeeds(articles) {
   const urls = [];
-  const addPair = (enPath, hiPath, priority = '0.8', changefreq = 'hourly') => {
+  const addPair = (enPath, hiPath, priority = '0.8', changefreq = 'hourly', lastmod = BUILD_ID) => {
     const enUrl = `${SITE_URL}${enPath}`;
     const hiUrl = `${SITE_URL}${hiPath}`;
     for (const loc of [enUrl, hiUrl]) {
       urls.push(`  <url>
     <loc>${loc}</loc>
+    <lastmod>${lastmod}</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="${enUrl}"/>
     <xhtml:link rel="alternate" hreflang="hi" href="${hiUrl}"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="${enUrl}"/>
@@ -1070,10 +1109,10 @@ function buildSitemapsAndFeeds(articles) {
     }
   };
 
-  addPair('/en/', '/hi/', '1.0', 'always');
-  CATEGORIES.forEach((c) => addPair(`/en/category/${c.id}/`, `/hi/category/${c.id}/`, '0.85', 'hourly'));
-  COMPLIANCE_PAGES.forEach((p) => addPair(`/en/${p.slug}/`, `/hi/${p.slug}/`, '0.5', 'monthly'));
-  articles.forEach((a) => addPair(`/en/news/${a.slug}/`, `/hi/news/${a.slug}/`, '0.9', 'daily'));
+  addPair('/en/', '/hi/', '1.0', 'always', BUILD_ID);
+  CATEGORIES.forEach((c) => addPair(`/en/category/${c.id}/`, `/hi/category/${c.id}/`, '0.85', 'hourly', BUILD_ID));
+  COMPLIANCE_PAGES.forEach((p) => addPair(`/en/${p.slug}/`, `/hi/${p.slug}/`, '0.5', 'monthly', BUILD_ID));
+  articles.forEach((a) => addPair(`/en/news/${a.slug}/`, `/hi/news/${a.slug}/`, '0.9', 'daily', a.updatedAt || a.publishedAt));
 
   writeOut('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -1183,6 +1222,7 @@ function buildStaticAssets() {
 
   writeOut('assets/covers/og-default.svg', generateSvgFallback('GLOBAL & INDIA NEWS'));
   writeOut('assets/covers/fallback.svg', generateSvgFallback('LIVE REPORT'));
+  writeOut(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
   writeOut('ads.txt', '# Replace pub-0000000000000000 with your approved Google AdSense Publisher ID\n# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n');
   writeOut('_headers', `/*
   X-Content-Type-Options: nosniff
