@@ -8,8 +8,9 @@
     "backfill": "node scripts/backfill-archive.mjs",
     "seo": "node scripts/seo-optimizer.mjs",
     "build": "node scripts/build.mjs",
-    "vercel-build": "node scripts/build.mjs && node scripts/health-check.mjs",
+    "vercel-build": "node scripts/build.mjs && node scripts/health-check.mjs && node scripts/security-audit.mjs",
     "check": "node scripts/health-check.mjs",
+    "security": "node scripts/security-audit.mjs",
     "syndicate": "node scripts/syndicate-blogger.mjs",
     "preview": "node scripts/preview.mjs",
     "pipeline": "node scripts/fetch-news.mjs && node scripts/build.mjs && node scripts/health-check.mjs"

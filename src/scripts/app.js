@@ -2,6 +2,16 @@
   const html = document.documentElement;
   const lang = html.getAttribute('lang') || 'en';
 
+  const esc = (str = '') => String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+
+  const safeHref = (url = '') => (url.startsWith('/') ? esc(url) : '#');
+  const safeImg = (url = '') => (/^(https?:\/\/|\/assets\/)/i.test(url) ? esc(url) : '/assets/covers/fallback.svg');
+
   const trackEvent = (name, params = {}) => {
     try {
       if (typeof window.gtag === 'function') {
@@ -215,9 +225,9 @@
         headerDropdown.innerHTML = `<p style="margin:8px;font-size:13px;color:var(--ink-muted);">${lang === 'hi' ? 'कोई परिणाम नहीं मिला।' : 'No matching stories found.'}</p>`;
       } else {
         headerDropdown.innerHTML = matches.map((m) => `
-          <a href="${m.url}" class="wire-item" style="padding:8px 6px;">
-            <div class="story-meta"><span class="meta-cat">${m.categoryLabel}</span><span>${m.dateLabel}</span></div>
-            <h3 style="font-size:0.9rem;">${m.title}</h3>
+          <a href="${safeHref(m.url)}" class="wire-item" style="padding:8px 6px;">
+            <div class="story-meta"><span class="meta-cat">${esc(m.categoryLabel)}</span><span>${esc(m.dateLabel)}</span></div>
+            <h3 style="font-size:0.9rem;">${esc(m.title)}</h3>
           </a>
         `).join('') + `<a href="/${lang}/search/?q=${encodeURIComponent(q)}" style="display:block;text-align:center;padding:8px;font-size:13px;font-weight:700;color:var(--accent);">${lang === 'hi' ? 'सभी परिणाम देखें →' : 'View all results →'}</a>`;
       }
@@ -266,9 +276,9 @@
         return;
       }
       searchResults.innerHTML = matches.map((m) => `
-        <a href="${m.url}" class="wire-item">
-          <div class="story-meta"><span class="meta-cat">${m.categoryLabel}</span><span>${m.dateLabel}</span></div>
-          <h3>${m.title}</h3>
+        <a href="${safeHref(m.url)}" class="wire-item">
+          <div class="story-meta"><span class="meta-cat">${esc(m.categoryLabel)}</span><span>${esc(m.dateLabel)}</span></div>
+          <h3>${esc(m.title)}</h3>
         </a>
       `).join('') + `<div style="margin-top:10px;"><a class="btn-outline" href="/${lang}/search/?q=${encodeURIComponent(q)}">${lang === 'hi' ? 'पूर्ण खोज पृष्ठ खोलें →' : 'Open full search results →'}</a></div>`;
     });
@@ -298,17 +308,17 @@
       }
       searchPageEl.innerHTML = list.map((m) => `
         <article class="feed-card story-card">
-          <a class="thumb-16x9" href="${m.url}">
-            <img src="${m.image || '/assets/covers/fallback.svg'}" alt="${m.title}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/covers/fallback.svg'" width="640" height="360">
+          <a class="thumb-16x9" href="${safeHref(m.url)}">
+            <img src="${safeImg(m.image || '/assets/covers/fallback.svg')}" alt="${esc(m.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/covers/fallback.svg'" width="640" height="360">
             ${m.hasVideo ? `<span class="video-badge">▶ ${lang === 'hi' ? 'वीडियो' : 'VIDEO'}</span>` : ''}
           </a>
           <div>
-            <h3><a href="${m.url}">${m.title}</a></h3>
-            <p class="feed-summary">${m.summary}</p>
+            <h3><a href="${safeHref(m.url)}">${esc(m.title)}</a></h3>
+            <p class="feed-summary">${esc(m.summary)}</p>
             <div class="story-meta">
-              <span class="meta-cat">${m.categoryLabel}</span>
+              <span class="meta-cat">${esc(m.categoryLabel)}</span>
               <span>·</span>
-              <time data-relative datetime="${m.publishedAt}">${m.dateLabel}</time>
+              <time data-relative datetime="${esc(m.publishedAt)}">${esc(m.dateLabel)}</time>
             </div>
           </div>
         </article>
@@ -345,19 +355,19 @@
       }
       const htmlChunk = batch.map((a) => `
         <article class="feed-card story-card">
-          <a class="thumb-16x9" href="${a.url}">
-            <img src="${a.image}" alt="${a.title}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/covers/fallback.svg'" width="640" height="360">
+          <a class="thumb-16x9" href="${safeHref(a.url)}">
+            <img src="${safeImg(a.image)}" alt="${esc(a.title)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='/assets/covers/fallback.svg'" width="640" height="360">
             ${a.hasVideo ? `<span class="video-badge">▶ ${lang === 'hi' ? 'वीडियो' : 'VIDEO'}</span>` : ''}
           </a>
           <div>
-            <h3><a href="${a.url}">${a.title}</a></h3>
-            <p class="feed-summary">${a.summary}</p>
+            <h3><a href="${safeHref(a.url)}">${esc(a.title)}</a></h3>
+            <p class="feed-summary">${esc(a.summary)}</p>
             <div class="story-meta">
-              <span class="meta-cat">${a.categoryLabel}</span>
+              <span class="meta-cat">${esc(a.categoryLabel)}</span>
               <span>·</span>
-              <time data-relative datetime="${a.publishedAt}">${a.dateLabel}</time>
+              <time data-relative datetime="${esc(a.publishedAt)}">${esc(a.dateLabel)}</time>
               <span>·</span>
-              <span>${a.readMinutes} ${lang === 'hi' ? 'मिनट पढ़ें' : 'min read'}</span>
+              <span>${Number(a.readMinutes || 3)} ${lang === 'hi' ? 'मिनट पढ़ें' : 'min read'}</span>
             </div>
           </div>
         </article>

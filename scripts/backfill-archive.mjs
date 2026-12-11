@@ -165,8 +165,9 @@ async function main() {
     if (html) {
       const ogMatch = html.match(/<meta[^>]+(?:property|name)=["']og:image["'][^>]+content=["']([^"']+)["']/i)
         || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']/i);
-      if (ogMatch && /^https?:\/\//i.test(ogMatch[1]) && !isGenericSiteLogo(ogMatch[1])) {
-        image = ogMatch[1];
+      const ogUrl = ogMatch ? (ogMatch[1] || ogMatch[2] || '') : '';
+      if (ogUrl && /^https?:\/\//i.test(ogUrl) && !isGenericSiteLogo(ogUrl)) {
+        image = ogUrl;
       }
       const articleTag = (html.match(/<article\b[\s\S]*?<\/article>/i) || [])[0] || html;
       paragraphs = [...new Set(
@@ -176,7 +177,7 @@ async function main() {
       )].slice(0, 5);
     }
 
-    if (!image || isGenericSiteLogo(image)) return null;
+    if (!image || !/^https?:\/\//i.test(image) || isGenericSiteLogo(image)) return null;
     const bodyEn = paragraphs.length ? paragraphs : [item.description || item.title, `Archived dispatch from ${item.meta.name}.`];
     const summaryEn = (item.description || bodyEn[0]).slice(0, 220);
     const takeawaysEn = [bodyEn[0].slice(0, 140), `Verified historical report from ${item.meta.name}.`];

@@ -63,7 +63,7 @@ jobs:
 
       - name: Run Strict SEO, Schema & Link Integrity Check
         if: steps.check_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
-        run: node scripts/health-check.mjs
+        run: node scripts/health-check.mjs && node scripts/security-audit.mjs
 
       - name: Commit Appended News Archive & SEO Keywords (Triggers Automatic Vercel Deployment)
         if: steps.check_news.outputs.changed == 'true'
