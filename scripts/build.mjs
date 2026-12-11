@@ -1066,6 +1066,7 @@ function buildRootGeoRedirect() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${BRAND.name} — Global &amp; India 24/7 News</title>
+  ${GOOGLE_SITE_VERIFICATION ? `<meta name="google-site-verification" content="${escapeHtml(GOOGLE_SITE_VERIFICATION)}">` : ''}
   <link rel="canonical" href="${SITE_URL}/en/">
   <link rel="alternate" hreflang="en" href="${SITE_URL}/en/">
   <link rel="alternate" hreflang="hi" href="${SITE_URL}/hi/">
