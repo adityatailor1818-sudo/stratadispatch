@@ -561,11 +561,6 @@ function renderHomePage(articles, lang) {
       </div>
     </section>
 
-    <div class="ad-slot" aria-label="Advertisement">
-      <span class="ad-label">${t.adNotice}</span>
-      <span style="font-size:13px;color:var(--ink-muted);">728×90 / 320×100 Responsive Display Slot (Zero Above-The-Fold Intrusion)</span>
-    </div>
-
     ${renderSectionBand(t.topStories, 'world', topDesk, lang)}
     ${renderSectionBand(getCatLabel('india', lang), 'india', indiaDesk, lang)}
     ${renderSectionBand(t.usaDesk, 'usa', usaDesk, lang)}
@@ -976,11 +971,6 @@ function renderArticlePage(article, allArticles, lang) {
 
         <div class="tag-list" aria-label="Tags">
           ${(article.tags || []).map((tag) => `<a class="tag-chip" href="/${lang}/tag/${slugifyTag(tag)}/">#${escapeHtml(tag)}</a>`).join('')}
-        </div>
-
-        <div class="ad-slot" aria-label="Advertisement">
-          <span class="ad-label">${t.adNotice}</span>
-          <span style="font-size:13px;color:var(--ink-muted);">In-Article Responsive AdSense Slot</span>
         </div>
 
         <section id="rating-widget" class="rating-widget" data-slug="${article.slug}" aria-label="${t.rateTitle}">
