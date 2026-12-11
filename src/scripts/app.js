@@ -2,6 +2,14 @@
   const html = document.documentElement;
   const lang = html.getAttribute('lang') || 'en';
 
+  const trackEvent = (name, params = {}) => {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, { edition: lang, ...params });
+      }
+    } catch (_) {}
+  };
+
   // Live Relative Timestamps ("Just now", "15 mins ago", "2 hrs ago")
   const formatRelativeTime = (iso) => {
     const ts = new Date(iso).getTime();
@@ -94,6 +102,7 @@
         localStorage.setItem('sd_lang', targetLang);
         document.cookie = `sd_lang=${targetLang}; path=/; max-age=2592000; SameSite=Lax`;
       } catch (_) {}
+      trackEvent('language_switch', { target_language: targetLang });
     });
   });
 
@@ -277,6 +286,7 @@
       const index = await getSearchIndex();
       const list = q ? findMatches(index, q) : index.filter((i) => i.lang === lang).slice(0, 24);
       const countEl = document.getElementById('search-page-count');
+      if (q) trackEvent('search', { search_term: q, results_count: list.length });
       if (countEl) {
         countEl.textContent = lang === 'hi'
           ? `${list.length} समाचार मिले`
@@ -445,6 +455,7 @@
             ? `धन्यवाद! आपकी ${selected}★ प्रतिक्रिया दर्ज की गई।`
             : `Thank you! Your ${selected}★ reader feedback has been recorded.`;
         }
+        trackEvent('article_rating', { slug, rating: selected });
         if (feedbackBox) feedbackBox.value = '';
       });
     }

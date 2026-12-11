@@ -17,9 +17,20 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'data', 'articles.json');
+const KEYWORDS_PATH = path.join(ROOT, 'data', 'seo-keywords.json');
 const DIST = path.join(ROOT, 'dist');
 const BUILD_ID = new Date().toISOString();
 const ASSET_VER = Date.now().toString(36);
+
+let seoKeywordStore = {
+  coreKeywords: ['US breaking news today', 'world news live updates', 'USA politics', 'Wall Street economy', 'AI technology news', 'global breaking news 24/7'],
+  categoryKeywords: {}
+};
+try {
+  if (fs.existsSync(KEYWORDS_PATH)) {
+    seoKeywordStore = { ...seoKeywordStore, ...JSON.parse(fs.readFileSync(KEYWORDS_PATH, 'utf8')) };
+  }
+} catch (_) {}
 
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
@@ -44,13 +55,15 @@ function getArticleImage(a) {
 
 function sortArticlesForEdition(articles, lang) {
   return [...articles].sort((a, b) => {
+    const diff = Math.abs(new Date(a.publishedAt) - new Date(b.publishedAt));
     if (lang === 'hi') {
       const aIn = a.region === 'IN' || a.category === 'india' ? 1 : 0;
       const bIn = b.region === 'IN' || b.category === 'india' ? 1 : 0;
-      const diff = Math.abs(new Date(a.publishedAt) - new Date(b.publishedAt));
-      if (aIn !== bIn && diff < 12 * 3600 * 1000) {
-        return bIn - aIn;
-      }
+      if (aIn !== bIn && diff < 12 * 3600 * 1000) return bIn - aIn;
+    } else {
+      const aUs = a.region === 'US' || a.category === 'usa' || a.category === 'world' ? 1 : 0;
+      const bUs = b.region === 'US' || b.category === 'usa' || b.category === 'world' ? 1 : 0;
+      if (aUs !== bUs && diff < 6 * 3600 * 1000) return bUs - aUs;
     }
     return new Date(b.publishedAt) - new Date(a.publishedAt);
   });
@@ -84,6 +97,7 @@ function renderShell({
   altEnPath,
   altHiPath,
   activeCat = '',
+  keywords = [],
   ogType = 'website',
   ogImage = `${SITE_URL}/assets/covers/og-default.svg`,
   jsonLd = [],
@@ -94,6 +108,7 @@ function renderShell({
   const canonicalUrl = `${SITE_URL}${canonicalPath}`;
   const enUrl = `${SITE_URL}${altEnPath}`;
   const hiUrl = `${SITE_URL}${altHiPath}`;
+  const metaKeywords = (keywords.length ? keywords : seoKeywordStore.coreKeywords).slice(0, 12).join(', ');
 
   const orgSchema = {
     '@context': 'https://schema.org',
@@ -143,9 +158,15 @@ function renderShell({
   <title>${escapeHtml(title)}</title>
   ${gaSnippet}
   <meta name="description" content="${escapeHtml(description)}">
+  <meta name="keywords" content="${escapeHtml(metaKeywords)}">
+  <meta name="news_keywords" content="${escapeHtml(metaKeywords)}">
+  <meta name="geo.region" content="${lang === 'hi' ? 'IN' : 'US'}">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="${canonicalUrl}">
+  <link rel="alternate" hreflang="en-us" href="${enUrl}">
+  <link rel="alternate" hreflang="en-gb" href="${enUrl}">
   <link rel="alternate" hreflang="en" href="${enUrl}">
+  <link rel="alternate" hreflang="hi-in" href="${hiUrl}">
   <link rel="alternate" hreflang="hi" href="${hiUrl}">
   <link rel="alternate" hreflang="x-default" href="${enUrl}">
   <link rel="alternate" type="application/rss+xml" title="${BRAND.name} English RSS" href="${SITE_URL}/rss.xml">
@@ -158,6 +179,7 @@ function renderShell({
   <meta property="og:url" content="${canonicalUrl}">
   <meta property="og:image" content="${ogImage}">
   <meta property="og:locale" content="${lang === 'hi' ? 'hi_IN' : 'en_US'}">
+  <meta property="og:locale:alternate" content="${lang === 'hi' ? 'en_US' : 'hi_IN'}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(title)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
@@ -610,14 +632,15 @@ function renderHomePage(articles, lang) {
   return renderShell({
     lang,
     title: lang === 'hi'
-      ? `${BRAND.name} हिन्दी — भारत और दुनिया की ताज़ा, सटीक खबरें 24/7`
-      : `${BRAND.name} — 24/7 Global & India Breaking News`,
+      ? `${BRAND.name} हिन्दी — भारत, अमेरिका (USA) और दुनिया की ताज़ा खबरें 24/7`
+      : `${BRAND.name} — US Breaking News, World Headlines & Live Global Updates 24/7`,
     description: lang === 'hi'
-      ? 'भारत और दुनिया की ताज़ा खबरें, अफ्रीका, एशिया, यूरोप, अमेरिका, व्यापार, तकनीक, खेल और विज्ञान—मोबाइल और डेस्कटॉप पर तेज़ व स्पष्ट।'
-      : 'Real-time verified breaking news covering India, World Regions, Developing Nations, Business, Tech, Science, Sports, and Video Reports.',
+      ? 'भारत, अमेरिका (USA) और दुनिया की ताज़ा खबरें, राजनीति, व्यापार, AI टेक्नोलॉजी, खेल और विज्ञान—मोबाइल और डेस्कटॉप पर तेज़ व सटीक।'
+      : 'Breaking US news today, Washington politics, Wall Street markets, AI technology, India and global headlines—verified 24/7 journalism.',
     canonicalPath: `/${lang}/`,
     altEnPath: '/en/',
     altHiPath: '/hi/',
+    keywords: seoKeywordStore.coreKeywords,
     jsonLd: [webSiteSchema],
     breakingArticles: sorted.filter((a) => a.isBreaking).concat(sorted),
     bodyHtml
@@ -807,6 +830,11 @@ function renderArticlePage(article, allArticles, lang) {
     dateModified: article.updatedAt || article.publishedAt,
     inLanguage: lang,
     articleSection: catLabel,
+    keywords: (article.seoKeywords || article.tags || []).join(', '),
+    spatialCoverage: {
+      '@type': 'Place',
+      name: article.region === 'US' ? 'United States' : article.region === 'IN' ? 'India' : 'Global'
+    },
     author: {
       '@type': 'Person',
       name: article.author.name
@@ -956,11 +984,12 @@ function renderArticlePage(article, allArticles, lang) {
   return renderShell({
     lang,
     title: `${loc.title} — ${BRAND.name}`,
-    description: loc.summary,
+    description: loc.seoDescription || loc.summary,
     canonicalPath: `/${lang}/news/${article.slug}/`,
     altEnPath: `/en/news/${article.slug}/`,
     altHiPath: `/hi/news/${article.slug}/`,
     activeCat: article.category,
+    keywords: article.seoKeywords || article.tags || [],
     ogType: 'article',
     ogImage: absCover,
     jsonLd: [newsArticleSchema, breadcrumbSchema],
@@ -1068,6 +1097,7 @@ ${urls.join('\n')}
       </news:publication>
       <news:publication_date>${a.publishedAt}</news:publication_date>
       <news:title>${escapeHtml(a[lang].title)}</news:title>
+      <news:keywords>${escapeHtml((a.seoKeywords || a.tags || []).slice(0, 6).join(', '))}</news:keywords>
     </news:news>
   </url>`)).join('\n');
 

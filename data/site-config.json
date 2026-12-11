@@ -1,4 +1,6 @@
 {
   "siteUrl": "https://stratadispatch.vercel.app",
-  "gaMeasurementId": ""
+  "gaMeasurementId": "G-H8TG2S93BY",
+  "primaryTargetMarket": "US",
+  "secondaryMarkets": ["GLOBAL", "GB", "CA", "AU", "IN"]
 }

@@ -33,20 +33,23 @@ jobs:
           BACKFILL_LIMIT: "12"
         run: node scripts/backfill-archive.mjs
 
+      - name: Self-Optimizing USA & Global SEO Keywords (Google Trends + Archive)
+        run: node scripts/seo-optimizer.mjs
+
       - name: Build Full Bilingual Portal, Search Index, Sitemaps & GA4
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
-          GA_MEASUREMENT_ID: ${{ secrets.GA_MEASUREMENT_ID || vars.GA_MEASUREMENT_ID }}
+          GA_MEASUREMENT_ID: ${{ secrets.GA_MEASUREMENT_ID || vars.GA_MEASUREMENT_ID || 'G-H8TG2S93BY' }}
         run: node scripts/build.mjs
 
       - name: Run Strict SEO, Schema & Link Integrity Check
         run: node scripts/health-check.mjs
 
-      - name: Commit Appended News Archive (Triggers Automatic Vercel Deployment)
+      - name: Commit Appended News Archive & SEO Keywords (Triggers Automatic Vercel Deployment)
         run: |
           git config user.name "StrataDispatch Bot"
           git config user.email "bot@stratadispatch.com"
-          git add data/articles.json
+          git add data/articles.json data/seo-keywords.json
           if ! git diff --staged --quiet; then
             git commit -m "chore(news): automated 15-min live news archive update"
             git pull --rebase origin main || true
