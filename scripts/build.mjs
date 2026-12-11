@@ -19,6 +19,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'data', 'articles.json');
 const DIST = path.join(ROOT, 'dist');
 const BUILD_ID = new Date().toISOString();
+const ASSET_VER = Date.now().toString(36);
 
 function ensureDir(dir) {
   fs.mkdirSync(dir, { recursive: true });
@@ -165,7 +166,7 @@ function renderShell({
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700;6..72,800&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Serif+Devanagari:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/main.css">
+  <link rel="stylesheet" href="/assets/main.css?v=${ASSET_VER}">
   <script>
     (function(){try{var r=document.documentElement;var m=localStorage.getItem('sd_theme_mode')||localStorage.getItem('sd_theme')||'light';if(m==='dark'||(m==='auto'&&window.matchMedia('(prefers-color-scheme:dark)').matches))r.setAttribute('data-theme','dark');var f=localStorage.getItem('sd_font');if(f)r.setAttribute('data-font',f);var d=localStorage.getItem('sd_density');if(d)r.setAttribute('data-density',d);var tk=localStorage.getItem('sd_ticker');if(tk)r.setAttribute('data-ticker',tk);}catch(e){}})();
   </script>
@@ -360,7 +361,7 @@ function renderShell({
     <button id="cookie-accept" class="btn-primary" type="button">${t.cookieBtn}</button>
   </div>
 
-  <script src="/assets/app.js" defer></script>
+  <script src="/assets/app.js?v=${ASSET_VER}" defer></script>
 </body>
 </html>`;
 }

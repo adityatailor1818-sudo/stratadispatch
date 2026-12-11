@@ -88,8 +88,8 @@ function main() {
       checkedLinks += 1;
     }
 
-    // Verify local asset references exist
-    const srcMatches = [...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)];
+    // Verify local asset references exist (strip ?v= cache-buster query string)
+    const srcMatches = [...html.matchAll(/(?:src|href)="(\/assets\/[^"?]+)(?:\?[^"]*)?"/g)];
     for (const m of srcMatches) {
       const assetPath = path.join(DIST, m[1].slice(1));
       assert(fs.existsSync(assetPath), `Broken asset link ${m[1]} in ${rel}`, errors);
