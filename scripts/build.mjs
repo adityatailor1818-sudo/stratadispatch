@@ -208,8 +208,9 @@ function renderShell({
         <button id="open-menu-btn" class="icon-btn" type="button" aria-label="${t.menu}">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
-        <button id="open-search-btn" class="icon-btn" type="button" aria-label="${t.search}">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
+        <button id="open-search-btn" class="search-trigger-pill" type="button" aria-label="${t.search}">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
+          <span class="search-watermark">${t.search}</span>
         </button>
       </div>
       <a class="brand-logo" href="/${lang}/">
