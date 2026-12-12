@@ -25,9 +25,9 @@ export const INDEXNOW_KEY = (process.env.INDEXNOW_KEY || siteConfig.indexNowKey 
 export const BRAND = {
   name: 'StrataDispatch',
   mark: 'SD',
-  email: 'newsdesk@stratadispatch.com',
-  grievanceEmail: 'grievance@stratadispatch.com',
-  grievanceOfficer: 'Raghavendra Menon (Grievance Officer — IT Rules 2021)',
+  email: 'adityataylor1818@gmail.com',
+  grievanceEmail: 'adityataylor1818@gmail.com',
+  grievanceOfficer: 'Aditya Tailor (Publisher & Grievance Officer — IT Rules 2021)',
   whatsappChannel: 'https://whatsapp.com/channel/stratadispatch'
 };
 
@@ -284,7 +284,7 @@ export const COMPLIANCE_PAGES = [
       sections: [
         { h: 'Editorial Newsroom & Corrections', p: `For news tips, press releases, or factual correction requests, email ${BRAND.email}. We review every verifiable correction within 24 hours.` },
         { h: 'India IT Rules 2021 — Grievance Officer', p: `In compliance with India's Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, readers may direct formal content complaints to ${BRAND.grievanceOfficer} at ${BRAND.grievanceEmail}. Complaints are acknowledged within 24 hours and resolved within 15 days.` },
-        { h: 'Syndication & Partnerships', p: `For RSS syndication, API access, or brand partnerships, reach out via ${BRAND.email} with "Partnership" in the subject line.` }
+        { h: 'Brand Campaigns, Advertising & Partnerships', p: `For brand campaigns, sponsorships, advertising inquiries, RSS syndication, or media partnerships, email ${BRAND.email} with "Brand Campaign" or "Partnership" in the subject line.` }
       ]
     },
     hi: {
@@ -293,7 +293,7 @@ export const COMPLIANCE_PAGES = [
       sections: [
         { h: 'संपादकीय डेस्क और सुधार', p: `समाचार सुझाव, प्रेस विज्ञप्ति या तथ्यात्मक सुधार के लिए ${BRAND.email} पर ईमेल करें। हम 24 घंटे के भीतर प्रत्येक सत्यापन योग्य सुधार की समीक्षा करते हैं।` },
         { h: 'भारत IT नियम 2021 — शिकायत अधिकारी', p: `भारत के सूचना प्रौद्योगिकी नियम 2021 के अनुपालन में, पाठक किसी भी औपचारिक शिकायत के लिए ${BRAND.grievanceOfficer} को ${BRAND.grievanceEmail} पर लिख सकते हैं। शिकायत की पावती 24 घंटे में और निवारण 15 दिनों के भीतर किया जाता है।` },
-        { h: 'सिंडिकेशन व साझेदारी', p: `RSS सिंडिकेशन या व्यावसायिक पूछताछ के लिए विषय में "Partnership" लिखकर ${BRAND.email} पर संपर्क करें।` }
+        { h: 'ब्रांड कैंपेन, विज्ञापन और साझेदारी', p: `ब्रांड कैंपेन, स्पॉन्सरशिप, विज्ञापन या मीडिया साझेदारी के लिए विषय में "Brand Campaign" लिखकर ${BRAND.email} पर संपर्क करें।` }
       ]
     }
   },
@@ -345,7 +345,7 @@ export const COMPLIANCE_PAGES = [
       title: 'Terms of Service & Legal Disclaimer',
       description: 'Terms of use, intellectual property rules, copyright respect, and editorial disclaimers for StrataDispatch.',
       sections: [
-        { h: 'Intellectual Property & Fair Attribution', p: 'Original articles, summaries, and design assets on StrataDispatch are protected by copyright. Automated summaries link back to and attribute original public sources.' },
+        { h: 'Intellectual Property, Fair Attribution & DMCA Notice', p: `Original articles, bilingual summaries, and design assets on StrataDispatch are protected by copyright. Reports cite and link directly to primary public sources. For any copyright or DMCA takedown inquiry, email ${BRAND.email} for prompt 24-hour review.` },
         { h: 'General Information Disclaimer', p: 'News reports, market summaries, and policy coverage are provided for informational purposes only and do not constitute financial, medical, or legal advice.' },
         { h: 'User Conduct', p: 'Automated scraping that degrades server availability or abusive spam submissions through feedback forms are strictly prohibited.' }
       ]
@@ -354,7 +354,7 @@ export const COMPLIANCE_PAGES = [
       title: 'सेवा की शर्तें और कानूनी अस्वीकरण',
       description: 'StrataDispatch के उपयोग की शर्तें, कॉपीराइट नियम और संपादकीय अस्वीकरण।',
       sections: [
-        { h: 'बौद्धिक संपदा और कॉपीराइट', p: 'StrataDispatch पर प्रकाशित मौलिक लेख, सारांश और डिज़ाइन कॉपीराइट द्वारा सुरक्षित हैं। प्रत्येक रिपोर्ट मूल सार्वजनिक स्रोत को उचित श्रेय देती है।' },
+        { h: 'बौद्धिक संपदा, कॉपीराइट और DMCA सूचना', p: `StrataDispatch पर प्रकाशित मौलिक लेख, सारांश और डिज़ाइन कॉपीराइट द्वारा सुरक्षित हैं। प्रत्येक रिपोर्ट मूल सार्वजनिक स्रोत को उचित श्रेय और लिंक देती है। किसी भी कॉपीराइट या DMCA अनुरोध के लिए ${BRAND.email} पर ईमेल करें।` },
         { h: 'सामान्य सूचना अस्वीकरण', p: 'समाचार रिपोर्ट, बाजार विश्लेषण और नीति कवरेज केवल सूचनात्मक उद्देश्य के लिए हैं और इन्हें वित्तीय, चिकित्सीय या कानूनी सलाह नहीं माना जाना चाहिए।' },
         { h: 'उपयोगकर्ता आचरण', p: 'सर्वर को बाधित करने वाली स्वचालित स्क्रैपिंग या फीडबैक फॉर्म में स्पैम भेजना सख्त वर्जित है।' }
       ]

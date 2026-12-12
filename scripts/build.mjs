@@ -328,7 +328,8 @@ function renderShell({
           <span class="brand-mark">${BRAND.mark}</span>
           <span>${BRAND.name}</span>
         </div>
-        <p style="font-size:14px;color:#cbd5e1;margin:0 0 12px;">${t.footerDesc}</p>
+        <p style="font-size:14px;color:#cbd5e1;margin:0 0 10px;">${t.footerDesc}</p>
+        <p style="font-size:13px;color:#e2e8f0;margin:0 0 10px;">${lang === 'hi' ? 'संपर्क और ब्रांड कैंपेन:' : 'Contact & Brand Campaigns:'} <a href="mailto:${BRAND.email}" style="color:#93c5fd;text-decoration:underline;">${BRAND.email}</a></p>
         <p style="font-size:12px;color:#94a3b8;margin:0;">© 2026 ${BRAND.name}. All rights reserved.</p>
       </div>
       <div>
@@ -1338,6 +1339,7 @@ function buildStaticAssets() {
   writeOut('assets/covers/og-default.svg', generateSvgFallback('GLOBAL & INDIA NEWS'));
   writeOut('assets/covers/fallback.svg', generateSvgFallback('LIVE REPORT'));
   writeOut(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
+  writeOut('.well-known/security.txt', `Contact: mailto:${BRAND.email}\nExpires: 2027-12-31T23:59:59.000Z\nPreferred-Languages: en, hi\nCanonical: ${SITE_URL}/.well-known/security.txt\n`);
   writeOut('ads.txt', '# Replace pub-0000000000000000 with your approved Google AdSense Publisher ID\n# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0\n');
   writeOut('_headers', `/*
   X-Content-Type-Options: nosniff

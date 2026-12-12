@@ -70,14 +70,30 @@ function main() {
     }
   }
 
-  // 4. Verify vercel.json enforces CSP, HSTS, and X-Frame-Options
+  // 4. Verify vercel.json enforces CSP, HSTS, CORP, COOP, Referrer-Policy, Permissions-Policy, and security.txt
   const vercelCfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
   const globalHeaders = (vercelCfg.headers || []).find((h) => h.source === '/(.*)')?.headers || [];
-  const headerKeys = new Set(globalHeaders.map((h) => h.key.toLowerCase()));
-  for (const reqHeader of ['content-security-policy', 'strict-transport-security', 'x-frame-options', 'x-content-type-options']) {
-    if (!headerKeys.has(reqHeader)) {
+  const headerMap = new Map(globalHeaders.map((h) => [h.key.toLowerCase(), h.value]));
+  for (const reqHeader of [
+    'content-security-policy',
+    'strict-transport-security',
+    'x-frame-options',
+    'x-content-type-options',
+    'cross-origin-resource-policy',
+    'cross-origin-opener-policy',
+    'referrer-policy',
+    'permissions-policy'
+  ]) {
+    if (!headerMap.has(reqHeader)) {
       issues.push(`Missing security header '${reqHeader}' in vercel.json`);
     }
+  }
+  const csp = headerMap.get('content-security-policy') || '';
+  if (!csp.includes("form-action 'self'")) {
+    issues.push("CSP missing form-action 'self'");
+  }
+  if (!fs.existsSync(path.join(ROOT, 'dist', '.well-known', 'security.txt'))) {
+    issues.push('Missing dist/.well-known/security.txt');
   }
 
   if (issues.length > 0) {

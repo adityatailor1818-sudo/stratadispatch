@@ -360,19 +360,19 @@ async function buildFactualBilingualStory(item) {
     .map((p) => cleanEditorialText(p))
     .filter((p) => p.length > 45);
 
-  const bodyParas = cleanedParas.length
-    ? cleanedParas.slice(0, 5)
-    : item.videoId
-      ? [
-          rawDescClean && rawDescClean.length > 45
-            ? rawDescClean
-            : `${cleanTitle}. Watch the official broadcast video report from ${item.sourceMeta.name} above for verified updates.`,
-          `Broadcast report attributed to ${item.sourceMeta.name}. Watch directly in the player above or use the YouTube button below to open the original channel broadcast.`
-        ]
-      : [
-          rawDescClean && rawDescClean.length > 45 ? rawDescClean : cleanTitle,
-          `Verified wire dispatch sourced from ${item.sourceMeta.name}.`
-        ];
+  const bodyParas = item.videoId
+    ? [
+        rawDescClean && rawDescClean.length > 45
+          ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 240)
+          : `${cleanTitle}. Watch the official broadcast video report from ${item.sourceMeta.name} above for verified updates.`,
+        `Broadcast report attributed to ${item.sourceMeta.name}. Watch directly in the player above or use the YouTube button below to open the original channel broadcast.`
+      ]
+    : [
+        rawDescClean && rawDescClean.length > 45
+          ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 240)
+          : (cleanedParas[0] ? splitSentences(cleanedParas[0]).slice(0, 2).join(' ') : cleanTitle),
+        `Verified brief attributed to ${item.sourceMeta.name}. Read the full primary report via the source proof link below.`
+      ];
 
   const summary = rawDescClean && rawDescClean.length > 35
     ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 220)
