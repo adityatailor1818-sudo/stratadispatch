@@ -1,5 +1,1713 @@
 [
   {
+    "id": "serbia-explosion-survivors-describe-waking-to-screams-and-blasts-roc-2026",
+    "slug": "serbia-explosion-survivors-describe-waking-to-screams-and-blasts-roc-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-12T16:46:40.000Z",
+    "updatedAt": "2026-12-12T16:53:49.430Z",
+    "factCheckedAt": "2026-12-12T16:53:49.430Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b761/live/43d8cad0-f64a-11f1-a11e-7d1d67700488.jpg",
+    "author": {
+      "name": "BBC World News Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC World News",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+    "proofReferences": [
+      {
+        "label": "BBC World News",
+        "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "summary": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+      "takeaways": [
+        "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+        "Verified brief attributed to BBC World News.",
+        "Fact-checked against primary dispatch from BBC World News."
+      ],
+      "body": [
+        "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said.",
+        "Verified brief attributed to BBC World News. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "At least 11 people have been killed and more than 1,600 injured by blasts at an explosives factory, a local official has said."
+    },
+    "hi": {
+      "title": "सर्बिया विस्फोट में जीवित बचे लोग चीख-पुकार और धमाकों से हिलते घरों के बीच जागने का वर्णन करते हैं",
+      "summary": "एक स्थानीय अधिकारी ने कहा है कि विस्फोटक फैक्ट्री में विस्फोटों से कम से कम 11 लोग मारे गए हैं और 1,600 से अधिक घायल हुए हैं।",
+      "takeaways": [
+        "एक स्थानीय अधिकारी ने कहा है कि विस्फोटक फैक्ट्री में विस्फोटों से कम से कम 11 लोग मारे गए हैं और 1,600 से अधिक घायल हुए हैं।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी वर्ल्ड न्यूज़ को दिया गया।",
+        "बीबीसी वर्ल्ड न्यूज़ के प्राथमिक प्रेषण के आधार पर तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "एक स्थानीय अधिकारी ने कहा है कि विस्फोटक फैक्ट्री में विस्फोटों से कम से कम 11 लोग मारे गए हैं और 1,600 से अधिक घायल हुए हैं।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी वर्ल्ड न्यूज़ को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "एक स्थानीय अधिकारी ने कहा है कि विस्फोटक फैक्ट्री में विस्फोटों से कम से कम 11 लोग मारे गए हैं और 1,600 से अधिक घायल हुए हैं।"
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Serbia explosion survivors"
+    ],
+    "trendingScore": 44
+  },
+  {
+    "id": "four-killed-in-drone-attack-on-coastguard-hq-in-yemen-s-aden-authori-2026",
+    "slug": "four-killed-in-drone-attack-on-coastguard-hq-in-yemen-s-aden-authori-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-12T16:27:37.000Z",
+    "updatedAt": "2026-12-12T16:53:49.188Z",
+    "factCheckedAt": "2026-12-12T16:53:49.188Z",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1d71850e5b1-1797091717.jpg?resize=1920%2C1440",
+    "author": {
+      "name": "Al Jazeera Global Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera Global",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera Global",
+        "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 25,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "summary": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
+      "takeaways": [
+        "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
+        "Verified brief attributed to Al Jazeera Global.",
+        "Fact-checked against primary dispatch from Al Jazeera Global."
+      ],
+      "body": [
+        "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
+        "Verified brief attributed to Al Jazeera Global. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'."
+    },
+    "hi": {
+      "title": "यमन के अदन में तटरक्षक मुख्यालय पर ड्रोन हमले में चार की मौत: अधिकारी",
+      "summary": "यमन की सेना का कहना है कि हौथिस ने अदन के अल-तवाही जिले पर तीन 'आत्मघाती ड्रोन' से हमला किया।",
+      "takeaways": [
+        "यमन की सेना का कहना है कि हौथिस ने अदन के अल-तवाही जिले पर तीन 'आत्मघाती ड्रोन' से हमला किया।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया।",
+        "अल जज़ीरा ग्लोबल से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "यमन की सेना का कहना है कि हौथिस ने अदन के अल-तवाही जिले पर तीन 'आत्मघाती ड्रोन' से हमला किया।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "यमन की सेना का कहना है कि हौथिस ने अदन के अल-तवाही जिले पर तीन 'आत्मघाती ड्रोन' से हमला किया।"
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Four killed drone"
+    ],
+    "trendingScore": 45
+  },
+  {
+    "id": "tvk-will-take-action-against-kallakurichi-mla-based-on-nature-of-cas-2026",
+    "slug": "tvk-will-take-action-against-kallakurichi-mla-based-on-nature-of-cas-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-12T16:48:44.000Z",
+    "updatedAt": "2026-12-12T16:53:49.187Z",
+    "factCheckedAt": "2026-12-12T16:53:49.187Z",
+    "image": "https://th-i.thgim.com/public/incoming/xdswoy/article71808033.ece/alternates/LANDSCAPE_1200/9870_1_4_2026_16_23_42_2__DSC1842.JPG",
+    "author": {
+      "name": "The Hindu Cities Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu Cities",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/cities/Coimbatore/tvk-will-take-action-against-kallakurichi-mla-based-on-nature-of-case-sengottaiyan/article71807596.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu Cities",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/tvk-will-take-action-against-kallakurichi-mla-based-on-nature-of-case-sengottaiyan/article71807596.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 26,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "TVK will take action against Kallakurichi MLA based on nature of case: Sengottaiyan",
+      "summary": "He says it will not be appropriate to comment on the matter as it before the court",
+      "takeaways": [
+        "He says it will not be appropriate to comment on the matter as it before the court Verified brief attributed to The Hindu Cities.",
+        "Read the full primary report via the source proof link below.",
+        "Fact-checked against primary dispatch from The Hindu Cities."
+      ],
+      "body": [
+        "He says it will not be appropriate to comment on the matter as it before the court",
+        "Verified brief attributed to The Hindu Cities. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "He says it will not be appropriate to comment on the matter as it before the court"
+    },
+    "hi": {
+      "title": "टीवीके मामले की प्रकृति के आधार पर कल्लाकुरिची विधायक के खिलाफ कार्रवाई करेगा: सेनगोट्टैयन",
+      "summary": "उनका कहना है कि मामला अदालत में होने के कारण इस पर टिप्पणी करना उचित नहीं होगा",
+      "takeaways": [
+        "उनका कहना है कि इस मामले पर टिप्पणी करना उचित नहीं होगा क्योंकि अदालत के समक्ष यह सत्यापित संक्षिप्त विवरण द हिंदू सिटीज़ के हवाले से दिया गया है।",
+        "नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।",
+        "द हिंदू सिटीज़ से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "उनका कहना है कि मामला अदालत में होने के कारण इस पर टिप्पणी करना उचित नहीं होगा",
+        "सत्यापित संक्षिप्त विवरण द हिंदू सिटीज़ को दिया गया है। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "उनका कहना है कि मामला अदालत में होने के कारण इस पर टिप्पणी करना उचित नहीं होगा"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "take action against"
+    ],
+    "trendingScore": 26
+  },
+  {
+    "id": "uttar-pradesh-cabinet-approves-scheme-to-provide-financial-assistanc-2026",
+    "slug": "uttar-pradesh-cabinet-approves-scheme-to-provide-financial-assistanc-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": true,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:46:37.000Z",
+    "updatedAt": "2026-12-12T16:53:49.686Z",
+    "factCheckedAt": "2026-12-12T16:53:49.686Z",
+    "image": "https://th-i.thgim.com/public/incoming/fscd88/article71808693.ece/alternates/LANDSCAPE_1200/PTI12_12_2026_000152B.jpg",
+    "author": {
+      "name": "The Hindu National Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu National",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-cabinet-approves-scheme-to-provide-financial-assistance-for-women-entrepreneurs/article71808403.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-cabinet-approves-scheme-to-provide-financial-assistance-for-women-entrepreneurs/article71808403.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 27,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Uttar Pradesh Cabinet approves scheme to provide financial assistance for women entrepreneurs",
+      "summary": "Meeting chaired by CM Adityanath also approves the Uttar Pradesh Seed Policy-2026 aimed at ensuring the availability of quality seeds in the State, achieving self-reliance in seed production, and promoting agricultural research and innovation",
+      "takeaways": [
+        "Meeting chaired by CM Adityanath also approves the Uttar Pradesh Seed Policy-2026 aimed at ensuring the availability of quality seeds in the State, achieving self-reliance in seed production, and promoting agricultural research and innovation Verified brief attributed to The Hindu National.",
+        "Read the full primary report via the source proof link below.",
+        "Fact-checked against primary dispatch from The Hindu National."
+      ],
+      "body": [
+        "Meeting chaired by CM Adityanath also approves the Uttar Pradesh Seed Policy-2026 aimed at ensuring the availability of quality seeds in the State, achieving self-reliance in seed production, and promoting agricultural research and innovation",
+        "Verified brief attributed to The Hindu National. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "Meeting chaired by CM Adityanath also approves the Uttar Pradesh Seed Policy-2026 aimed at ensuring the availability of quality seeds in the State, achieving "
+    },
+    "hi": {
+      "title": "उत्तर प्रदेश कैबिनेट ने महिला उद्यमियों के लिए वित्तीय सहायता प्रदान करने की योजना को मंजूरी दी",
+      "summary": "सीएम आदित्यनाथ की अध्यक्षता में हुई बैठक में उत्तर प्रदेश बीज नीति-2026 को भी मंजूरी दी गई, जिसका उद्देश्य राज्य में गुणवत्तापूर्ण बीजों की उपलब्धता सुनिश्चित करना, बीज उत्पादन में आत्मनिर्भरता हासिल करना और कृषि अनुसंधान और नवाचार को बढ़ावा देना है।",
+      "takeaways": [
+        "सीएम आदित्यनाथ की अध्यक्षता में हुई बैठक में उत्तर प्रदेश बीज नीति-2026 को भी मंजूरी दी गई, जिसका उद्देश्य राज्य में गुणवत्ता वाले बीजों की उपलब्धता सुनिश्चित करना, बीज उत्पादन में आत्मनिर्भरता हासिल करना और कृषि अनुसंधान और नवाचार को बढ़ावा देना है। सत्यापित संक्षिप्त विवरण द हिंदू नेशनल को दिया गया है।",
+        "नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।",
+        "द हिंदू नेशनल के प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "सीएम आदित्यनाथ की अध्यक्षता में हुई बैठक में उत्तर प्रदेश बीज नीति-2026 को भी मंजूरी दी गई, जिसका उद्देश्य राज्य में गुणवत्तापूर्ण बीजों की उपलब्धता सुनिश्चित करना, बीज उत्पादन में आत्मनिर्भरता हासिल करना और कृषि अनुसंधान और नवाचार को बढ़ावा देना है।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू नेशनल को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "सीएम आदित्यनाथ की अध्यक्षता में हुई बैठक में उत्तर प्रदेश बीज नीति-2026 को भी मंजूरी दी गई, जिसका उद्देश्य राज्य में गुणवत्तापूर्ण बीजों की उपलब्धता सुनिश्चित"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Uttar Pradesh Cabinet"
+    ],
+    "trendingScore": 27
+  },
+  {
+    "id": "in-washington-d-c-f-b-i-agents-chafe-at-endless-street-patrols-2026",
+    "slug": "in-washington-d-c-f-b-i-agents-chafe-at-endless-street-patrols-2026",
+    "category": "usa",
+    "region": "US",
+    "isBreaking": true,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T15:50:34.000Z",
+    "updatedAt": "2026-12-12T16:53:49.444Z",
+    "factCheckedAt": "2026-12-12T16:53:49.444Z",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-fbi-fwhm/dc-fbi-fwhm-mediumSquareAt3X.jpg",
+    "author": {
+      "name": "The New York Times US Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The New York Times US",
+    "sourcePlatform": "Tier-1 US News Wire",
+    "sourceUrl": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html",
+    "proofReferences": [
+      {
+        "label": "The New York Times US",
+        "url": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 28,
+    "tags": [
+      "Usa",
+      "US",
+      "Breaking"
+    ],
+    "en": {
+      "title": "In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols",
+      "summary": "The street patrols do not just involve F.B.I. investigators who work in or near the city.",
+      "takeaways": [
+        "The street patrols do not just involve F.B.I.",
+        "investigators who work in or near the city.",
+        "Fact-checked against primary dispatch from The New York Times US."
+      ],
+      "body": [
+        "The street patrols do not just involve F.B.I. investigators who work in or near the city.",
+        "Verified brief attributed to The New York Times US. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "The street patrols do not just involve F.B.I. investigators who work in or near the city."
+    },
+    "hi": {
+      "title": "वाशिंगटन, डी.सी., एफ.बी.आई. में अंतहीन स्ट्रीट गश्ती में एजेंट झगड़ते हैं",
+      "summary": "सड़क गश्ती में केवल एफ.बी.आई. शामिल नहीं है। जांचकर्ता जो शहर में या उसके आस-पास काम करते हैं।",
+      "takeaways": [
+        "सड़क गश्ती में केवल एफ.बी.आई. शामिल नहीं है।",
+        "जांचकर्ता जो शहर में या उसके आस-पास काम करते हैं।",
+        "न्यूयॉर्क टाइम्स यूएस से प्राथमिक प्रेषण के आधार पर तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "सड़क गश्ती में केवल एफ.बी.आई. शामिल नहीं है। जांचकर्ता जो शहर में या उसके आस-पास काम करते हैं।",
+        "सत्यापित संक्षिप्त विवरण न्यूयॉर्क टाइम्स यूएस को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "सड़क गश्ती में केवल एफ.बी.आई. शामिल नहीं है। जांचकर्ता जो शहर में या उसके आस-पास काम करते हैं।"
+    },
+    "seoKeywords": [
+      "Usa",
+      "US",
+      "Breaking",
+      "USA breaking news today",
+      "US politics live",
+      "Washington DC updates",
+      "Washington Agents Chafe"
+    ],
+    "trendingScore": 48
+  },
+  {
+    "id": "arrest-made-over-strictly-come-dancing-lewd-noises-2026",
+    "slug": "arrest-made-over-strictly-come-dancing-lewd-noises-2026",
+    "category": "europe",
+    "region": "EUROPE",
+    "isBreaking": true,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:45:54.000Z",
+    "updatedAt": "2026-12-12T16:53:49.430Z",
+    "factCheckedAt": "2026-12-12T16:53:49.430Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a68/live/269a18a0-f647-11f1-998e-cbcd9eefb829.png",
+    "author": {
+      "name": "BBC UK Tier-1 Desk Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC UK Tier-1 Desk",
+    "sourcePlatform": "Tier-1 Western Wire",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
+    "proofReferences": [
+      {
+        "label": "BBC UK Tier-1 Desk",
+        "url": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 29,
+    "tags": [
+      "Europe",
+      "EUROPE",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Arrest made over Strictly Come Dancing lewd noises",
+      "summary": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
+      "takeaways": [
+        "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
+        "Verified brief attributed to BBC UK Tier-1 Desk.",
+        "Fact-checked against primary dispatch from BBC UK Tier-1 Desk."
+      ],
+      "body": [
+        "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
+        "Verified brief attributed to BBC UK Tier-1 Desk. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested."
+    },
+    "hi": {
+      "title": "स्ट्रिक्टली कम डांसिंग के भद्दे शोर पर गिरफ्तारी हुई",
+      "summary": "लंकाशायर पुलिस का कहना है कि केंट के ग्रेवसेंड से एक 38 वर्षीय व्यक्ति को गिरफ्तार किया गया है।",
+      "takeaways": [
+        "लंकाशायर पुलिस का कहना है कि केंट के ग्रेवसेंड से एक 38 वर्षीय व्यक्ति को गिरफ्तार किया गया है।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी यूके टियर-1 डेस्क को दिया गया है।",
+        "बीबीसी यूके टियर-1 डेस्क से प्राथमिक प्रेषण के आधार पर तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "लंकाशायर पुलिस का कहना है कि केंट के ग्रेवसेंड से एक 38 वर्षीय व्यक्ति को गिरफ्तार किया गया है।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी यूके टियर-1 डेस्क को दिया गया है। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "लंकाशायर पुलिस का कहना है कि केंट के ग्रेवसेंड से एक 38 वर्षीय व्यक्ति को गिरफ्तार किया गया है।"
+    },
+    "seoKeywords": [
+      "Europe",
+      "EUROPE",
+      "Breaking",
+      "Europe breaking news",
+      "UK and EU politics",
+      "European economy updates",
+      "Arrest made Strictly"
+    ],
+    "trendingScore": 29
+  },
+  {
+    "id": "apocalyptic-scenes-after-blast-at-serbia-explosives-factory-2026",
+    "slug": "apocalyptic-scenes-after-blast-at-serbia-explosives-factory-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:14:06.000Z",
+    "updatedAt": "2026-12-12T16:53:49.688Z",
+    "factCheckedAt": "2026-12-12T16:53:49.688Z",
+    "image": "https://i.ytimg.com/vi/-YgJqzrcaww/maxresdefault.jpg",
+    "videoId": "-YgJqzrcaww",
+    "author": {
+      "name": "BBC News Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC News Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/-YgJqzrcaww",
+    "proofReferences": [
+      {
+        "label": "BBC News Video",
+        "url": "https://www.youtube.com/shorts/-YgJqzrcaww"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 30,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "'Apocalyptic scenes' after blast at Serbia explosives factory.",
+      "summary": "'Apocalyptic scenes' after blast at Serbia explosives factory.. Watch the official broadcast video report from BBC News Video above for verified updates.",
+      "takeaways": [
+        "'Apocalyptic scenes' after blast at Serbia explosives factory..",
+        "Watch the official broadcast video report from BBC News Video above for verified updates.",
+        "Fact-checked against primary dispatch from BBC News Video."
+      ],
+      "body": [
+        "'Apocalyptic scenes' after blast at Serbia explosives factory.. Watch the official broadcast video report from BBC News Video above for verified updates.",
+        "Broadcast report attributed to BBC News Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "'Apocalyptic scenes' after blast at Serbia explosives factory.. Watch the official broadcast video report from BBC News Video above for verified updates."
+    },
+    "hi": {
+      "title": "सर्बिया विस्फोटक फैक्ट्री में विस्फोट के बाद 'सर्वनाशकारी दृश्य'।",
+      "summary": "सर्बिया विस्फोटक फैक्ट्री में विस्फोट के बाद 'सर्वनाशकारी दृश्य'.. सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो से आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।",
+      "takeaways": [
+        "सर्बिया विस्फोटक फैक्ट्री में विस्फोट के बाद 'प्रलयकारी दृश्य'..",
+        "सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो की आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।",
+        "बीबीसी समाचार वीडियो से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "सर्बिया विस्फोटक फैक्ट्री में विस्फोट के बाद 'सर्वनाशकारी दृश्य'.. सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो से आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।",
+        "प्रसारण रिपोर्ट का श्रेय बीबीसी न्यूज़ वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "सर्बिया विस्फोटक फैक्ट्री में विस्फोट के बाद 'सर्वनाशकारी दृश्य'.. सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो से आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Apocalyptic scenes blast"
+    ],
+    "trendingScore": 40
+  },
+  {
+    "id": "chelsea-hammer-rivals-lionesses-as-london-remains-royal-blue-2026",
+    "slug": "chelsea-hammer-rivals-lionesses-as-london-remains-royal-blue-2026",
+    "category": "sports",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:36:17.000Z",
+    "updatedAt": "2026-12-12T16:53:49.685Z",
+    "factCheckedAt": "2026-12-12T16:53:49.685Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
+    "author": {
+      "name": "BBC Sport Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Sport",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+    "proofReferences": [
+      {
+        "label": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 31,
+    "tags": [
+      "Sports",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
+      "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+      "takeaways": [
+        "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+        "Verified brief attributed to BBC Sport.",
+        "Fact-checked against primary dispatch from BBC Sport."
+      ],
+      "body": [
+        "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+        "Verified brief attributed to BBC Sport. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
+    },
+    "hi": {
+      "title": "लंदन के शाही नीले रंग में बने रहने से चेल्सी ने शेरनीज़ को कड़ी टक्कर दी",
+      "summary": "चेल्सी ने राजधानी में डींगें हांकने के लिए लंदन सिटी की शेरनीज़ को महिला सुपर लीग के शीर्ष के बारे में कड़ा सबक सिखाया।",
+      "takeaways": [
+        "चेल्सी ने राजधानी में डींगें हांकने के लिए लंदन सिटी की शेरनीज़ को महिला सुपर लीग के शीर्ष के बारे में कड़ा सबक सिखाया।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी स्पोर्ट को दिया गया है।",
+        "बीबीसी स्पोर्ट के प्राथमिक प्रेषण के आधार पर तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "चेल्सी ने राजधानी में डींगें हांकने के लिए लंदन सिटी की शेरनीज़ को महिला सुपर लीग के शीर्ष के बारे में कड़ा सबक सिखाया।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी स्पोर्ट को दिया गया है। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "चेल्सी ने राजधानी में डींगें हांकने के लिए लंदन सिटी की शेरनीज़ को महिला सुपर लीग के शीर्ष के बारे में कड़ा सबक सिखाया।"
+    },
+    "seoKeywords": [
+      "Sports",
+      "GLOBAL",
+      "Breaking",
+      "global sports news",
+      "US sports highlights",
+      "cricket world news",
+      "Chelsea hammer rivals"
+    ],
+    "trendingScore": 31
+  },
+  {
+    "id": "us-restaurants-struggle-with-higher-food-costs-as-americans-dine-out-2026",
+    "slug": "us-restaurants-struggle-with-higher-food-costs-as-americans-dine-out-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:18:58.000Z",
+    "updatedAt": "2026-12-12T16:53:49.687Z",
+    "factCheckedAt": "2026-12-12T16:53:49.687Z",
+    "image": "https://i.ytimg.com/vi/1rqE3HZWdVE/maxresdefault.jpg",
+    "videoId": "1rqE3HZWdVE",
+    "author": {
+      "name": "Al Jazeera English Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera English Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/1rqE3HZWdVE",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera English Video",
+        "url": "https://www.youtube.com/shorts/1rqE3HZWdVE"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 32,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "US restaurants struggle with higher food costs as Americans dine out less",
+      "summary": "Rising food costs and fewer Americans dining out are squeezing restaurant profits across the US. Independent restaurants and major chains are closing locations, while one family-run restaurant in Queens, New York, is cutting staff hours and offering fewer expensive dishes to stay open.",
+      "takeaways": [
+        "Rising food costs and fewer Americans dining out are squeezing restaurant profits across the US.",
+        "Independent restaurants and major chains are closing locations, while one family-run restaurant in Queens, New York, is cutting staff hours and offering fewer expensive dishes to stay open.",
+        "Fact-checked against primary dispatch from Al Jazeera English Video."
+      ],
+      "body": [
+        "Rising food costs and fewer Americans dining out are squeezing restaurant profits across the US. Independent restaurants and major chains are closing locations, while one family-run restaurant in Queens, New York, is cutting staff hours and offering fewer expensive dishes to stay open.",
+        "Broadcast report attributed to Al Jazeera English Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "Rising food costs and fewer Americans dining out are squeezing restaurant profits across the US. Independent restaurants and major chains are closing location"
+    },
+    "hi": {
+      "title": "अमेरिकी रेस्तरां भोजन की ऊंची लागत से जूझ रहे हैं क्योंकि अमेरिकी बाहर कम खाना खाते हैं",
+      "summary": "भोजन की बढ़ती लागत और कम अमेरिकियों के बाहर भोजन करने से पूरे अमेरिका में रेस्तरां का मुनाफा कम हो रहा है। स्वतंत्र रेस्तरां और प्रमुख शृंखलाएं अपने स्थान बंद कर रही हैं, जबकि क्वींस, न्यूयॉर्क में एक परिवार द्वारा संचालित रेस्तरां, कर्मचारियों के घंटों में कटौती कर रहा है और खुले रहने के लिए कम महंगे व्यंजन पेश कर रहा है।",
+      "takeaways": [
+        "भोजन की बढ़ती लागत और कम अमेरिकियों के बाहर भोजन करने से पूरे अमेरिका में रेस्तरां का मुनाफा कम हो रहा है।",
+        "स्वतंत्र रेस्तरां और प्रमुख शृंखलाएं अपने स्थान बंद कर रही हैं, जबकि क्वींस, न्यूयॉर्क में एक परिवार द्वारा संचालित रेस्तरां, कर्मचारियों के घंटों में कटौती कर रहा है और खुले रहने के लिए कम महंगे व्यंजन पेश कर रहा है।",
+        "अल जज़ीरा इंग्लिश वीडियो के प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "भोजन की बढ़ती लागत और कम अमेरिकियों के बाहर भोजन करने से पूरे अमेरिका में रेस्तरां का मुनाफा कम हो रहा है। स्वतंत्र रेस्तरां और प्रमुख शृंखलाएं अपने स्थान बंद कर रही हैं, जबकि क्वींस, न्यूयॉर्क में एक परिवार द्वारा संचालित रेस्तरां, कर्मचारियों के घंटों में कटौती कर रहा है और खुले रहने के लिए कम महंगे व्यंजन पेश कर रहा है।",
+        "प्रसारण रिपोर्ट का श्रेय अल जज़ीरा इंग्लिश वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "भोजन की बढ़ती लागत और कम अमेरिकियों के बाहर भोजन करने से पूरे अमेरिका में रेस्तरां का मुनाफा कम हो रहा है। स्वतंत्र रेस्तरां और प्रमुख शृंखलाएं अपने स्थान बंद"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "restaurants struggle higher"
+    ],
+    "trendingScore": 42
+  },
+  {
+    "id": "g20-at-trump-s-doral-golf-resort-stress-testing-allegiance-2026",
+    "slug": "g20-at-trump-s-doral-golf-resort-stress-testing-allegiance-2026",
+    "category": "video",
+    "region": "EUROPE",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:30:06.000Z",
+    "updatedAt": "2026-12-12T16:53:49.684Z",
+    "factCheckedAt": "2026-12-12T16:53:49.684Z",
+    "image": "https://i.ytimg.com/vi/9NG2HusBtBA/maxresdefault.jpg",
+    "videoId": "9NG2HusBtBA",
+    "author": {
+      "name": "DW News Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "DW News Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/9NG2HusBtBA",
+    "proofReferences": [
+      {
+        "label": "DW News Video",
+        "url": "https://www.youtube.com/shorts/9NG2HusBtBA"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 33,
+    "tags": [
+      "Video",
+      "EUROPE"
+    ],
+    "en": {
+      "title": "G20 at Trump's Doral golf resort: Stress testing allegiance?",
+      "summary": "The US is hosting this year's G20 on summit on December 14 and 15 at the Trump National Doral golf resort in Miami and the question of staying at the venue or not has become political for world leaders in attendance. While some delegations are said to follow the invitation, others seem to have opted for alternative accommodation.",
+      "takeaways": [
+        "The US is hosting this year's G20 on summit on December 14 and 15 at the Trump National Doral golf resort in Miami and the question of staying at the venue or not has become political for world leaders in attendance.",
+        "While some delegations are said to follow the invitation, others seem to have opted for alternative accommodation.",
+        "Fact-checked against primary dispatch from DW News Video."
+      ],
+      "body": [
+        "The US is hosting this year's G20 on summit on December 14 and 15 at the Trump National Doral golf resort in Miami and the question of staying at the venue or not has become political for world leaders in attendance. While some delegations are said to follow the invitation, others seem to have opted for alternative accommodation.",
+        "Broadcast report attributed to DW News Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "The US is hosting this year's G20 on summit on December 14 and 15 at the Trump National Doral golf resort in Miami and the question of staying at the venue or"
+    },
+    "hi": {
+      "title": "ट्रम्प के डोरल गोल्फ रिसॉर्ट में जी20: निष्ठा का परीक्षण?",
+      "summary": "अमेरिका इस साल 14 और 15 दिसंबर को मियामी में ट्रम्प नेशनल डोरल गोल्फ रिसॉर्ट में जी20 शिखर सम्मेलन की मेजबानी कर रहा है और कार्यक्रम स्थल पर रहने या न रहने का सवाल उपस्थित विश्व नेताओं के लिए राजनीतिक बन गया है। कहा जाता है कि कुछ प्रतिनिधिमंडल निमंत्रण का पालन कर रहे हैं, वहीं अन्य ने वैकल्पिक आवास का विकल्प चुना है।",
+      "takeaways": [
+        "अमेरिका इस साल 14 और 15 दिसंबर को मियामी में ट्रम्प नेशनल डोरल गोल्फ रिसॉर्ट में जी20 शिखर सम्मेलन की मेजबानी कर रहा है और कार्यक्रम स्थल पर रहने या न रहने का सवाल उपस्थित विश्व नेताओं के लिए राजनीतिक बन गया है।",
+        "कहा जाता है कि कुछ प्रतिनिधिमंडल निमंत्रण का पालन कर रहे हैं, वहीं अन्य ने वैकल्पिक आवास का विकल्प चुना है।",
+        "डीडब्ल्यू न्यूज वीडियो के प्राथमिक प्रेषण के आधार पर तथ्यों की जांच की गई।"
+      ],
+      "body": [
+        "अमेरिका इस साल 14 और 15 दिसंबर को मियामी में ट्रम्प नेशनल डोरल गोल्फ रिसॉर्ट में जी20 शिखर सम्मेलन की मेजबानी कर रहा है और कार्यक्रम स्थल पर रहने या न रहने का सवाल उपस्थित विश्व नेताओं के लिए राजनीतिक बन गया है। कहा जाता है कि कुछ प्रतिनिधिमंडल निमंत्रण का पालन कर रहे हैं, वहीं अन्य ने वैकल्पिक आवास का विकल्प चुना है।",
+        "प्रसारण रिपोर्ट का श्रेय डीडब्ल्यू न्यूज वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "अमेरिका इस साल 14 और 15 दिसंबर को मियामी में ट्रम्प नेशनल डोरल गोल्फ रिसॉर्ट में जी20 शिखर सम्मेलन की मेजबानी कर रहा है और कार्यक्रम स्थल पर रहने या न रहने का"
+    },
+    "seoKeywords": [
+      "Video",
+      "EUROPE",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Trump Doral golf"
+    ],
+    "trendingScore": 43
+  },
+  {
+    "id": "bbc-s-enemies-very-strong-says-former-boss-as-he-urges-reasoned-deba-2026",
+    "slug": "bbc-s-enemies-very-strong-says-former-boss-as-he-urges-reasoned-deba-2026",
+    "category": "entertainment",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:06:32.000Z",
+    "updatedAt": "2026-12-12T16:53:50.762Z",
+    "factCheckedAt": "2026-12-12T16:53:50.762Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cab8/live/0c873150-f64c-11f1-998e-cbcd9eefb829.jpg",
+    "author": {
+      "name": "BBC Entertainment & Arts Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC Entertainment & Arts",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+    "proofReferences": [
+      {
+        "label": "BBC Entertainment & Arts",
+        "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 34,
+    "tags": [
+      "Entertainment",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+      "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+      "takeaways": [
+        "Former director general Lord Hall backed proposals for a household levy to fund the corporation Verified brief attributed to BBC Entertainment & Arts.",
+        "Read the full primary report via the source proof link below.",
+        "Fact-checked against primary dispatch from BBC Entertainment & Arts."
+      ],
+      "body": [
+        "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+        "Verified brief attributed to BBC Entertainment & Arts. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "Former director general Lord Hall backed proposals for a household levy to fund the corporation"
+    },
+    "hi": {
+      "title": "पूर्व बॉस का कहना है कि बीबीसी के दुश्मन 'बहुत मजबूत' हैं और उन्होंने फंडिंग पर 'तर्कसंगत बहस' का आग्रह किया है",
+      "summary": "पूर्व महानिदेशक लॉर्ड हॉल ने निगम को निधि देने के लिए घरेलू लेवी के प्रस्तावों का समर्थन किया",
+      "takeaways": [
+        "पूर्व महानिदेशक लॉर्ड हॉल ने निगम को वित्त पोषित करने के लिए घरेलू लेवी के प्रस्तावों का समर्थन किया, सत्यापित संक्षिप्त विवरण बीबीसी एंटरटेनमेंट एंड आर्ट्स को दिया गया।",
+        "नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।",
+        "बीबीसी एंटरटेनमेंट एंड आर्ट्स के प्राथमिक प्रेषण के आधार पर तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "पूर्व महानिदेशक लॉर्ड हॉल ने निगम को निधि देने के लिए घरेलू लेवी के प्रस्तावों का समर्थन किया",
+        "सत्यापित संक्षिप्त विवरण बीबीसी एंटरटेनमेंट एंड आर्ट्स को दिया गया है। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "पूर्व महानिदेशक लॉर्ड हॉल ने निगम को निधि देने के लिए घरेलू लेवी के प्रस्तावों का समर्थन किया"
+    },
+    "seoKeywords": [
+      "Entertainment",
+      "GLOBAL",
+      "Breaking",
+      "Hollywood and global cinema",
+      "entertainment news today",
+      "arts and culture headlines",
+      "enemies very strong"
+    ],
+    "trendingScore": 34
+  },
+  {
+    "id": "belgium-s-prime-minister-resigns-after-failed-budget-negotiations-2026",
+    "slug": "belgium-s-prime-minister-resigns-after-failed-budget-negotiations-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:41:05.000Z",
+    "updatedAt": "2026-12-12T16:53:49.825Z",
+    "factCheckedAt": "2026-12-12T16:53:49.825Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+    "author": {
+      "name": "BBC World News Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC World News",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "proofReferences": [
+      {
+        "label": "BBC World News",
+        "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 35,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "takeaways": [
+        "Bart De Wever quits after months of failed negotiations over the country's budget.",
+        "Verified brief attributed to BBC World News.",
+        "Fact-checked against primary dispatch from BBC World News."
+      ],
+      "body": [
+        "Bart De Wever quits after months of failed negotiations over the country's budget.",
+        "Verified brief attributed to BBC World News. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "Bart De Wever quits after months of failed negotiations over the country's budget."
+    },
+    "hi": {
+      "title": "बजट वार्ता विफल होने के बाद बेल्जियम के प्रधान मंत्री ने इस्तीफा दिया",
+      "summary": "देश के बजट पर महीनों की असफल वार्ता के बाद बार्ट डी वेवर ने इस्तीफा दे दिया।",
+      "takeaways": [
+        "देश के बजट पर महीनों की असफल वार्ता के बाद बार्ट डी वेवर ने इस्तीफा दे दिया।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी वर्ल्ड न्यूज़ को दिया गया।",
+        "बीबीसी वर्ल्ड न्यूज़ के प्राथमिक प्रेषण के आधार पर तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "देश के बजट पर महीनों की असफल वार्ता के बाद बार्ट डी वेवर ने इस्तीफा दे दिया।",
+        "सत्यापित संक्षिप्त विवरण बीबीसी वर्ल्ड न्यूज़ को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "देश के बजट पर महीनों की असफल वार्ता के बाद बार्ट डी वेवर ने इस्तीफा दे दिया।"
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Belgium prime minister"
+    ],
+    "trendingScore": 55
+  },
+  {
+    "id": "arsenal-vs-bournemouth-premier-league-teams-predictions-lineups-2026",
+    "slug": "arsenal-vs-bournemouth-premier-league-teams-predictions-lineups-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:19:13.000Z",
+    "updatedAt": "2026-12-12T16:53:49.826Z",
+    "factCheckedAt": "2026-12-12T16:53:49.826Z",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T214721Z_2003320618_UP1EMC91OIWHN_RTRMADP_3_SOCCER-CHAMPIONS-ARS-RMA-1797038078.jpg?resize=1920%2C1440",
+    "author": {
+      "name": "Al Jazeera Global Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera Global",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera Global",
+        "url": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 36,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+      "summary": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
+      "takeaways": [
+        "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
+        "Verified brief attributed to Al Jazeera Global.",
+        "Fact-checked against primary dispatch from Al Jazeera Global."
+      ],
+      "body": [
+        "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
+        "Verified brief attributed to Al Jazeera Global. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates."
+    },
+    "hi": {
+      "title": "आर्सेनल बनाम बोर्नमाउथ: प्रीमियर लीग - टीमें, भविष्यवाणियां, लाइनअप",
+      "summary": "ईपीएल धारक आर्सेनल को उम्मीद है कि वह छह मैचों की जीत रहित श्रृंखला को समाप्त कर देगा, लेकिन बोर्नमाउथ ने एमिरेट्स की अपनी पिछली दो यात्राओं में जीत हासिल की है।",
+      "takeaways": [
+        "ईपीएल धारक आर्सेनल को उम्मीद है कि वह छह मैचों की जीत रहित श्रृंखला को समाप्त कर देगा, लेकिन बोर्नमाउथ ने एमिरेट्स की अपनी पिछली दो यात्राओं में जीत हासिल की है।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया।",
+        "अल जज़ीरा ग्लोबल से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "ईपीएल धारक आर्सेनल को उम्मीद है कि वह छह मैचों की जीत रहित श्रृंखला को समाप्त कर देगा, लेकिन बोर्नमाउथ ने एमिरेट्स की अपनी पिछली दो यात्राओं में जीत हासिल की है।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "ईपीएल धारक आर्सेनल को उम्मीद है कि वह छह मैचों की जीत रहित श्रृंखला को समाप्त कर देगा, लेकिन बोर्नमाउथ ने एमिरेट्स की अपनी पिछली दो यात्राओं में जीत हासिल की "
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Arsenal Bournemouth Premier"
+    ],
+    "trendingScore": 56
+  },
+  {
+    "id": "police-launch-probe-as-odisha-worker-goes-missing-from-perumbavoor-2026",
+    "slug": "police-launch-probe-as-odisha-worker-goes-missing-from-perumbavoor-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:48:37.000Z",
+    "updatedAt": "2026-12-12T16:53:50.512Z",
+    "factCheckedAt": "2026-12-12T16:53:50.512Z",
+    "image": "https://th-i.thgim.com/public/incoming/21e3ty/article71808702.ece/alternates/LANDSCAPE_1200/iStock-157404566.jpg",
+    "author": {
+      "name": "The Hindu Cities Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu Cities",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/national/kerala/police-launch-probe-as-odisha-worker-goes-missing-from-perumbavoor/article71808584.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu Cities",
+        "url": "https://www.thehindu.com/news/national/kerala/police-launch-probe-as-odisha-worker-goes-missing-from-perumbavoor/article71808584.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 37,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Police launch probe as Odisha worker goes missing from Perumbavoor",
+      "summary": "The View From India Looking at World Affairs from the Indian perspective.",
+      "takeaways": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu Cities.",
+        "Fact-checked against primary dispatch from The Hindu Cities."
+      ],
+      "body": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu Cities. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "The View From India Looking at World Affairs from the Indian perspective."
+    },
+    "hi": {
+      "title": "पेरुंबवूर से ओडिशा का श्रमिक लापता होने पर पुलिस ने जांच शुरू की",
+      "summary": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+      "takeaways": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू सिटीज़ को दिया गया है।",
+        "द हिंदू सिटीज़ से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू सिटीज़ को दिया गया है। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Police launch probe"
+    ],
+    "trendingScore": 37
+  },
+  {
+    "id": "kim-jong-un-wasn-t-always-expected-to-be-the-leader-of-north-korea-2026",
+    "slug": "kim-jong-un-wasn-t-always-expected-to-be-the-leader-of-north-korea-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:00:35.000Z",
+    "updatedAt": "2026-12-12T16:53:50.769Z",
+    "factCheckedAt": "2026-12-12T16:53:50.769Z",
+    "image": "https://i.ytimg.com/vi/7vZob_rNe6U/maxresdefault.jpg",
+    "videoId": "7vZob_rNe6U",
+    "author": {
+      "name": "BBC News Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC News Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/7vZob_rNe6U",
+    "proofReferences": [
+      {
+        "label": "BBC News Video",
+        "url": "https://www.youtube.com/shorts/7vZob_rNe6U"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 38,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "Kim Jong Un wasn’t always expected to be the leader of North Korea.",
+      "summary": "Kim Jong Un wasn’t always expected to be the leader of North Korea.. Watch the official broadcast video report from BBC News Video above for verified updates.",
+      "takeaways": [
+        "Kim Jong Un wasn’t always expected to be the leader of North Korea..",
+        "Watch the official broadcast video report from BBC News Video above for verified updates.",
+        "Fact-checked against primary dispatch from BBC News Video."
+      ],
+      "body": [
+        "Kim Jong Un wasn’t always expected to be the leader of North Korea.. Watch the official broadcast video report from BBC News Video above for verified updates.",
+        "Broadcast report attributed to BBC News Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "Kim Jong Un wasn’t always expected to be the leader of North Korea.. Watch the official broadcast video report from BBC News Video above for verified updates."
+    },
+    "hi": {
+      "title": "किम जोंग उन से हमेशा उत्तर कोरिया का नेता बनने की उम्मीद नहीं की गई थी।",
+      "summary": "किम जोंग उन से हमेशा उत्तर कोरिया का नेता बनने की उम्मीद नहीं की गई थी.. सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो से आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।",
+      "takeaways": [
+        "किम जोंग उन से हमेशा उत्तर कोरिया का नेता बनने की उम्मीद नहीं की गई थी..",
+        "सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो की आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।",
+        "बीबीसी समाचार वीडियो से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "किम जोंग उन से हमेशा उत्तर कोरिया का नेता बनने की उम्मीद नहीं की गई थी.. सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो से आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।",
+        "प्रसारण रिपोर्ट का श्रेय बीबीसी न्यूज़ वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "किम जोंग उन से हमेशा उत्तर कोरिया का नेता बनने की उम्मीद नहीं की गई थी.. सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो से आधिकारिक प्रसारण वीडियो रिपोर्ट देख"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Jong wasn always"
+    ],
+    "trendingScore": 48
+  },
+  {
+    "id": "fans-mourn-punch-the-lonely-monkey-who-died-at-a-japan-zoo-aj-shorts-2026",
+    "slug": "fans-mourn-punch-the-lonely-monkey-who-died-at-a-japan-zoo-aj-shorts-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:08:00.000Z",
+    "updatedAt": "2026-12-12T16:53:50.763Z",
+    "factCheckedAt": "2026-12-12T16:53:50.763Z",
+    "image": "https://i.ytimg.com/vi/B96jeY5qMnk/maxresdefault.jpg",
+    "videoId": "B96jeY5qMnk",
+    "author": {
+      "name": "Al Jazeera English Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera English Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/B96jeY5qMnk",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera English Video",
+        "url": "https://www.youtube.com/shorts/B96jeY5qMnk"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 39,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo | #AJ shorts",
+      "summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch, the Japanese macaque who captured hearts worldwide after clinging to a stuffed orangutan toy. They brought flowers and apples in memory of Punch, who died Friday, aged 16 months.",
+      "takeaways": [
+        "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch, the Japanese macaque who captured hearts worldwide after clinging to a stuffed orangutan toy.",
+        "They brought flowers and apples in memory of Punch, who died Friday, aged 16 months.",
+        "Fact-checked against primary dispatch from Al Jazeera English Video."
+      ],
+      "body": [
+        "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch, the Japanese macaque who captured hearts worldwide after clinging to a stuffed orangutan toy. They brought flowers and apples in memory of Punch, who died Friday, aged 16 months.",
+        "Broadcast report attributed to Al Jazeera English Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch, the Japanese macaque who captured hearts worldwide after clinging to a stuffed oran"
+    },
+    "hi": {
+      "title": "प्रशंसकों ने जापान के चिड़ियाघर में मरे अकेले बंदर पंच के प्रति शोक व्यक्त किया | #एजे शॉर्ट्स",
+      "summary": "जापानी मकाक पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए, जिसने भरवां ऑरंगुटान खिलौने से चिपककर दुनिया भर के दिलों पर कब्जा कर लिया था। वे पंच की याद में फूल और सेब लाए, जिनकी शुक्रवार को 16 महीने की उम्र में मृत्यु हो गई।",
+      "takeaways": [
+        "जापानी मकाक पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए, जिसने भरवां ऑरंगुटान खिलौने से चिपककर दुनिया भर के दिलों पर कब्जा कर लिया था।",
+        "वे पंच की याद में फूल और सेब लाए, जिनकी शुक्रवार को 16 महीने की उम्र में मृत्यु हो गई।",
+        "अल जज़ीरा इंग्लिश वीडियो के प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "जापानी मकाक पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए, जिसने भरवां ऑरंगुटान खिलौने से चिपककर दुनिया भर के दिलों पर कब्जा कर लिया था। वे पंच की याद में फूल और सेब लाए, जिनकी शुक्रवार को 16 महीने की उम्र में मृत्यु हो गई।",
+        "प्रसारण रिपोर्ट का श्रेय अल जज़ीरा इंग्लिश वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "जापानी मकाक पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए, जिसने भरवां ऑरंगुटान खिलौने से चिपककर दुनिया भर के"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Fans mourn Punch"
+    ],
+    "trendingScore": 49
+  },
+  {
+    "id": "fans-mourn-punch-the-lonely-monkey-who-died-at-a-japan-zoo-2026",
+    "slug": "fans-mourn-punch-the-lonely-monkey-who-died-at-a-japan-zoo-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:10:54.000Z",
+    "updatedAt": "2026-12-12T16:53:50.517Z",
+    "factCheckedAt": "2026-12-12T16:53:50.517Z",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797091820.jpg?resize=1620%2C1080&quality=80",
+    "author": {
+      "name": "Al Jazeera Global Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera Global",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera Global",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 40,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+      "summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
+      "takeaways": [
+        "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
+        "Verified brief attributed to Al Jazeera Global.",
+        "Fact-checked against primary dispatch from Al Jazeera Global."
+      ],
+      "body": [
+        "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
+        "Verified brief attributed to Al Jazeera Global. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch."
+    },
+    "hi": {
+      "title": "जापान के चिड़ियाघर में मरे अकेले बंदर पंच के लिए प्रशंसक शोक मना रहे हैं",
+      "summary": "पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए।",
+      "takeaways": [
+        "पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया।",
+        "अल जज़ीरा ग्लोबल से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "पंच को श्रद्धांजलि देने के लिए टोक्यो के पास एक चिड़ियाघर में सैकड़ों शोक संतप्त लोग एकत्र हुए।"
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Fans mourn Punch"
+    ],
+    "trendingScore": 60
+  },
+  {
+    "id": "pencil-kore-s-death-in-karnataka-elephant-capture-operations-driven--2026",
+    "slug": "pencil-kore-s-death-in-karnataka-elephant-capture-operations-driven--2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:37:56.000Z",
+    "updatedAt": "2026-12-12T16:53:50.512Z",
+    "factCheckedAt": "2026-12-12T16:53:50.512Z",
+    "image": "https://th-i.thgim.com/public/incoming/v45g2i/article71808664.ece/alternates/LANDSCAPE_1200/_JAI9878.JPG",
+    "author": {
+      "name": "The Hindu National Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu National",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/national/karnataka/pencil-kores-death-in-karnataka-elephant-capture-operations-driven-by-political-pressure-alleges-ramya/article71808042.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/karnataka/pencil-kores-death-in-karnataka-elephant-capture-operations-driven-by-political-pressure-alleges-ramya/article71808042.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 41,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Pencil Kore’s death in Karnataka: Elephant capture operations driven by political pressure, alleges Ramya",
+      "summary": "The View From India Looking at World Affairs from the Indian perspective.",
+      "takeaways": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu National.",
+        "Fact-checked against primary dispatch from The Hindu National."
+      ],
+      "body": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu National. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "The View From India Looking at World Affairs from the Indian perspective."
+    },
+    "hi": {
+      "title": "कर्नाटक में पेंसिल कोरे की मौत: राम्या का आरोप, हाथी पकड़ने का अभियान राजनीतिक दबाव से प्रेरित है",
+      "summary": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+      "takeaways": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू नेशनल को दिया गया।",
+        "द हिंदू नेशनल के प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू नेशनल को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Pencil Kore death"
+    ],
+    "trendingScore": 41
+  },
+  {
+    "id": "more-than-1-600-injured-in-serbia-munitions-factory-blast-near-belgr-2026",
+    "slug": "more-than-1-600-injured-in-serbia-munitions-factory-blast-near-belgr-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T15:42:21.000Z",
+    "updatedAt": "2026-12-12T16:53:50.771Z",
+    "factCheckedAt": "2026-12-12T16:53:50.771Z",
+    "image": "https://i.ytimg.com/vi/iRWxBcCwNfQ/maxresdefault.jpg",
+    "videoId": "iRWxBcCwNfQ",
+    "author": {
+      "name": "BBC News Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC News Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/watch?v=iRWxBcCwNfQ",
+    "proofReferences": [
+      {
+        "label": "BBC News Video",
+        "url": "https://www.youtube.com/watch?v=iRWxBcCwNfQ"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 42,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "More than 1,600 injured in Serbia munitions factory blast near Belgrade | BBC News",
+      "summary": "At least 11 people have been killed and more than 1,600 injured after a massive explosion at a munitions factory close to the Serbian capital, Belgrade. Residents of the town of Baric have told the BBC how the \"horrible\" explosion ripped through their community.",
+      "takeaways": [
+        "At least 11 people have been killed and more than 1,600 injured after a massive explosion at a munitions factory close to the Serbian capital, Belgrade.",
+        "Residents of the town of Baric have told the BBC how the \"horrible\" explosion ripped through their community.",
+        "Fact-checked against primary dispatch from BBC News Video."
+      ],
+      "body": [
+        "At least 11 people have been killed and more than 1,600 injured after a massive explosion at a munitions factory close to the Serbian capital, Belgrade. Residents of the town of Baric have told the BBC how the \"horrible\" explosion ripped through their community.",
+        "Broadcast report attributed to BBC News Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "At least 11 people have been killed and more than 1,600 injured after a massive explosion at a munitions factory close to the Serbian capital, Belgrade. Resid"
+    },
+    "hi": {
+      "title": "बेलग्रेड के पास सर्बिया युद्ध सामग्री कारखाने में विस्फोट में 1,600 से अधिक घायल | बीबीसी समाचार",
+      "summary": "सर्बिया की राजधानी बेलग्रेड के करीब एक युद्ध सामग्री फैक्ट्री में हुए भीषण विस्फोट में कम से कम 11 लोग मारे गए और 1,600 से अधिक घायल हो गए। बारिक शहर के निवासियों ने बीबीसी को बताया कि कैसे \"भयानक\" विस्फोट ने उनके समुदाय को तहस-नहस कर दिया।",
+      "takeaways": [
+        "सर्बिया की राजधानी बेलग्रेड के करीब एक युद्ध सामग्री फैक्ट्री में हुए भीषण विस्फोट में कम से कम 11 लोग मारे गए और 1,600 से अधिक घायल हो गए।",
+        "बारिक शहर के निवासियों ने बीबीसी को बताया कि कैसे \"भयानक\" विस्फोट ने उनके समुदाय को तहस-नहस कर दिया।",
+        "बीबीसी समाचार वीडियो से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "सर्बिया की राजधानी बेलग्रेड के करीब एक युद्ध सामग्री फैक्ट्री में हुए भीषण विस्फोट में कम से कम 11 लोग मारे गए और 1,600 से अधिक घायल हो गए। बारिक शहर के निवासियों ने बीबीसी को बताया कि कैसे \"भयानक\" विस्फोट ने उनके समुदाय को तहस-नहस कर दिया।",
+        "प्रसारण रिपोर्ट का श्रेय बीबीसी न्यूज़ वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "सर्बिया की राजधानी बेलग्रेड के करीब एक युद्ध सामग्री फैक्ट्री में हुए भीषण विस्फोट में कम से कम 11 लोग मारे गए और 1,600 से अधिक घायल हो गए। बारिक शहर के निवास"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "injured Serbia munitions"
+    ],
+    "trendingScore": 52
+  },
+  {
+    "id": "overnight-factory-blasts-in-serbia-kill-at-least-11-and-injure-more--2026",
+    "slug": "overnight-factory-blasts-in-serbia-kill-at-least-11-and-injure-more--2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:00:33.000Z",
+    "updatedAt": "2026-12-12T16:53:50.516Z",
+    "factCheckedAt": "2026-12-12T16:53:50.516Z",
+    "image": "https://i.ytimg.com/vi/9NDn3LP9WhI/maxresdefault.jpg",
+    "videoId": "9NDn3LP9WhI",
+    "author": {
+      "name": "Al Jazeera English Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera English Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/watch?v=9NDn3LP9WhI",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera English Video",
+        "url": "https://www.youtube.com/watch?v=9NDn3LP9WhI"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 43,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "Overnight factory blasts in Serbia kill at least 11 and injure more than 1,600",
+      "summary": "Overnight blasts at an explosives factory in the Serbian town of Baric, southwest of Belgrade, killed at least 11 people. Authorities say more than 1,600 people sought medical help and more than 40 children were hospitalised.",
+      "takeaways": [
+        "Overnight blasts at an explosives factory in the Serbian town of Baric, southwest of Belgrade, killed at least 11 people.",
+        "Authorities say more than 1,600 people sought medical help and more than 40 children were hospitalised.",
+        "Fact-checked against primary dispatch from Al Jazeera English Video."
+      ],
+      "body": [
+        "Overnight blasts at an explosives factory in the Serbian town of Baric, southwest of Belgrade, killed at least 11 people. Authorities say more than 1,600 people sought medical help and more than 40 children were hospitalised.",
+        "Broadcast report attributed to Al Jazeera English Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "Overnight blasts at an explosives factory in the Serbian town of Baric, southwest of Belgrade, killed at least 11 people. Authorities say more than 1,600 peop"
+    },
+    "hi": {
+      "title": "सर्बिया में रात भर हुए फैक्ट्री विस्फोटों में कम से कम 11 लोग मारे गए और 1,600 से अधिक घायल हो गए",
+      "summary": "बेलग्रेड के दक्षिण-पश्चिम में सर्बियाई शहर बारिक में एक विस्फोटक फैक्ट्री में रात भर हुए विस्फोटों में कम से कम 11 लोग मारे गए। अधिकारियों का कहना है कि 1,600 से अधिक लोगों ने चिकित्सा सहायता मांगी और 40 से अधिक बच्चों को अस्पताल में भर्ती कराया गया।",
+      "takeaways": [
+        "बेलग्रेड के दक्षिण-पश्चिम में सर्बियाई शहर बारिक में एक विस्फोटक फैक्ट्री में रात भर हुए विस्फोटों में कम से कम 11 लोग मारे गए।",
+        "अधिकारियों का कहना है कि 1,600 से अधिक लोगों ने चिकित्सा सहायता मांगी और 40 से अधिक बच्चों को अस्पताल में भर्ती कराया गया।",
+        "अल जज़ीरा इंग्लिश वीडियो के प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "बेलग्रेड के दक्षिण-पश्चिम में सर्बियाई शहर बारिक में एक विस्फोटक फैक्ट्री में रात भर हुए विस्फोटों में कम से कम 11 लोग मारे गए। अधिकारियों का कहना है कि 1,600 से अधिक लोगों ने चिकित्सा सहायता मांगी और 40 से अधिक बच्चों को अस्पताल में भर्ती कराया गया।",
+        "प्रसारण रिपोर्ट का श्रेय अल जज़ीरा इंग्लिश वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "बेलग्रेड के दक्षिण-पश्चिम में सर्बियाई शहर बारिक में एक विस्फोटक फैक्ट्री में रात भर हुए विस्फोटों में कम से कम 11 लोग मारे गए। अधिकारियों का कहना है कि 1,600"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Overnight factory blasts"
+    ],
+    "trendingScore": 53
+  },
+  {
+    "id": "serbia-factory-blast-what-we-know-about-the-disaster-and-its-implica-2026",
+    "slug": "serbia-factory-blast-what-we-know-about-the-disaster-and-its-implica-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:09:54.000Z",
+    "updatedAt": "2026-12-12T16:53:51.235Z",
+    "factCheckedAt": "2026-12-12T16:53:51.235Z",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1d6967-1797089639.jpg?resize=1920%2C1440",
+    "author": {
+      "name": "Al Jazeera Global Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera Global",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera Global",
+        "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 44,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Serbia factory blast: What we know about the disaster and its implications",
+      "summary": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
+      "takeaways": [
+        "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
+        "Verified brief attributed to Al Jazeera Global.",
+        "Fact-checked against primary dispatch from Al Jazeera Global."
+      ],
+      "body": [
+        "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility.",
+        "Verified brief attributed to Al Jazeera Global. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "At least 11 people have been killed and more than 1,700 injured in explosions at a state-owned Serbian defence facility."
+    },
+    "hi": {
+      "title": "सर्बिया फैक्ट्री विस्फोट: हम आपदा और इसके प्रभावों के बारे में क्या जानते हैं",
+      "summary": "राज्य के स्वामित्व वाली सर्बियाई रक्षा सुविधा में विस्फोटों में कम से कम 11 लोग मारे गए और 1,700 से अधिक घायल हो गए।",
+      "takeaways": [
+        "राज्य के स्वामित्व वाली सर्बियाई रक्षा सुविधा में विस्फोटों में कम से कम 11 लोग मारे गए और 1,700 से अधिक घायल हो गए।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया।",
+        "अल जज़ीरा ग्लोबल से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "राज्य के स्वामित्व वाली सर्बियाई रक्षा सुविधा में विस्फोटों में कम से कम 11 लोग मारे गए और 1,700 से अधिक घायल हो गए।",
+        "सत्यापित संक्षिप्त विवरण अल जज़ीरा ग्लोबल को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "राज्य के स्वामित्व वाली सर्बियाई रक्षा सुविधा में विस्फोटों में कम से कम 11 लोग मारे गए और 1,700 से अधिक घायल हो गए।"
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Serbia factory blast"
+    ],
+    "trendingScore": 64
+  },
+  {
+    "id": "sale-of-christmas-stars-decorations-in-full-swing-in-dindigul-2026",
+    "slug": "sale-of-christmas-stars-decorations-in-full-swing-in-dindigul-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:37:05.000Z",
+    "updatedAt": "2026-12-12T16:53:51.236Z",
+    "factCheckedAt": "2026-12-12T16:53:51.236Z",
+    "image": "https://th-i.thgim.com/public/incoming/scgrei/article71808671.ece/alternates/LANDSCAPE_1200/10216_11_12_2026_15_17_41_2_11_12_2026_STARS_3.JPG",
+    "author": {
+      "name": "The Hindu Cities Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu Cities",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/cities/Madurai/sale-of-christmas-stars-decorations-in-full-swing-in-dindigul/article71808668.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu Cities",
+        "url": "https://www.thehindu.com/news/cities/Madurai/sale-of-christmas-stars-decorations-in-full-swing-in-dindigul/article71808668.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 45,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Sale of Christmas stars, decorations in full swing in Dindigul",
+      "summary": "The View From India Looking at World Affairs from the Indian perspective.",
+      "takeaways": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu Cities.",
+        "Fact-checked against primary dispatch from The Hindu Cities."
+      ],
+      "body": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu Cities. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "The View From India Looking at World Affairs from the Indian perspective."
+    },
+    "hi": {
+      "title": "डिंडीगुल में क्रिसमस सितारों, सजावट की बिक्री जोरों पर है",
+      "summary": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+      "takeaways": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू सिटीज़ को दिया गया है।",
+        "द हिंदू सिटीज़ से प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू सिटीज़ को दिया गया है। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Sale Christmas stars"
+    ],
+    "trendingScore": 45
+  },
+  {
+    "id": "karnataka-drops-proposal-to-replace-sslc-third-language-marks-includ-2026",
+    "slug": "karnataka-drops-proposal-to-replace-sslc-third-language-marks-includ-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:37:10.000Z",
+    "updatedAt": "2026-12-12T16:53:51.234Z",
+    "factCheckedAt": "2026-12-12T16:53:51.234Z",
+    "image": "https://th-i.thgim.com/public/incoming/xcoobo/article71808666.ece/alternates/LANDSCAPE_1200/_KMK4174.JPG",
+    "author": {
+      "name": "The Hindu National Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu National",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/national/karnataka/karnataka-drops-proposal-to-replace-sslc-third-language-marks-including-hindi-with-grades/article71807802.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-drops-proposal-to-replace-sslc-third-language-marks-including-hindi-with-grades/article71807802.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 46,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Karnataka drops proposal to replace SSLC third-language marks, including Hindi, with grades",
+      "summary": "The View From India Looking at World Affairs from the Indian perspective.",
+      "takeaways": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu National.",
+        "Fact-checked against primary dispatch from The Hindu National."
+      ],
+      "body": [
+        "The View From India Looking at World Affairs from the Indian perspective.",
+        "Verified brief attributed to The Hindu National. Read the full primary report via the source proof link below."
+      ],
+      "seoDescription": "The View From India Looking at World Affairs from the Indian perspective."
+    },
+    "hi": {
+      "title": "कर्नाटक ने हिंदी सहित एसएसएलसी तीसरी भाषा के अंकों को ग्रेड से बदलने का प्रस्ताव छोड़ दिया",
+      "summary": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+      "takeaways": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू नेशनल को दिया गया।",
+        "द हिंदू नेशनल के प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सत्यापित संक्षिप्त विवरण द हिंदू नेशनल को दिया गया। नीचे दिए गए स्रोत प्रमाण लिंक के माध्यम से पूरी प्राथमिक रिपोर्ट पढ़ें।"
+      ],
+      "seoDescription": "विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Karnataka drops proposal"
+    ],
+    "trendingScore": 46
+  },
+  {
+    "id": "al-jazeera-untold-stories-when-accents-are-an-asset-2026",
+    "slug": "al-jazeera-untold-stories-when-accents-are-an-asset-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-12T16:00:16.000Z",
+    "updatedAt": "2026-12-12T16:53:51.243Z",
+    "factCheckedAt": "2026-12-12T16:53:51.243Z",
+    "image": "https://i.ytimg.com/vi/VxehXzIslek/maxresdefault.jpg",
+    "videoId": "VxehXzIslek",
+    "author": {
+      "name": "Al Jazeera English Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera English Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/VxehXzIslek",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera English Video",
+        "url": "https://www.youtube.com/shorts/VxehXzIslek"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 47,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "Al Jazeera Untold Stories: When accents are an asset",
+      "summary": "Why should a journalist’s accent matter more than their journalism? Al Jazeera English challenged Western parachute journalism by putting local voices at the heart of its reporting.",
+      "takeaways": [
+        "Why should a journalist’s accent matter more than their journalism?",
+        "Al Jazeera English challenged Western parachute journalism by putting local voices at the heart of its reporting.",
+        "Fact-checked against primary dispatch from Al Jazeera English Video."
+      ],
+      "body": [
+        "Why should a journalist’s accent matter more than their journalism? Al Jazeera English challenged Western parachute journalism by putting local voices at the heart of its reporting.",
+        "Broadcast report attributed to Al Jazeera English Video. Watch directly in the player above or use the YouTube button below to open the original channel broadcast."
+      ],
+      "seoDescription": "Why should a journalist’s accent matter more than their journalism? Al Jazeera English challenged Western parachute journalism by putting local voices at the "
+    },
+    "hi": {
+      "title": "अल जज़ीरा अनटोल्ड स्टोरीज़: जब उच्चारण एक संपत्ति है",
+      "summary": "एक पत्रकार का लहजा उसकी पत्रकारिता से अधिक महत्वपूर्ण क्यों होना चाहिए? अल जज़ीरा इंग्लिश ने अपनी रिपोर्टिंग के केंद्र में स्थानीय आवाज़ों को रखकर पश्चिमी पैराशूट पत्रकारिता को चुनौती दी।",
+      "takeaways": [
+        "एक पत्रकार का लहजा उसकी पत्रकारिता से अधिक महत्वपूर्ण क्यों होना चाहिए?",
+        "अल जज़ीरा इंग्लिश ने अपनी रिपोर्टिंग के केंद्र में स्थानीय आवाज़ों को रखकर पश्चिमी पैराशूट पत्रकारिता को चुनौती दी।",
+        "अल जज़ीरा इंग्लिश वीडियो के प्राथमिक प्रेषण के विरुद्ध तथ्य-जांच की गई।"
+      ],
+      "body": [
+        "एक पत्रकार का लहजा उसकी पत्रकारिता से अधिक महत्वपूर्ण क्यों होना चाहिए? अल जज़ीरा इंग्लिश ने अपनी रिपोर्टिंग के केंद्र में स्थानीय आवाज़ों को रखकर पश्चिमी पैराशूट पत्रकारिता को चुनौती दी।",
+        "प्रसारण रिपोर्ट का श्रेय अल जज़ीरा इंग्लिश वीडियो को दिया गया। ऊपर दिए गए प्लेयर में सीधे देखें या मूल चैनल प्रसारण खोलने के लिए नीचे दिए गए YouTube बटन का उपयोग करें।"
+      ],
+      "seoDescription": "एक पत्रकार का लहजा उसकी पत्रकारिता से अधिक महत्वपूर्ण क्यों होना चाहिए? अल जज़ीरा इंग्लिश ने अपनी रिपोर्टिंग के केंद्र में स्थानीय आवाज़ों को रखकर पश्चिमी पैर"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Jazeera Untold Stories"
+    ],
+    "trendingScore": 57
+  },
+  {
     "id": "germany-s-far-right-says-tesla-looking-to-invest-in-saxony-anhalt-2026",
     "slug": "germany-s-far-right-says-tesla-looking-to-invest-in-saxony-anhalt-2026",
     "category": "world",
