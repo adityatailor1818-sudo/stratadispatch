@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node scripts/build.mjs",
+  "buildCommand": "node scripts/build.mjs && node scripts/health-check.mjs && node scripts/security-audit.mjs",
   "outputDirectory": "dist",
   "trailingSlash": true,
   "redirects": [
