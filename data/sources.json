@@ -46,6 +46,24 @@
       "enabled": true
     },
     {
+      "id": "google-news-india-security",
+      "name": "India National Security & Ajit Doval Wire",
+      "platform": "Google News RSS",
+      "url": "https://news.google.com/rss/search?q=%22Ajit+Doval%22+OR+%22NSA+Doval%22+OR+%22India+national+security%22+OR+%22Z+security%22+OR+%22SPG+security%22&hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "india",
+      "region": "IN",
+      "enabled": true
+    },
+    {
+      "id": "google-news-india-leaders-security",
+      "name": "India Political Leaders & Defence Security",
+      "platform": "Google News RSS",
+      "url": "https://news.google.com/rss/search?q=(%22PM+Modi%22+OR+%22Amit+Shah%22+OR+%22Rajnath+Singh%22+OR+%22S+Jaishankar%22)+AND+(security+OR+defence+OR+intelligence+OR+threat+OR+briefing)&hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "india",
+      "region": "IN",
+      "enabled": true
+    },
+    {
       "id": "bbc-usa",
       "name": "BBC US & Canada",
       "platform": "Tier-1 US News Wire",
