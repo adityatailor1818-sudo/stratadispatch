@@ -22,11 +22,19 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Fetch & Append Live News Across All Regions (India, USA, Asia, Africa, Europe, Americas, Developing)
+      - name: Fetch & Append Live News Across All Regions (with 3x Auto-Retry)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_NEW_PER_RUN: "24"
-        run: node scripts/fetch-news.mjs
+        run: |
+          for attempt in 1 2 3; do
+            echo "Fetch attempt $attempt..."
+            if node scripts/fetch-news.mjs; then
+              break
+            fi
+            [ "$attempt" -eq 3 ] && exit 1
+            sleep 10
+          done
 
       - name: Gradual Historical Backfill (Only while archive < 250 stories)
         env:
@@ -73,7 +81,7 @@ jobs:
         if: steps.check_news.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         run: node scripts/health-check.mjs && node scripts/security-audit.mjs
 
-      - name: Commit Appended News Archive & SEO Keywords (Triggers Automatic Vercel Deployment)
+      - name: Commit Appended News Archive & SEO Keywords (with 3x Auto-Retry)
         if: steps.check_news.outputs.changed == 'true'
         run: |
           git config user.name "StrataDispatch Bot"
@@ -82,8 +90,14 @@ jobs:
           [ -f data/analytics-report.json ] && git add data/analytics-report.json || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(news): automated 15-min global news & proof update"
-            git pull --rebase origin main || true
-            git push origin main
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || true
+              if git push origin main; then
+                break
+              fi
+              [ "$attempt" -eq 3 ] && exit 1
+              sleep 10
+            done
           fi
 
       - name: Direct Vercel Production Deploy (Optional if VERCEL_TOKEN is configured)
@@ -99,8 +113,15 @@ jobs:
             echo "Vercel GitHub integration auto-deploys on push to main."
           fi
 
-      - name: Notify Search Engines Instantly via IndexNow (Bing, DuckDuckGo, Yahoo)
+      - name: Notify Search Engines Instantly via IndexNow (with 3x Auto-Retry)
         if: steps.check_news.outputs.changed == 'true'
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
-        run: node scripts/ping-search-engines.mjs
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/ping-search-engines.mjs; then
+              break
+            fi
+            [ "$attempt" -eq 3 ] && echo "IndexNow ping failed after 3 retries"
+            sleep 10
+          done

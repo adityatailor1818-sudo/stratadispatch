@@ -1,0 +1,81 @@
+name: Daily Automated SEO, Rebuild & Gmail Report
+
+on:
+  schedule:
+    # Runs once every day at 03:30 UTC (09:00 AM IST)
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-seo-and-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Daily SEO Optimizer (with 3x Auto-Retry)
+        run: |
+          for attempt in 1 2 3; do
+            echo "SEO optimizer attempt $attempt..."
+            if node scripts/seo-optimizer.mjs; then
+              break
+            fi
+            [ "$attempt" -eq 3 ] && exit 1
+            sleep 10
+          done
+
+      - name: Build Full Portal & Verify Health + Security
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
+          GA_MEASUREMENT_ID: ${{ secrets.GA_MEASUREMENT_ID || vars.GA_MEASUREMENT_ID || 'G-H8TG2S93BY' }}
+          GOOGLE_SITE_VERIFICATION: ${{ secrets.GOOGLE_SITE_VERIFICATION || vars.GOOGLE_SITE_VERIFICATION }}
+        run: node scripts/build.mjs && node scripts/health-check.mjs && node scripts/security-audit.mjs
+
+      - name: Commit & Push Updated SEO Keywords (with 3x Auto-Retry)
+        run: |
+          git config user.name "StrataDispatch Bot"
+          git config user.email "bot@stratadispatch.com"
+          git add data/seo-keywords.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(seo): automated daily SEO keyword & metadata refresh"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || true
+              if git push origin main; then
+                break
+              fi
+              [ "$attempt" -eq 3 ] && exit 1
+              sleep 10
+            done
+          else
+            echo "SEO keywords already up to date."
+          fi
+
+      - name: Ping Search Engines via IndexNow (with 3x Auto-Retry)
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/ping-search-engines.mjs; then
+              break
+            fi
+            [ "$attempt" -eq 3 ] && echo "IndexNow ping failed after 3 retries"
+            sleep 10
+          done
+
+      - name: Send Daily SEO & Health Report to Gmail (with 3x Auto-Retry)
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
+          GMAIL_USER: "adityataylor1818@gmail.com"
+          REPORT_TO_EMAIL: "adityataylor1818@gmail.com"
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: node scripts/send-daily-report.mjs
