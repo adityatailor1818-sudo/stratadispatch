@@ -1122,14 +1122,9 @@ function buildRootGeoRedirect() {
   <link rel="alternate" hreflang="en" href="${SITE_URL}/en/">
   <link rel="alternate" hreflang="hi" href="${SITE_URL}/hi/">
   <link rel="alternate" hreflang="x-default" href="${SITE_URL}/en/">
+  <meta http-equiv="refresh" content="0;url=/en/">
   <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem('sd_lang');
-        if (saved === 'hi' || saved === 'en') { window.location.replace('/' + saved + '/'); return; }
-      } catch (e) {}
-      window.location.replace('/en/');
-    })();
+    window.location.replace('/en/');
   </script>
 </head>
 <body style="font-family:system-ui,sans-serif;padding:40px;text-align:center;">

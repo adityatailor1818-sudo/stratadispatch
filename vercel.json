@@ -6,18 +6,6 @@
   "redirects": [
     {
       "source": "/",
-      "has": [
-        {
-          "type": "cookie",
-          "key": "sd_lang",
-          "value": "hi"
-        }
-      ],
-      "destination": "/hi/",
-      "permanent": false
-    },
-    {
-      "source": "/",
       "destination": "/en/",
       "permanent": false
     }
