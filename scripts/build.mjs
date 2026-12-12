@@ -877,7 +877,12 @@ function renderArticlePage(article, allArticles, lang) {
     publisher: {
       '@type': 'NewsMediaOrganization',
       name: BRAND.name,
+      url: SITE_URL,
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/assets/covers/og-default.svg` }
+    },
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['.article-title', '.article-deck', '.takeaways-box']
     },
     aggregateRating: {
       '@type': 'AggregateRating',
@@ -896,6 +901,49 @@ function renderArticlePage(article, allArticles, lang) {
       { '@type': 'ListItem', position: 2, name: catLabel, item: `${SITE_URL}/${lang}/category/${article.category}/` },
       { '@type': 'ListItem', position: 3, name: loc.title, item: articleUrl }
     ]
+  };
+
+  const faqItems = lang === 'hi'
+    ? [
+        {
+          q: `इस रिपोर्ट का मुख्य निष्कर्ष क्या है: "${loc.title}"?`,
+          a: loc.summary
+        },
+        {
+          q: 'इस समाचार के प्रमुख सत्यापित तथ्य क्या हैं?',
+          a: (loc.takeaways || []).slice(0, 3).join(' ')
+        },
+        {
+          q: 'इस रिपोर्ट का प्राथमिक स्रोत और प्रकाशन विवरण क्या है?',
+          a: `यह रिपोर्ट ${article.source} (${article.sourcePlatform || 'News Wire'}) के सत्यापित दस्तावेज़ के आधार पर ${formatDate(article.publishedAt, 'hi')} को प्रकाशित की गई है।`
+        }
+      ]
+    : [
+        {
+          q: `What happened in: ${loc.title}?`,
+          a: loc.summary
+        },
+        {
+          q: 'What are the key verified facts from this report?',
+          a: (loc.takeaways || []).slice(0, 3).join(' ')
+        },
+        {
+          q: 'What is the primary verified source for this story?',
+          a: `Reported and fact-checked by ${BRAND.name} from ${article.source} (${article.sourcePlatform || 'News Wire'}), published ${formatDate(article.publishedAt, 'en')}.`
+        }
+      ];
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqItems.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a
+      }
+    }))
   };
 
   const encodedUrl = encodeURIComponent(articleUrl);
@@ -969,6 +1017,18 @@ function renderArticlePage(article, allArticles, lang) {
           </div>
         </section>
 
+        <section class="takeaways-box geo-faq-box" aria-label="${lang === 'hi' ? 'मुख्य तथ्य और संदर्भ' : 'Quick Facts & Context'}">
+          <h2>${lang === 'hi' ? 'मुख्य तथ्य और संदर्भ' : 'Quick Facts & Context'}</h2>
+          <dl style="margin:0;display:grid;gap:10px;">
+            ${faqItems.map((item) => `
+              <div>
+                <dt style="font-weight:700;font-size:14.5px;margin-bottom:2px;">${escapeHtml(item.q)}</dt>
+                <dd style="margin:0;font-size:14px;color:var(--ink-muted);line-height:1.55;">${escapeHtml(item.a)}</dd>
+              </div>
+            `).join('')}
+          </dl>
+        </section>
+
         <div class="tag-list" aria-label="Tags">
           ${(article.tags || []).map((tag) => `<a class="tag-chip" href="/${lang}/tag/${slugifyTag(tag)}/">#${escapeHtml(tag)}</a>`).join('')}
         </div>
@@ -1022,7 +1082,7 @@ function renderArticlePage(article, allArticles, lang) {
     keywords: article.seoKeywords || article.tags || [],
     ogType: 'article',
     ogImage: absCover,
-    jsonLd: [newsArticleSchema, breadcrumbSchema],
+    jsonLd: [newsArticleSchema, breadcrumbSchema, faqSchema],
     breakingArticles: sortArticlesForEdition(allArticles, lang),
     bodyHtml
   });
@@ -1133,12 +1193,76 @@ ${urls.join('\n')}
 ${newsItems}
 </urlset>`);
 
+  const aiCrawlers = [
+    'GPTBot',
+    'OAI-SearchBot',
+    'ChatGPT-User',
+    'ClaudeBot',
+    'PerplexityBot',
+    'Google-Extended',
+    'GoogleOther',
+    'Applebot-Extended',
+    'Amazonbot',
+    'Bingbot'
+  ];
+  const crawlerRules = aiCrawlers.map((bot) => `User-agent: ${bot}\nAllow: /`).join('\n\n');
+
   writeOut('robots.txt', `User-agent: *
 Allow: /
+
+${crawlerRules}
+
+# Machine-readable AI & LLM site index
+# ${SITE_URL}/llms.txt
+# ${SITE_URL}/llms-full.txt
 
 Sitemap: ${SITE_URL}/sitemap.xml
 Sitemap: ${SITE_URL}/news-sitemap.xml
 `);
+
+  const topEn = sortArticlesForEdition(articles, 'en').slice(0, 25);
+  const topHi = sortArticlesForEdition(articles, 'hi').slice(0, 15);
+  const llmsLines = [
+    `# ${BRAND.name}`,
+    '',
+    `> Independent bilingual (English & Hindi) global newsroom covering World, USA, India, Asia-Pacific, Europe, Business, Technology, Science, Sports, and Video Reports with verified primary-source attribution.`,
+    '',
+    `## News Editions & Sections`,
+    `- [Global English Edition](${SITE_URL}/en/): Top global, US, and Indian breaking news and verified dispatches.`,
+    `- [Hindi Edition (हिन्दी)](${SITE_URL}/hi/): भारत और दुनिया की प्रमुख खबरें, तथ्य-जांच और विश्लेषण।`,
+    ...CATEGORIES.map((c) => `- [${c.en}](${SITE_URL}/en/category/${c.id}/): Latest verified ${c.en} reporting and briefings.`),
+    '',
+    `## Latest Verified Stories (English)`,
+    ...topEn.map((a) => `- [${a.en.title}](${SITE_URL}/en/news/${a.slug}/): ${a.en.summary} (Source: ${a.source})`),
+    '',
+    `## Latest Verified Stories (Hindi)`,
+    ...topHi.map((a) => `- [${a.hi.title}](${SITE_URL}/hi/news/${a.slug}/): ${a.hi.summary} (Source: ${a.source})`),
+    '',
+    `## Editorial Standards & Policies`,
+    ...COMPLIANCE_PAGES.map((p) => `- [${p.en.title}](${SITE_URL}/en/${p.slug}/): ${BRAND.name} ${p.en.title} and editorial accountability details.`),
+    '',
+    `## Feeds & Full Context`,
+    `- [Full News Digest for LLMs](${SITE_URL}/llms-full.txt): Complete structured plain-text digest of recent verified dispatches.`,
+    `- [English RSS Feed](${SITE_URL}/rss.xml): Standard RSS 2.0 feed for English dispatches.`,
+    `- [Hindi RSS Feed](${SITE_URL}/rss-hi.xml): Standard RSS 2.0 feed for Hindi dispatches.`,
+    `- [XML Sitemap](${SITE_URL}/sitemap.xml): Full bilingual URL index.`,
+    `- [Google News Sitemap](${SITE_URL}/news-sitemap.xml): Recent 48-hour news URLs.`
+  ];
+  writeOut('llms.txt', `${llmsLines.join('\n')}\n`);
+
+  const llmsFullItems = sortArticlesForEdition(articles, 'en').slice(0, 60).map((a) => {
+    const takeaways = (a.en.takeaways || []).map((k) => `  - ${k}`).join('\n');
+    return [
+      `### ${a.en.title}`,
+      `- URL: ${SITE_URL}/en/news/${a.slug}/`,
+      `- Hindi URL: ${SITE_URL}/hi/news/${a.slug}/`,
+      `- Category: ${getCatLabel(a.category, 'en')} | Region: ${a.region || 'GLOBAL'} | Published: ${a.publishedAt}`,
+      `- Primary Source: ${a.source}${a.sourceUrl ? ` (${a.sourceUrl})` : ''}`,
+      `- Summary: ${a.en.summary}`,
+      takeaways ? `- Key Facts:\n${takeaways}` : ''
+    ].filter(Boolean).join('\n');
+  });
+  writeOut('llms-full.txt', `# ${BRAND.name} — Full Verified News Digest\n\n> Generated ${new Date().toISOString()} · ${articles.length} total archived stories\n\n${llmsFullItems.join('\n\n')}\n`);
 
   for (const lang of ['en', 'hi']) {
     const items = sortArticlesForEdition(articles, lang).slice(0, 30).map((a) => `    <item>

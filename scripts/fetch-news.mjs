@@ -305,12 +305,13 @@ STRICT FACTUALITY & PROOF VERIFICATION RULES:
 1. Preserve EVERY verified fact, statistic, date, location, organization, person's full name, and direct quote from the source context below.
 2. NEVER invent, guess, or extrapolate any fact, quote, or number not explicitly present in the source.
 3. Produce crisp, authoritative, neutral BBC-style journalism in BOTH Global English and natural Hindi (Devanagari).
-4. Return ONLY valid JSON matching this schema:
+4. GEO CITABILITY RULES: Write an answer-first 40-60 word summary that directly states WHO, WHAT, WHEN, WHERE, and verified numbers. Use explicit entity names (avoid ambiguous pronouns), and make each takeaway a self-contained verifiable fact.
+5. Return ONLY valid JSON matching this schema:
 {
   "en": {
     "title": "Crisp factual headline (max 14 words)",
-    "summary": "Clear 1-2 sentence summary deck",
-    "takeaways": ["Verified fact 1", "Verified fact 2", "Verified fact 3"],
+    "summary": "Self-contained 40-60 word answer-first summary deck with explicit entity names and verified numbers",
+    "takeaways": ["Verified self-contained fact 1", "Verified self-contained fact 2", "Verified self-contained fact 3"],
     "body": ["Lead paragraph with verified facts", "Context paragraph", "Verified detail or quote paragraph"]
   },
   "hi": {
