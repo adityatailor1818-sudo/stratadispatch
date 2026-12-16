@@ -11,10 +11,19 @@ async function main() {
   const urlList = [
     `${SITE_URL}/en/`,
     `${SITE_URL}/hi/`,
+    `${SITE_URL}/en/page/2/`,
+    `${SITE_URL}/en/page/3/`,
+    `${SITE_URL}/hi/page/2/`,
+    `${SITE_URL}/hi/page/3/`,
     `${SITE_URL}/en/category/usa/`,
     `${SITE_URL}/en/category/world/`,
     `${SITE_URL}/en/category/india/`,
-    ...articles.slice(0, 25).flatMap((a) => [
+    `${SITE_URL}/en/category/business/`,
+    `${SITE_URL}/en/category/technology/`,
+    `${SITE_URL}/en/category/science/`,
+    `${SITE_URL}/en/category/sports/`,
+    `${SITE_URL}/en/category/video/`,
+    ...articles.slice(0, 100).flatMap((a) => [
       `${SITE_URL}/en/news/${a.slug}/`,
       `${SITE_URL}/hi/news/${a.slug}/`
     ])

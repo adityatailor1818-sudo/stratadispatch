@@ -824,6 +824,7 @@ function renderTagPage(articles, tagInfo, lang) {
     canonicalPath: `/${lang}/tag/${tagInfo.slug}/`,
     altEnPath: `/en/tag/${tagInfo.slug}/`,
     altHiPath: `/hi/tag/${tagInfo.slug}/`,
+    robotsMeta: 'noindex, follow',
     breakingArticles: sorted,
     bodyHtml
   });
@@ -1087,6 +1088,27 @@ function renderArticlePage(article, allArticles, lang) {
     </div>
   `;
 
+  const videoSchema = article.videoId
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'VideoObject',
+        name: loc.title,
+        description: loc.summary,
+        thumbnailUrl: [`https://i.ytimg.com/vi/${article.videoId}/hqdefault.jpg`],
+        uploadDate: article.publishedAt,
+        embedUrl: `https://www.youtube-nocookie.com/embed/${article.videoId}`,
+        publisher: {
+          '@type': 'NewsMediaOrganization',
+          name: BRAND.name,
+          url: SITE_URL
+        }
+      }
+    : null;
+
+  const schemasForArticle = videoSchema
+    ? [newsArticleSchema, breadcrumbSchema, faqSchema, videoSchema]
+    : [newsArticleSchema, breadcrumbSchema, faqSchema];
+
   return renderShell({
     lang,
     title: `${loc.title} — ${BRAND.name}`,
@@ -1098,7 +1120,7 @@ function renderArticlePage(article, allArticles, lang) {
     keywords: article.seoKeywords || article.tags || [],
     ogType: 'article',
     ogImage: absCover,
-    jsonLd: [newsArticleSchema, breadcrumbSchema, faqSchema],
+    jsonLd: schemasForArticle,
     breakingArticles: sortArticlesForEdition(allArticles, lang),
     bodyHtml
   });
