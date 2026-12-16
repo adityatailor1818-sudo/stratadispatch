@@ -1,19 +1,19 @@
 /* StrataDispatch Editorial Design System — Mobile-First, Mac/Safari Polished, Bilingual EN/HI */
 :root {
   --bg: #ffffff;
-  --bg-elevated: #f8fafc;
+  --bg-elevated: #f4f7fb;
   --bg-muted: #f1f5f9;
   --surface-card: #ffffff;
-  --ink: #111827;
+  --ink: #1e293b;
   --ink-secondary: #374151;
-  --ink-muted: #6b7280;
-  --border: #e5e7eb;
-  --border-strong: #d1d5db;
+  --ink-muted: #64748b;
+  --border: #d5e0ec;
+  --border-strong: #cbd5e1;
   --accent: #b91c1c; /* Editorial Breaking Crimson */
   --accent-hover: #991b1b;
   --accent-soft: #fef2f2;
   --brand-navy: #0f172a;
-  --link: #1d4ed8;
+  --link: #0284c7;
   --gold: #d97706;
   --success: #047857;
   --header-h: 56px;
@@ -35,13 +35,17 @@
   --ink-muted: #94a3b8;
   --border: #334155;
   --border-strong: #475569;
-  --accent: #ef4444;
-  --accent-hover: #dc2626;
-  --accent-soft: rgba(239, 68, 68, 0.14);
+  --accent: #38bdf8;
+  --accent-hover: #0ea5e9;
+  --accent-soft: rgba(56, 189, 248, 0.14);
   --brand-navy: #0f172a;
   --link: #38bdf8;
   --gold: #fbbf24;
   --success: #34d399;
+}
+[data-theme="dark"] .btn-primary,
+[data-theme="dark"] .breaking-badge {
+  color: #0f172a;
 }
 
 [data-font="lg"] body { font-size: 18px; }

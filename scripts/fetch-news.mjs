@@ -182,7 +182,22 @@ function parseFeedItems(xml, sourceMeta) {
   return items;
 }
 
+function isSafeExternalUrl(raw = '') {
+  try {
+    const u = new URL(raw);
+    if (u.protocol !== 'http:' && u.protocol !== 'https:') return false;
+    const h = u.hostname.toLowerCase();
+    if (h === 'localhost' || h === '127.0.0.1' || h === '::1' || /^(10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.)/.test(h)) {
+      return false;
+    }
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+
 async function fetchWithRetry(url, retries = 1, timeoutMs = 6500) {
+  if (!isSafeExternalUrl(url)) return null;
   for (let i = 0; i <= retries; i++) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), timeoutMs);

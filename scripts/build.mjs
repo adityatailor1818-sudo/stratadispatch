@@ -50,6 +50,14 @@ function getCatLabel(catId, lang) {
   return cat ? cat[lang] : catId.toUpperCase();
 }
 
+function truncateHeadline(text = '', maxLen = 68) {
+  const clean = String(text).trim();
+  if (clean.length <= maxLen) return clean;
+  const cut = clean.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${lastSpace > 24 ? cut.slice(0, lastSpace) : cut}…`;
+}
+
 function getArticleImage(a) {
   if (a.image && /^https?:\/\//i.test(a.image)) return a.image;
   if (a.videoId) return `https://i.ytimg.com/vi/${a.videoId}/hqdefault.jpg`;
@@ -524,7 +532,7 @@ function renderHomePage(articles, lang) {
       <div class="hero-grid">
         <article class="hero-lead story-card">
           ${renderThumbMedia(lead, lang, { width: 1280, height: 720, priority: true })}
-          <h1 class="hero-title"><a href="/${lang}/news/${lead.slug}/">${escapeHtml(leadLoc.title)}</a></h1>
+          <h1 class="hero-title"><a href="/${lang}/news/${lead.slug}/">${escapeHtml(truncateHeadline(leadLoc.title, 68))}</a></h1>
           <p class="hero-deck">${escapeHtml(leadLoc.summary)}</p>
           <div class="takeaways-mini">
             <strong>${t.keyTakeaways}</strong>
@@ -627,8 +635,10 @@ function renderHomePage(articles, lang) {
       <div id="archive-feed-grid" class="feed-grid">
         ${archiveInitial.map((a) => renderFeedCard(a, lang)).join('')}
       </div>
-      <div style="text-align:center;margin-top:24px;">
+      <div style="display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:24px;">
         <button id="load-more-btn" class="btn-primary" type="button" data-offset="12" data-cat="">${t.loadMore}</button>
+        <a class="btn-outline" href="/${lang}/page/2/">${lang === 'hi' ? 'पेज 2 →' : 'Archive Page 2 →'}</a>
+        <a class="btn-outline" href="/${lang}/page/3/">${lang === 'hi' ? 'पेज 3 →' : 'Archive Page 3 →'}</a>
       </div>
     </section>
 
@@ -738,8 +748,10 @@ function renderCategoryPage(articles, cat, lang) {
       <div id="archive-feed-grid" class="feed-grid">
         ${relatedPool.map((a) => renderFeedCard(a, lang)).join('')}
       </div>
-      <div style="text-align:center;margin-top:24px;">
+      <div style="display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:24px;">
         <button id="load-more-btn" class="btn-primary" type="button" data-offset="12" data-cat="">${t.loadMore}</button>
+        <a class="btn-outline" href="/${lang}/page/2/">${lang === 'hi' ? 'पेज 2 →' : 'Archive Page 2 →'}</a>
+        <a class="btn-outline" href="/${lang}/page/3/">${lang === 'hi' ? 'पेज 3 →' : 'Archive Page 3 →'}</a>
       </div>
     </section>` : ''}
 
@@ -1044,10 +1056,6 @@ function renderArticlePage(article, allArticles, lang) {
         <section id="rating-widget" class="rating-widget" data-slug="${article.slug}" aria-label="${t.rateTitle}">
           <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
             <h2 style="margin:0;font-size:1.1rem;">${t.rateTitle}</h2>
-            <div style="font-size:14px;font-weight:700;">
-              ★ <span id="rating-avg">${article.ratingValue}</span> / 5
-              (<span id="rating-count">${article.ratingCount}</span>)
-            </div>
           </div>
           <p style="margin:4px 0 10px;font-size:13.5px;color:var(--ink-muted);">${t.rateSubtitle}</p>
           <div class="rating-stars" role="group" aria-label="Star rating">
@@ -1165,6 +1173,8 @@ function buildSitemapsAndFeeds(articles) {
   };
 
   addPair('/en/', '/hi/', '1.0', 'always', BUILD_ID);
+  addPair('/en/page/2/', '/hi/page/2/', '0.75', 'hourly', BUILD_ID);
+  addPair('/en/page/3/', '/hi/page/3/', '0.70', 'hourly', BUILD_ID);
   CATEGORIES.forEach((c) => addPair(`/en/category/${c.id}/`, `/hi/category/${c.id}/`, '0.85', 'hourly', BUILD_ID));
   COMPLIANCE_PAGES.forEach((p) => addPair(`/en/${p.slug}/`, `/hi/${p.slug}/`, '0.5', 'monthly', BUILD_ID));
   articles.forEach((a) => addPair(`/en/news/${a.slug}/`, `/hi/news/${a.slug}/`, '0.9', 'daily', a.updatedAt || a.publishedAt));
@@ -1444,6 +1454,40 @@ function collectAllTags(articles) {
   return [...map.values()];
 }
 
+function renderArchivePage(articles, pageNum, lang) {
+  const t = UI[lang];
+  const perPage = 36;
+  const sorted = sortArticlesForEdition(articles, lang);
+  const start = (pageNum - 1) * perPage;
+  const slice = sorted.slice(start, start + perPage);
+  const bodyHtml = `
+    <section class="section-block">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/${lang}/">${t.topStories}</a> <span>/</span>
+        <span>${lang === 'hi' ? `संग्रह पेज ${pageNum}` : `Archive Page ${pageNum}`}</span>
+      </nav>
+      <h1 class="section-title" style="font-size:1.65rem;margin-bottom:18px;">${lang === 'hi' ? `समाचार संग्रह — पेज ${pageNum}` : `News Archive — Page ${pageNum}`}</h1>
+      <div class="feed-grid">
+        ${slice.map((a) => renderFeedCard(a, lang)).join('')}
+      </div>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px;">
+        ${pageNum === 2 ? `<a class="btn-outline" href="/${lang}/">← ${t.topStories}</a>` : `<a class="btn-outline" href="/${lang}/page/${pageNum - 1}/">← ${lang === 'hi' ? `पेज ${pageNum - 1}` : `Page ${pageNum - 1}`}</a>`}
+        ${sorted.length > start + perPage && pageNum < 3 ? `<a class="btn-primary" href="/${lang}/page/${pageNum + 1}/">${lang === 'hi' ? `पेज ${pageNum + 1} →` : `Page ${pageNum + 1} →`}</a>` : ''}
+      </div>
+    </section>
+  `;
+  return renderShell({
+    lang,
+    title: lang === 'hi' ? `समाचार संग्रह पेज ${pageNum} — ${BRAND.name}` : `News Archive Page ${pageNum} — ${BRAND.name}`,
+    description: `Browse verified global, US, and Indian news dispatches on ${BRAND.name} archive page ${pageNum}.`,
+    canonicalPath: `/${lang}/page/${pageNum}/`,
+    altEnPath: `/en/page/${pageNum}/`,
+    altHiPath: `/hi/page/${pageNum}/`,
+    breakingArticles: sorted,
+    bodyHtml
+  });
+}
+
 function main() {
   const articles = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
   const tags = collectAllTags(articles);
@@ -1455,6 +1499,8 @@ function main() {
 
   for (const lang of ['en', 'hi']) {
     writeOut(`${lang}/index.html`, renderHomePage(articles, lang));
+    writeOut(`${lang}/page/2/index.html`, renderArchivePage(articles, 2, lang));
+    writeOut(`${lang}/page/3/index.html`, renderArchivePage(articles, 3, lang));
     writeOut(`${lang}/search/index.html`, renderSearchPage(articles, lang));
     for (const cat of CATEGORIES) {
       writeOut(`${lang}/category/${cat.id}/index.html`, renderCategoryPage(articles, cat, lang));
