@@ -261,7 +261,7 @@ export const COMPLIANCE_PAGES = [
       title: 'About StrataDispatch',
       description: 'Learn about StrataDispatch, our global editorial mission, bilingual journalism standards, and independent newsroom workflow.',
       sections: [
-        { h: 'Our Mission', p: 'StrataDispatch is an independent 24/7 digital newsroom built to deliver verified, clutter-free journalism across Global English and Indian Hindi editions. We cover India, major global powers, Africa, Asia-Pacific, Europe, the Americas, and developing nations.' },
+        { h: 'Our Mission & Curation Model', p: 'StrataDispatch is a curated bilingual (Global English and Indian Hindi) news aggregation and summarization portal. We monitor public RSS wires, official YouTube news broadcasts, and UN dispatches, providing concise summaries with direct links back to each primary source under human publisher oversight (Aditya Tailor).' },
         { h: 'Multi-Source 24/7 Monitoring', p: 'Our automated desks monitor verified global RSS wires, official YouTube news broadcasts, UN dispatches, and public social updates continuously every 30 minutes.' },
         { h: 'Zero-Clutter Reading Promise', p: 'Unlike ad-heavy portals that block headlines on mobile screens, StrataDispatch enforces strict layout budgets so readers reach the story immediately.' }
       ]
@@ -303,7 +303,7 @@ export const COMPLIANCE_PAGES = [
       title: 'Editorial Policy, Fact-Checking & Corrections',
       description: 'Read StrataDispatch editorial ethics, multi-source verification workflow, AI assistance disclosure, and transparent corrections policy.',
       sections: [
-        { h: 'Verification & Attribution', p: 'Every report published on StrataDispatch preserves verified facts, names, dates, locations, and quotes from primary official filings, YouTube broadcasts, or reputable public wire feeds, and links directly to its original proof reference.' },
+        { h: 'Verification, Sourcing & Human Oversight', p: 'Every summary on StrataDispatch attributes its primary source (official filings, YouTube broadcasts, or public RSS wires) and links directly to the original report. Automated ingestion is overseen by the publisher, and readers can report factual or attribution issues anytime via adityataylor1818@gmail.com.' },
         { h: 'AI-Assisted Translation & Summarization Transparency', p: 'StrataDispatch uses automated ingestion and bilingual summarization pipelines to accelerate breaking coverage across English and Hindi. All automated drafts follow strict anti-hallucination fact-retention rules.' },
         { h: 'Corrections Policy', p: 'When an error is identified, we update the article promptly, update its modification timestamp, and append an explicit correction note explaining what changed.' }
       ]

@@ -218,7 +218,7 @@ function extractMetaContent(html, propOrName) {
 }
 
 function isGenericSiteLogo(url = '') {
-  return /\/theme\/images\/og-image|site-logo|default-image|placeholder|apple-touch-icon|favicon/i.test(url);
+  return /\/theme\/images\/og-image|site-logo|default-image|placeholder|apple-touch-icon|favicon|livemint\.com\/lm-img/i.test(url);
 }
 
 async function enrichFromSourcePage(item) {

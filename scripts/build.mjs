@@ -103,6 +103,7 @@ function renderShell({
   keywords = [],
   ogType = 'website',
   ogImage = `${SITE_URL}/assets/covers/og-default.svg`,
+  robotsMeta = 'index, follow, max-image-preview:large, max-snippet:-1',
   jsonLd = [],
   breakingArticles = [],
   bodyHtml
@@ -165,7 +166,10 @@ function renderShell({
   <meta name="keywords" content="${escapeHtml(metaKeywords)}">
   <meta name="news_keywords" content="${escapeHtml(metaKeywords)}">
   <meta name="geo.region" content="${lang === 'hi' ? 'IN' : 'US'}">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="robots" content="${robotsMeta}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/covers/apple-touch-icon.svg">
   <link rel="canonical" href="${canonicalUrl}">
   <link rel="alternate" hreflang="en-us" href="${enUrl}">
   <link rel="alternate" hreflang="en-gb" href="${enUrl}">
@@ -646,11 +650,11 @@ function renderHomePage(articles, lang) {
   return renderShell({
     lang,
     title: lang === 'hi'
-      ? `${BRAND.name} हिन्दी — भारत, अमेरिका (USA) और दुनिया की ताज़ा खबरें 24/7`
-      : `${BRAND.name} — US Breaking News, World Headlines & Live Global Updates 24/7`,
+      ? `${BRAND.name} हिन्दी — भारत, USA और दुनिया की खबरें`
+      : `${BRAND.name} — US, India & World Breaking News`,
     description: lang === 'hi'
-      ? 'भारत, अमेरिका (USA) और दुनिया की ताज़ा खबरें, राजनीति, व्यापार, AI टेक्नोलॉजी, खेल और विज्ञान—मोबाइल और डेस्कटॉप पर तेज़ व सटीक।'
-      : 'Breaking US news today, Washington politics, Wall Street markets, AI technology, India and global headlines—verified 24/7 journalism.',
+      ? 'भारत, अमेरिका (USA) और दुनिया की ताज़ा खबरें, राजनीति, व्यापार, AI टेक्नोलॉजी, विज्ञान, खेल और वीडियो रिपोर्ट्स—तेज़, स्पष्ट और द्विभाषी समाचार।'
+      : 'Breaking world news, India updates, USA politics, business, AI technology, and verified video reports—fast bilingual journalism across desktop and mobile.',
     canonicalPath: `/${lang}/`,
     altEnPath: '/en/',
     altHiPath: '/hi/',
@@ -816,6 +820,7 @@ function renderTagPage(articles, tagInfo, lang) {
 function renderSearchPage(articles, lang) {
   const t = UI[lang];
   const sorted = sortArticlesForEdition(articles, lang);
+
   const bodyHtml = `
     <section class="section-block">
       <h1 class="section-title" style="font-size:1.75rem;margin-bottom:16px;">${t.searchPageTitle}</h1>
@@ -837,6 +842,7 @@ function renderSearchPage(articles, lang) {
     canonicalPath: `/${lang}/search/`,
     altEnPath: '/en/search/',
     altHiPath: '/hi/search/',
+    robotsMeta: 'noindex, follow',
     breakingArticles: sorted,
     bodyHtml
   });
@@ -884,13 +890,6 @@ function renderArticlePage(article, allArticles, lang) {
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['.article-title', '.article-deck', '.takeaways-box']
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: article.ratingValue || 4.8,
-      reviewCount: article.ratingCount || 45,
-      bestRating: 5,
-      worstRating: 1
     }
   };
 
@@ -950,6 +949,14 @@ function renderArticlePage(article, allArticles, lang) {
   const encodedUrl = encodeURIComponent(articleUrl);
   const encodedTitle = encodeURIComponent(loc.title);
 
+  const hasValidSourceUrl = typeof article.sourceUrl === 'string' && /^https?:\/\/.+/.test(article.sourceUrl.trim());
+  const safeSourceUrl = hasValidSourceUrl ? article.sourceUrl.trim() : '';
+  const cleanBodyParas = (loc.body || [])
+    .map((p) => String(p).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim())
+    .filter(Boolean);
+  const actualWordCount = cleanBodyParas.join(' ').split(/\s+/).filter(Boolean).length;
+  const computedReadMinutes = Math.max(1, Math.min(8, Math.round(actualWordCount / 180) || 1));
+
   const bodyHtml = `
     <div class="article-layout">
       <article>
@@ -969,7 +976,7 @@ function renderArticlePage(article, allArticles, lang) {
           <div style="color:var(--ink-muted);">
             <span>${t.published}: <time data-relative datetime="${article.publishedAt}">${formatDate(article.publishedAt, lang)}</time></span>
             <span> · ${t.updated}: <time data-relative datetime="${article.updatedAt}">${formatDate(article.updatedAt, lang)}</time></span>
-            <span> · ${article.readMinutes} ${t.minRead}</span>
+            <span> · ${computedReadMinutes} ${t.minRead}</span>
           </div>
         </div>
 
@@ -987,8 +994,8 @@ function renderArticlePage(article, allArticles, lang) {
           }
           <figcaption style="font-size:12.5px;color:var(--ink-muted);margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
             <span>${t.source}: ${escapeHtml(article.source)}</span>
-            ${article.videoId && article.sourceUrl
-              ? `<a class="btn-outline" href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="min-height:34px;padding:4px 12px;font-size:12.5px;">${t.watchYoutube}</a>`
+            ${article.videoId && safeSourceUrl
+              ? `<a class="btn-outline" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer" style="min-height:34px;padding:4px 12px;font-size:12.5px;">${t.watchYoutube}</a>`
               : ''}
           </figcaption>
         </figure>
@@ -1001,7 +1008,7 @@ function renderArticlePage(article, allArticles, lang) {
         </section>
 
         <div class="article-body">
-          ${loc.body.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
+          ${cleanBodyParas.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
         </div>
 
         <section class="factcheck-box" aria-label="${t.factCheckTitle}">
@@ -1011,8 +1018,8 @@ function renderArticlePage(article, allArticles, lang) {
             <div><strong>${t.verifiedAtLabel}:</strong> <time datetime="${article.factCheckedAt || article.updatedAt}">${formatDate(article.factCheckedAt || article.updatedAt, lang)}</time></div>
             <div style="grid-column:1 / -1;">
               <strong>${t.proofLabel}:</strong>
-              ${article.sourceUrl
-                ? `<a href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--link);text-decoration:underline;">${escapeHtml(article.source)} — ${article.videoId ? t.watchYoutube : t.openProofReport}</a>`
+              ${safeSourceUrl
+                ? `<a href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--link);text-decoration:underline;">${escapeHtml(article.source)} — ${article.videoId ? t.watchYoutube : t.openProofReport}</a>`
                 : escapeHtml(article.source)}
             </div>
           </div>
@@ -1091,6 +1098,7 @@ function renderArticlePage(article, allArticles, lang) {
 
 function renderCompliancePage(page, allArticles, lang) {
   const loc = page[lang];
+
   const bodyHtml = `
     <article class="prose-page">
       <h1>${escapeHtml(loc.title)}</h1>
@@ -1327,9 +1335,76 @@ ${items}
   }));
 }
 
+function minifyCss(css) {
+  return css
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*([{}:;,>])\s*/g, '$1')
+    .replace(/;}/g, '}')
+    .trim();
+}
+
+function minifyJs(js) {
+  return js
+    .split('\n')
+    .map((line) => line.trim())
+    .filter((line) => line && !line.startsWith('//'))
+    .join('\n');
+}
+
+function createFaviconIcoBuffer() {
+  // Minimal valid 16x16 32-bit ICO binary with brand crimson #b91c1c background
+  const header = Buffer.from([0, 0, 1, 0, 1, 0, 16, 16, 0, 0, 1, 0, 32, 0, 40 + 16 * 16 * 4 + 16 * 4, 0, 0, 0, 22, 0, 0, 0]);
+  const dib = Buffer.alloc(40 + 16 * 16 * 4 + 16 * 4, 0);
+  dib.writeUInt32LE(40, 0);
+  dib.writeInt32LE(16, 4);
+  dib.writeInt32LE(32, 8);
+  dib.writeUInt16LE(1, 12);
+  dib.writeUInt16LE(32, 14);
+  for (let i = 0; i < 16 * 16; i++) {
+    const off = 40 + i * 4;
+    dib[off] = 0x1c;     // B
+    dib[off + 1] = 0x1c; // G
+    dib[off + 2] = 0xb9; // R
+    dib[off + 3] = 0xff; // A
+  }
+  return Buffer.concat([header, dib]);
+}
+
 function buildStaticAssets() {
-  fs.copyFileSync(path.join(ROOT, 'src', 'styles', 'main.css'), path.join(DIST, 'assets', 'main.css'));
-  fs.copyFileSync(path.join(ROOT, 'src', 'scripts', 'app.js'), path.join(DIST, 'assets', 'app.js'));
+  const rawCss = fs.readFileSync(path.join(ROOT, 'src', 'styles', 'main.css'), 'utf8');
+  const rawJs = fs.readFileSync(path.join(ROOT, 'src', 'scripts', 'app.js'), 'utf8');
+  writeOut('assets/main.css', minifyCss(rawCss));
+  writeOut('assets/app.js', minifyJs(rawJs));
+
+  const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#b91c1c"/><text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-weight="800" font-size="28" fill="#ffffff">SD</text></svg>`;
+  writeOut('favicon.svg', svgIcon);
+  fs.writeFileSync(path.join(DIST, 'favicon.ico'), createFaviconIcoBuffer());
+  writeOut('assets/covers/apple-touch-icon.svg', svgIcon);
+
+  writeOut('404.html', `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Page Not Found — ${BRAND.name}</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/main.css?v=${ASSET_VER}">
+</head>
+<body>
+  <main class="container" style="padding:64px 16px;max-width:680px;text-align:center;">
+    <p style="font-weight:800;color:var(--accent);margin:0 0 8px;">404 · PAGE NOT FOUND</p>
+    <h1 style="font-family:var(--font-serif);margin:0 0 12px;">This dispatch could not be found.</h1>
+    <p style="color:var(--ink-muted);margin:0 0 24px;">The link may have moved or expired. Explore our latest verified coverage below.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a class="btn-primary" href="/en/">English Edition</a>
+      <a class="btn-outline" href="/hi/">हिन्दी संस्करण</a>
+      <a class="btn-outline" href="/en/search/">Search News Archive</a>
+    </div>
+  </main>
+</body>
+</html>`);
 
   writeOut('assets/covers/og-default.svg', generateSvgFallback('GLOBAL & INDIA NEWS'));
   writeOut('assets/covers/fallback.svg', generateSvgFallback('LIVE REPORT'));

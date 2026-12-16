@@ -45,6 +45,9 @@ function main() {
     'archive-hi.json',
     'latest.json',
     'ads.txt',
+    '404.html',
+    'favicon.ico',
+    'favicon.svg',
     '_headers',
     'assets/main.css',
     'assets/app.js'
@@ -57,20 +60,32 @@ function main() {
   const htmlFiles = walkHtml(DIST);
   let checkedJsonLd = 0;
   let checkedLinks = 0;
+  const existsCache = new Map();
+  const pathExists = (p) => {
+    if (!existsCache.has(p)) existsCache.set(p, fs.existsSync(p));
+    return existsCache.get(p);
+  };
 
   for (const file of htmlFiles) {
     const rel = path.relative(DIST, file);
-    if (rel === 'index.html') continue;
+    if (rel === 'index.html' || rel === '404.html') continue;
     const html = fs.readFileSync(file, 'utf8');
 
     assert(html.includes('<meta name="viewport"'), `Missing viewport meta in ${rel}`, errors);
     assert(html.includes('rel="canonical"'), `Missing canonical tag in ${rel}`, errors);
     assert(html.includes('hreflang="en"') && html.includes('hreflang="hi"'), `Missing bilingual hreflang tags in ${rel}`, errors);
 
+    assert(!/<a\b[^>]*href\s*=\s*["']\s*["']/i.test(html), `Empty href="" anchor found in ${rel}`, errors);
+
     const ldMatches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
     for (const m of ldMatches) {
       try {
-        JSON.parse(m[1]);
+        const parsed = JSON.parse(m[1]);
+        assert(
+          !(parsed['@type'] === 'NewsArticle' && parsed.aggregateRating),
+          `Unsupported aggregateRating on NewsArticle in ${rel}`,
+          errors
+        );
         checkedJsonLd += 1;
       } catch (e) {
         errors.push(`Invalid JSON-LD in ${rel}: ${e.message}`);
@@ -86,7 +101,7 @@ function main() {
       const diskPath = target.endsWith('/')
         ? path.join(DIST, cleanRel, 'index.html')
         : path.join(DIST, cleanRel);
-      assert(fs.existsSync(diskPath), `Broken internal link ${target} in ${rel}`, errors);
+      assert(pathExists(diskPath), `Broken internal link ${target} in ${rel}`, errors);
       checkedLinks += 1;
     }
 
@@ -94,7 +109,7 @@ function main() {
     const srcMatches = [...html.matchAll(/(?:src|href)="(\/assets\/[^"?]+)(?:\?[^"]*)?"/g)];
     for (const m of srcMatches) {
       const assetPath = path.join(DIST, m[1].slice(1));
-      assert(fs.existsSync(assetPath), `Broken asset link ${m[1]} in ${rel}`, errors);
+      assert(pathExists(assetPath), `Broken asset link ${m[1]} in ${rel}`, errors);
     }
   }
 
