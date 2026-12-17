@@ -1,5 +1,1128 @@
 [
   {
+    "id": "newsweek-sues-openai-alleging-copyright-violations-in-training-its-m-2026",
+    "slug": "newsweek-sues-openai-alleging-copyright-violations-in-training-its-m-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-17T21:46:18.000Z",
+    "updatedAt": "2026-12-17T22:22:48.104Z",
+    "factCheckedAt": "2026-12-17T22:22:48.104Z",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP10050512031-1797539732.jpg?resize=1920%2C1440",
+    "author": {
+      "name": "Al Jazeera Global Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera Global",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera Global",
+        "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 24,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+      "takeaways": [
+        "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+        "The lawsuit’s status as a proposed class-action case signals that Newsweek intends to show that OpenAI’s alleged misconduct affects the news and publishing industry as a whole.",
+        "Primary source attribution: Al Jazeera Global (RSS News Wire)."
+      ],
+      "body": [
+        "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits. In a nearly 50-page filing with a Manhattan federal court on Thursday, the publication alleged that OpenAI, known for ChatGPT and other products, trained its large language models without regard for Newsweek’s intellectual property.",
+        "The lawsuit’s status as a proposed class-action case signals that Newsweek intends to show that OpenAI’s alleged misconduct affects the news and publishing industry as a whole. In its complaint, the publication argued that OpenAI singled out news content because of the quality of the coverage. “OpenAI’s use of newspaper and periodical content was deliberate, not incidental,” the lawsuit alleged.",
+        "This world development from Al Jazeera Global carries direct relevance for readers following global markets and diplomacy, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from Al Jazeera Global. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits."
+    },
+    "hi": {
+      "title": "न्यूज़वीक ने अपने मॉडलों के प्रशिक्षण में कॉपीराइट उल्लंघन का आरोप लगाते हुए OpenAI पर मुकदमा दायर किया",
+      "summary": "ओपनएआई को बढ़ती कानूनी चुनौतियों का सामना करना पड़ रहा है क्योंकि न्यूज़वीक कॉपीराइट मुकदमा दायर करने वाले प्रकाशकों की एक लहर में शामिल हो गया है।",
+      "takeaways": [
+        "ओपनएआई को बढ़ती कानूनी चुनौतियों का सामना करना पड़ रहा है क्योंकि न्यूज़वीक कॉपीराइट मुकदमा दायर करने वाले प्रकाशकों की एक लहर में शामिल हो गया है।",
+        "प्रस्तावित क्लास-एक्शन केस के रूप में मुकदमे की स्थिति से संकेत मिलता है कि न्यूज़वीक यह दिखाना चाहता है कि ओपनएआई का कथित कदाचार समाचार और प्रकाशन उद्योग को समग्र रूप से प्रभावित करता है।",
+        "प्राथमिक स्रोत श्रेय: अल जज़ीरा ग्लोबल (आरएसएस न्यूज़ वायर)।"
+      ],
+      "body": [
+        "ओपनएआई को बढ़ती कानूनी चुनौतियों का सामना करना पड़ रहा है क्योंकि न्यूज़वीक कॉपीराइट मुकदमा दायर करने वाले प्रकाशकों की एक लहर में शामिल हो गया है। गुरुवार को मैनहट्टन संघीय अदालत में लगभग 50 पेज की फाइलिंग में, प्रकाशन ने आरोप लगाया कि ओपनएआई, जो चैटजीपीटी और अन्य उत्पादों के लिए जाना जाता है, ने न्यूजवीक की बौद्धिक संपदा की परवाह किए बिना अपने बड़े भाषा मॉडल को प्रशिक्षित किया।",
+        "प्रस्तावित क्लास-एक्शन केस के रूप में मुकदमे की स्थिति से संकेत मिलता है कि न्यूज़वीक यह दिखाना चाहता है कि ओपनएआई का कथित कदाचार समाचार और प्रकाशन उद्योग को समग्र रूप से प्रभावित करता है। अपनी शिकायत में, प्रकाशन ने तर्क दिया कि कवरेज की गुणवत्ता के कारण ओपनएआई ने समाचार सामग्री को अलग कर दिया। मुकदमे में आरोप लगाया गया, \"ओपनएआई द्वारा समाचार पत्र और आवधिक सामग्री का उपयोग जानबूझकर किया गया था, आकस्मिक नहीं।\"",
+        "अल जज़ीरा ग्लोबल का यह विश्व विकास वैश्विक बाजारों और कूटनीति, नीतिगत बदलावों और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और एट्रिब्यूशन: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण अल जज़ीरा ग्लोबल से सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "ओपनएआई को बढ़ती कानूनी चुनौतियों का सामना करना पड़ रहा है क्योंकि न्यूज़वीक कॉपीराइट मुकदमा दायर करने वाले प्रकाशकों की एक लहर में शामिल हो गया है।"
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Newsweek sues OpenAI"
+    ],
+    "trendingScore": 44
+  },
+  {
+    "id": "james-taylor-says-fire-at-massachusetts-home-was-most-likely-electri-2026",
+    "slug": "james-taylor-says-fire-at-massachusetts-home-was-most-likely-electri-2026",
+    "category": "usa",
+    "region": "US",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-17T22:14:12.000Z",
+    "updatedAt": "2026-12-17T22:22:48.106Z",
+    "factCheckedAt": "2026-12-17T22:22:48.106Z",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-taylor-fire-fghv/17nat-taylor-fire-fghv-mediumSquareAt3X.jpg",
+    "author": {
+      "name": "The New York Times US Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The New York Times US",
+    "sourcePlatform": "Tier-1 US News Wire",
+    "sourceUrl": "https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrical-fire.html",
+    "proofReferences": [
+      {
+        "label": "The New York Times US",
+        "url": "https://www.nytimes.com/2026/12/17/us/james-taylor-massachusetts-house-electrical-fire.html"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 25,
+    "tags": [
+      "Usa",
+      "US",
+      "Breaking"
+    ],
+    "en": {
+      "title": "James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical",
+      "summary": "A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the time.",
+      "takeaways": [
+        "A blaze destroyed the Berkshires home of the Grammy-winning singer last week.",
+        "Covers key usa developments affecting the United States.",
+        "Primary source attribution: The New York Times US (Tier-1 US News Wire)."
+      ],
+      "body": [
+        "A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the time.",
+        "Reporting attributed to The New York Times US outlines the primary facts, official statements, and verified timeline behind James Taylor Says Fire at Massachusetts Home Was Most Likely Electrical.",
+        "This usa development from The New York Times US carries direct relevance for readers following the United States, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from The New York Times US. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "A blaze destroyed the Berkshires home of the Grammy-winning singer last week. He said he and his family were helping host a holiday party in Boston at the tim"
+    },
+    "hi": {
+      "title": "जेम्स टेलर का कहना है कि मैसाचुसेट्स के घर में आग लगने की सबसे अधिक संभावना बिजली से लगी थी",
+      "summary": "पिछले सप्ताह ग्रैमी विजेता गायक के बर्कशायर स्थित घर में आग लगने से वह नष्ट हो गया। उन्होंने कहा कि वह और उनका परिवार उस समय बोस्टन में एक छुट्टी पार्टी की मेजबानी में मदद कर रहे थे।",
+      "takeaways": [
+        "पिछले सप्ताह ग्रैमी विजेता गायक के बर्कशायर स्थित घर में आग लगने से वह नष्ट हो गया।",
+        "संयुक्त राज्य अमेरिका को प्रभावित करने वाले प्रमुख अमेरिकी विकासों को शामिल करता है।",
+        "प्राथमिक स्रोत एट्रिब्यूशन: द न्यूयॉर्क टाइम्स यूएस (टियर-1 यूएस न्यूज वायर)।"
+      ],
+      "body": [
+        "पिछले सप्ताह ग्रैमी विजेता गायक के बर्कशायर स्थित घर में आग लगने से वह नष्ट हो गया। उन्होंने कहा कि वह और उनका परिवार उस समय बोस्टन में एक छुट्टी पार्टी की मेजबानी में मदद कर रहे थे।",
+        "न्यूयॉर्क टाइम्स यूएस के हवाले से की गई रिपोर्टिंग में प्राथमिक तथ्यों, आधिकारिक बयानों और जेम्स टेलर के मैसाचुसेट्स होम में आग लगने की सबसे अधिक संभावना बिजली के कारण होने के पीछे सत्यापित समयरेखा की रूपरेखा दी गई है।",
+        "न्यूयॉर्क टाइम्स यूएस का यह यूएसए विकास संयुक्त राज्य अमेरिका, नीति परिवर्तन और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और एट्रिब्यूशन: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण न्यूयॉर्क टाइम्स यूएस से सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश प्रस्तुत करता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "पिछले सप्ताह ग्रैमी विजेता गायक के बर्कशायर स्थित घर में आग लगने से वह नष्ट हो गया। उन्होंने कहा कि वह और उनका परिवार उस समय बोस्टन में एक छुट्टी पार्टी की मे"
+    },
+    "seoKeywords": [
+      "Usa",
+      "US",
+      "Breaking",
+      "USA breaking news today",
+      "US politics live",
+      "Washington DC updates",
+      "James Taylor Fire"
+    ],
+    "trendingScore": 45
+  },
+  {
+    "id": "two-men-guilty-of-e-bike-revenge-murder-2026",
+    "slug": "two-men-guilty-of-e-bike-revenge-murder-2026",
+    "category": "europe",
+    "region": "EUROPE",
+    "isBreaking": true,
+    "isFeatured": true,
+    "publishedAt": "2026-12-17T21:40:31.000Z",
+    "updatedAt": "2026-12-17T22:22:48.120Z",
+    "factCheckedAt": "2026-12-17T22:22:48.120Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7357/live/f7227ff0-fa5a-11f1-8842-a7f17367fb32.png",
+    "author": {
+      "name": "BBC UK Tier-1 Desk Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC UK Tier-1 Desk",
+    "sourcePlatform": "Tier-1 Western Wire",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c60mddkkrmz2o?at_medium=RSS&at_campaign=rss",
+    "proofReferences": [
+      {
+        "label": "BBC UK Tier-1 Desk",
+        "url": "https://www.bbc.co.uk/news/articles/c60mddkkrmz2o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 26,
+    "tags": [
+      "Europe",
+      "EUROPE",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Two men guilty of e-bike revenge murder",
+      "summary": "Miles Meyjes died two weeks after being attacked at his flat in Grove Park, south-east London.",
+      "takeaways": [
+        "Miles Meyjes died two weeks after being attacked at his flat in Grove Park, south-east London.",
+        "Two men have been found guilty of murdering a man who was beaten in his own home because his attackers believed he had stolen an electric bike.",
+        "Primary source attribution: BBC UK Tier-1 Desk (Tier-1 Western Wire)."
+      ],
+      "body": [
+        "Miles Meyjes died two weeks after being attacked at his flat in Grove Park, south-east London. Jamal Morgan-Salih (left) and Romar McDermott were found guilty following a trial at the Old Bailey",
+        "Two men have been found guilty of murdering a man who was beaten in his own home because his attackers believed he had stolen an electric bike. Miles Meyjes, 44, died in Lewisham Hospital on 20 February 2025, about two weeks after he was attacked at his flat in Grove Park, south-east London. Jamal Morgan-Salih, 32, of Gravesend, Kent, and Romar McDermott, 23, of Wandsworth, south-west London, were convicted after a trial at the Old Bailey.",
+        "This europe development from BBC UK Tier-1 Desk carries direct relevance for readers following global markets and diplomacy, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from BBC UK Tier-1 Desk. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "Miles Meyjes died two weeks after being attacked at his flat in Grove Park, south-east London."
+    },
+    "hi": {
+      "title": "ई-बाइक बदला लेने के लिए हत्या के दो व्यक्ति दोषी",
+      "summary": "माइल्स मेजेस की दक्षिण-पूर्व लंदन के ग्रोव पार्क में उनके फ्लैट पर हमले के दो सप्ताह बाद मृत्यु हो गई।",
+      "takeaways": [
+        "माइल्स मेजेस की दक्षिण-पूर्व लंदन के ग्रोव पार्क में उनके फ्लैट पर हमले के दो सप्ताह बाद मृत्यु हो गई।",
+        "दो लोगों को एक ऐसे व्यक्ति की हत्या करने का दोषी पाया गया है जिसे उसके ही घर में पीटा गया था क्योंकि उसके हमलावरों का मानना ​​​​था कि उसने एक इलेक्ट्रिक बाइक चुराई थी।",
+        "प्राथमिक स्रोत एट्रिब्यूशन: बीबीसी यूके टियर-1 डेस्क (टियर-1 वेस्टर्न वायर)।"
+      ],
+      "body": [
+        "माइल्स मेजेस की दक्षिण-पूर्व लंदन के ग्रोव पार्क में उनके फ्लैट पर हमले के दो सप्ताह बाद मृत्यु हो गई। ओल्ड बेली में एक मुकदमे के बाद जमाल मॉर्गन-सलीह (बाएं) और रोमार मैकडरमोट को दोषी पाया गया।",
+        "दो लोगों को एक ऐसे व्यक्ति की हत्या करने का दोषी पाया गया है जिसे उसके ही घर में पीटा गया था क्योंकि उसके हमलावरों का मानना ​​था कि उसने एक इलेक्ट्रिक बाइक चुराई थी। 44 वर्षीय माइल्स मेजेस की दक्षिण-पूर्व लंदन के ग्रोव पार्क में उनके फ्लैट पर हमले के लगभग दो सप्ताह बाद 20 फरवरी 2025 को लेविशम अस्पताल में मृत्यु हो गई। ग्रेवसेंड, केंट के 32 वर्षीय जमाल मोर्गन-सलीह और दक्षिण-पश्चिम लंदन के वैंड्सवर्थ के 23 वर्षीय रोमर मैकडरमोट को ओल्ड बेली में एक मुकदमे के बाद दोषी ठहराया गया था।",
+        "बीबीसी यूके टियर-1 डेस्क का यह यूरोप विकास वैश्विक बाजारों और कूटनीति, नीतिगत बदलावों और सत्यापित अंतरराष्ट्रीय रिपोर्टिंग के बाद पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और एट्रिब्यूशन: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण बीबीसी यूके टियर-1 डेस्क से सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "माइल्स मेजेस की दक्षिण-पूर्व लंदन के ग्रोव पार्क में उनके फ्लैट पर हमले के दो सप्ताह बाद मृत्यु हो गई।"
+    },
+    "seoKeywords": [
+      "Europe",
+      "EUROPE",
+      "Breaking",
+      "Europe breaking news",
+      "UK and EU politics",
+      "European economy updates",
+      "guilty e-bike revenge"
+    ],
+    "trendingScore": 26
+  },
+  {
+    "id": "defence-minister-rajnath-singh-stresses-highest-operational-readines-2026",
+    "slug": "defence-minister-rajnath-singh-stresses-highest-operational-readines-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": true,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T15:55:16.000Z",
+    "updatedAt": "2026-12-17T22:22:48.127Z",
+    "factCheckedAt": "2026-12-17T22:22:48.127Z",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+    "author": {
+      "name": "India Political Leaders & Defence Security Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "India Political Leaders & Defence Security",
+    "sourcePlatform": "Google News RSS",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEFnX0hlb0VZbTJ5bkk1eFBxMTZ0UFlRU0xUOTEtanBkam9idUVYV2NCM3dRUWFwN0RsS3pEYkpmR2xYdC1KYVM0ZFU4WXFwcmlKSTlhcFdLWjJnTTZTYUtId3ZRZEcxSE10akRMMHhCNHNScVZfTU45UlMyY1puOWZjSWU3RzAtV3FjMGc0YWtvVE1YaDdZTW92ZE1HUHJSSmVjWUV6S29VUWFxQkxPdVVKZElGd0Jmbi1pWTJQX3JmR0ty?oc=5",
+    "proofReferences": [
+      {
+        "label": "India Political Leaders & Defence Security",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMEFnX0hlb0VZbTJ5bkk1eFBxMTZ0UFlRU0xUOTEtanBkam9idUVYV2NCM3dRUWFwN0RsS3pEYkpmR2xYdC1KYVM0ZFU4WXFwcmlKSTlhcFdLWjJnTTZTYUtId3ZRZEcxSE10akRMMHhCNHNScVZfTU45UlMyY1puOWZjSWU3RzAtV3FjMGc0YWtvVE1YaDdZTW92ZE1HUHJSSmVjWUV6S29VUWFxQkxPdVVKZElGd0Jmbi1pWTJQX3JmR0ty?oc=5"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 28,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Defence Minister Rajnath Singh stresses highest operational readiness amid evolving security threats | Akashvani News - News On AIR",
+      "summary": "<a href=\" target=\"_blank\">Defence Minister Rajnath Singh stresses highest operational readiness amid evolving security threats | Akashvani News</a> <font color=\"#6f6f6f\">News On AIR</font>",
+      "takeaways": [
+        "<a href=\" target=\"_blank\">Defence Minister Rajnath Singh stresses highest operational readiness amid evolving security threats | Akashvani News</a> <font color=\"#6f6f6f\">News On AIR</font>",
+        "Covers key india developments affecting India.",
+        "Primary source attribution: India Political Leaders & Defence Security (Google News RSS)."
+      ],
+      "body": [
+        "<a href=\" target=\"_blank\">Defence Minister Rajnath Singh stresses highest operational readiness amid evolving security threats | Akashvani News</a> <font color=\"#6f6f6f\">News On AIR</font>",
+        "Reporting attributed to India Political Leaders & Defence Security outlines the primary facts, official statements, and verified timeline behind Defence Minister Rajnath Singh stresses highest operational readiness amid evolving security threats | Akashvani News - News On AIR.",
+        "This india development from India Political Leaders & Defence Security carries direct relevance for readers following India, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from India Political Leaders & Defence Security. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "<a href=\" target=\"_blank\">Defence Minister Rajnath Singh stresses highest operational readiness amid evolving security threats | Akashvani News</a> <font colo"
+    },
+    "hi": {
+      "title": "बढ़ते सुरक्षा खतरों के बीच रक्षा मंत्री राजनाथ सिंह ने उच्चतम परिचालन तत्परता पर जोर दिया | आकाशवाणी समाचार - आकाशवाणी पर समाचार",
+      "summary": "<a href=\" target=\"_blank\">रक्षा मंत्री राजनाथ सिंह ने बढ़ते सुरक्षा खतरों के बीच सर्वोच्च परिचालन तत्परता पर जोर दिया | आकाशवाणी समाचार</a> <font color=\"#6f6f6f\">न्यूज ऑन AIR</font>",
+      "takeaways": [
+        "<a href=\" target=\"_blank\">रक्षा मंत्री राजनाथ सिंह ने बढ़ते सुरक्षा खतरों के बीच उच्चतम परिचालन तत्परता पर जोर दिया | आकाशवाणी समाचार</a> <font color=\"#6f6f6f\">आकाशवाणी पर समाचार</font>",
+        "भारत को प्रभावित करने वाले प्रमुख भारतीय विकास को कवर करता है।",
+        "प्राथमिक स्रोत श्रेय: भारत के राजनीतिक नेता और रक्षा सुरक्षा (Google समाचार RSS)।"
+      ],
+      "body": [
+        "<a href=\" target=\"_blank\">रक्षा मंत्री राजनाथ सिंह ने बढ़ते सुरक्षा खतरों के बीच सर्वोच्च परिचालन तत्परता पर जोर दिया | आकाशवाणी समाचार</a> <font color=\"#6f6f6f\">न्यूज ऑन AIR</font>",
+        "भारत के राजनीतिक नेताओं और रक्षा सुरक्षा के हवाले से की गई रिपोर्टिंग में प्राथमिक तथ्यों, आधिकारिक बयानों और सत्यापित समयरेखा को रेखांकित किया गया है, जिसके पीछे रक्षा मंत्री राजनाथ सिंह ने बढ़ते सुरक्षा खतरों के बीच उच्चतम परिचालन तत्परता पर जोर दिया है। आकाशवाणी समाचार - आकाशवाणी पर समाचार।",
+        "भारत के राजनीतिक नेताओं और रक्षा सुरक्षा का यह भारत विकास भारत, नीतिगत बदलाव और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग पर नज़र रखने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और विशेषता: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण भारत के राजनीतिक नेताओं और रक्षा सुरक्षा से सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "<a href=\" target=\"_blank\">रक्षा मंत्री राजनाथ सिंह ने बढ़ते सुरक्षा खतरों के बीच सर्वोच्च परिचालन तत्परता पर जोर दिया | आकाशवाणी समाचार</a> <font color=\"#6f6f"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Defence Minister Rajnath"
+    ],
+    "trendingScore": 28
+  },
+  {
+    "id": "edible-ceo-explains-new-brand-selling-hemp-products-2026",
+    "slug": "edible-ceo-explains-new-brand-selling-hemp-products-2026",
+    "category": "video",
+    "region": "US",
+    "isBreaking": true,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T22:02:26.000Z",
+    "updatedAt": "2026-12-17T22:22:48.107Z",
+    "factCheckedAt": "2026-12-17T22:22:48.107Z",
+    "image": "https://i.ytimg.com/vi/sbH4haK8vsI/maxresdefault.jpg",
+    "videoId": "sbH4haK8vsI",
+    "author": {
+      "name": "NBC News US Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "NBC News US Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/sbH4haK8vsI",
+    "proofReferences": [
+      {
+        "label": "NBC News US Video",
+        "url": "https://www.youtube.com/shorts/sbH4haK8vsI"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 29,
+    "tags": [
+      "Video",
+      "US"
+    ],
+    "en": {
+      "title": "Edible CEO explains new brand selling hemp products",
+      "summary": "Edible Brands CEO Somia Farid Silber tells Savannah Sellers about the “joke” that led to a new business opportunity for the brand.",
+      "takeaways": [
+        "Edible Brands CEO Somia Farid Silber tells Savannah Sellers about the “joke” that led to a new business opportunity for the brand.",
+        "Covers key video developments affecting the United States.",
+        "Primary source attribution: NBC News US Video (YouTube Official Channel)."
+      ],
+      "body": [
+        "Edible Brands CEO Somia Farid Silber tells Savannah Sellers about the “joke” that led to a new business opportunity for the brand. Watch the full broadcast report from NBC News US Video in the embedded video player above for direct visual coverage and on-record commentary.",
+        "In this video dispatch, NBC News US Video examines the core timeline, verified figures, and immediate developments surrounding Edible CEO explains new brand selling hemp products.",
+        "This video development from NBC News US Video carries direct relevance for readers following the United States, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Editorial Note: Video broadcasts are embedded via privacy-enhanced YouTube playback and attributed to NBC News US Video (YouTube Official Channel). Use the primary broadcast link below to view the original channel upload and full metadata."
+      ],
+      "seoDescription": "Edible Brands CEO Somia Farid Silber tells Savannah Sellers about the “joke” that led to a new business opportunity for the brand."
+    },
+    "hi": {
+      "title": "एडिबल सीईओ भांग उत्पाद बेचने वाले नए ब्रांड के बारे में बताते हैं",
+      "summary": "एडिबल ब्रांड्स की सीईओ सोमिया फरीद सिल्बर ने सवाना सेलर्स को उस \"मजाक\" के बारे में बताया जिसके कारण ब्रांड को एक नया व्यावसायिक अवसर मिला।",
+      "takeaways": [
+        "एडिबल ब्रांड्स की सीईओ सोमिया फरीद सिल्बर ने सवाना सेलर्स को उस \"मजाक\" के बारे में बताया जिसके कारण ब्रांड को एक नया व्यावसायिक अवसर मिला।",
+        "संयुक्त राज्य अमेरिका को प्रभावित करने वाले प्रमुख वीडियो विकास को कवर करता है।",
+        "प्राथमिक स्रोत श्रेय: एनबीसी न्यूज यूएस वीडियो (यूट्यूब आधिकारिक चैनल)।"
+      ],
+      "body": [
+        "एडिबल ब्रांड्स की सीईओ सोमिया फरीद सिल्बर ने सवाना सेलर्स को उस \"मजाक\" के बारे में बताया जिसके कारण ब्रांड को एक नया व्यावसायिक अवसर मिला। प्रत्यक्ष दृश्य कवरेज और ऑन-रिकॉर्ड कमेंटरी के लिए ऊपर एम्बेडेड वीडियो प्लेयर में एनबीसी न्यूज यूएस वीडियो की पूरी प्रसारण रिपोर्ट देखें।",
+        "इस वीडियो प्रेषण में, एनबीसी न्यूज यूएस वीडियो मूल समयरेखा, सत्यापित आंकड़ों और एडिबल सीईओ के आसपास के तत्काल विकास की जांच करता है, नए ब्रांड बेचने वाले गांजा उत्पादों के बारे में बताता है।",
+        "एनबीसी न्यूज यूएस वीडियो का यह वीडियो विकास संयुक्त राज्य अमेरिका, नीति परिवर्तन और सत्यापित अंतरराष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "संपादकीय नोट: वीडियो प्रसारण गोपनीयता-संवर्धित यूट्यूब प्लेबैक के माध्यम से एम्बेडेड होते हैं और इसका श्रेय एनबीसी न्यूज यूएस वीडियो (यूट्यूब आधिकारिक चैनल) को दिया जाता है। मूल चैनल अपलोड और पूर्ण मेटाडेटा देखने के लिए नीचे दिए गए प्राथमिक प्रसारण लिंक का उपयोग करें।"
+      ],
+      "seoDescription": "एडिबल ब्रांड्स की सीईओ सोमिया फरीद सिल्बर ने सवाना सेलर्स को उस \"मजाक\" के बारे में बताया जिसके कारण ब्रांड को एक नया व्यावसायिक अवसर मिला।"
+    },
+    "seoKeywords": [
+      "Video",
+      "US",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Edible explains brand"
+    ],
+    "trendingScore": 59
+  },
+  {
+    "id": "us-congress-overrides-epstein-bill-veto-2026",
+    "slug": "us-congress-overrides-epstein-bill-veto-2026",
+    "category": "video",
+    "region": "AFRICA",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T21:55:44.000Z",
+    "updatedAt": "2026-12-17T22:22:48.104Z",
+    "factCheckedAt": "2026-12-17T22:22:48.104Z",
+    "image": "https://i.ytimg.com/vi/h_gohGqc7Bk/maxresdefault.jpg",
+    "videoId": "h_gohGqc7Bk",
+    "author": {
+      "name": "FRANCE 24 English Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "FRANCE 24 English Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/watch?v=h_gohGqc7Bk",
+    "proofReferences": [
+      {
+        "label": "FRANCE 24 English Video",
+        "url": "https://www.youtube.com/watch?v=h_gohGqc7Bk"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 30,
+    "tags": [
+      "Video",
+      "AFRICA"
+    ],
+    "en": {
+      "title": "US Congress overrides Epstein bill veto",
+      "summary": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files.",
+      "takeaways": [
+        "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party.",
+        "In a surprise move, Trump vetoed the legislation just before midnight last night, arguing that the continued focus on the late sex offender was dangerous and a waste of time.",
+        "Primary source attribution: FRANCE 24 English Video (YouTube Official Channel)."
+      ],
+      "body": [
+        "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files. Watch the full broadcast report from FRANCE 24 English Video in the embedded video player above for direct visual coverage and on-record commentary.",
+        "In a surprise move, Trump vetoed the legislation just before midnight last night, arguing that the continued focus on the late sex offender was dangerous and a waste of time. But Democrats and members of his own party overwhelmingly disagreed. The House voted 415 to five to override his veto, while the Senate voted 98 to one.",
+        "This video development from FRANCE 24 English Video carries direct relevance for readers following global markets and diplomacy, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Editorial Note: Video broadcasts are embedded via privacy-enhanced YouTube playback and attributed to FRANCE 24 English Video (YouTube Official Channel). Use the primary broadcast link below to view the original channel upload and full metadata."
+      ],
+      "seoDescription": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate vo"
+    },
+    "hi": {
+      "title": "अमेरिकी कांग्रेस ने एप्सटीन बिल के वीटो को खारिज कर दिया",
+      "summary": "यह अमेरिकी कांग्रेस द्वारा डोनाल्ड ट्रम्प की एक आश्चर्यजनक फटकार है, जिस पर वर्तमान में उनकी अपनी पार्टी का नियंत्रण है। प्रतिनिधि सभा और सीनेट दोनों ने शेष एपस्टीन फ़ाइलों को जारी करने की आवश्यकता वाले विधेयक पर राष्ट्रपति ट्रम्प के वीटो को रद्द करने के लिए मतदान किया।",
+      "takeaways": [
+        "यह अमेरिकी कांग्रेस द्वारा डोनाल्ड ट्रम्प की एक आश्चर्यजनक फटकार है, जिस पर वर्तमान में उनकी अपनी पार्टी का नियंत्रण है।",
+        "एक आश्चर्यजनक कदम में, ट्रम्प ने कल आधी रात से ठीक पहले कानून को वीटो कर दिया, यह तर्क देते हुए कि देर से यौन अपराधी पर निरंतर ध्यान खतरनाक और समय की बर्बादी थी।",
+        "प्राथमिक स्रोत एट्रिब्यूशन: फ़्रांस 24 अंग्रेज़ी वीडियो (यूट्यूब आधिकारिक चैनल)।"
+      ],
+      "body": [
+        "यह अमेरिकी कांग्रेस द्वारा डोनाल्ड ट्रम्प की एक आश्चर्यजनक फटकार है, जिस पर वर्तमान में उनकी अपनी पार्टी का नियंत्रण है। प्रतिनिधि सभा और सीनेट दोनों ने शेष एपस्टीन फ़ाइलों को जारी करने की आवश्यकता वाले विधेयक पर राष्ट्रपति ट्रम्प के वीटो को रद्द करने के लिए मतदान किया। प्रत्यक्ष दृश्य कवरेज और ऑन-रिकॉर्ड कमेंटरी के लिए उपरोक्त एम्बेडेड वीडियो प्लेयर में फ्रांस 24 अंग्रेजी वीडियो से पूरी प्रसारण रिपोर्ट देखें।",
+        "एक आश्चर्यजनक कदम में, ट्रम्प ने कल आधी रात से ठीक पहले कानून को वीटो कर दिया, यह तर्क देते हुए कि देर से यौन अपराधी पर निरंतर ध्यान खतरनाक और समय की बर्बादी थी। लेकिन डेमोक्रेट और उनकी अपनी पार्टी के सदस्य भारी असहमत थे। सदन ने उनके वीटो को रद्द करने के लिए पांच के मुकाबले 415 वोट दिए, जबकि सीनेट ने एक के मुकाबले 98 वोट दिए।",
+        "फ़्रांस 24 इंग्लिश वीडियो का यह वीडियो विकास वैश्विक बाज़ारों और कूटनीति, नीतिगत बदलावों और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "संपादकीय नोट: वीडियो प्रसारण गोपनीयता-उन्नत यूट्यूब प्लेबैक के माध्यम से एम्बेडेड होते हैं और फ्रांस 24 अंग्रेजी वीडियो (यूट्यूब आधिकारिक चैनल) को जिम्मेदार ठहराया जाता है। मूल चैनल अपलोड और पूर्ण मेटाडेटा देखने के लिए नीचे दिए गए प्राथमिक प्रसारण लिंक का उपयोग करें।"
+      ],
+      "seoDescription": "यह अमेरिकी कांग्रेस द्वारा डोनाल्ड ट्रम्प की एक आश्चर्यजनक फटकार है, जिस पर वर्तमान में उनकी अपनी पार्टी का नियंत्रण है। प्रतिनिधि सभा और सीनेट दोनों ने शेष ए"
+    },
+    "seoKeywords": [
+      "Video",
+      "AFRICA",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Congress overrides Epstein"
+    ],
+    "trendingScore": 40
+  },
+  {
+    "id": "andy-burnham-s-10-year-plan-to-turn-britain-around-bbc-news-2026",
+    "slug": "andy-burnham-s-10-year-plan-to-turn-britain-around-bbc-news-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T21:45:06.000Z",
+    "updatedAt": "2026-12-17T22:22:48.106Z",
+    "factCheckedAt": "2026-12-17T22:22:48.106Z",
+    "image": "https://i.ytimg.com/vi/94Kmc5zCQ10/maxresdefault.jpg",
+    "videoId": "94Kmc5zCQ10",
+    "author": {
+      "name": "BBC News Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC News Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/watch?v=94Kmc5zCQ10",
+    "proofReferences": [
+      {
+        "label": "BBC News Video",
+        "url": "https://www.youtube.com/watch?v=94Kmc5zCQ10"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 31,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "Andy Burnham's 10-year plan to 'turn Britain around' | BBC News",
+      "summary": "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims will \"turn Britain round\". The prime minister has said he wants to legislate in this parliament to set up a senate to be voted in at the next election to ensure \"every vote counts\".",
+      "takeaways": [
+        "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims will \"turn Britain round\".",
+        "Launching his 10-year plan on Thursday morning, the PM said he wanted to restore \"a feeling of hope in the country, that things can be better\" as he unveiled the 200-page document, external which is likely to define his premiership and set the tone for Labour's next election manifesto.",
+        "Primary source attribution: BBC News Video (YouTube Official Channel)."
+      ],
+      "body": [
+        "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims will \"turn Britain round\". The prime minister has said he wants to legislate in this parliament to set up a senate to be voted in at the next election to ensure \"every vote counts\". Watch the full broadcast report from BBC News Video in the embedded video player above for direct visual coverage and on-record commentary.",
+        "Launching his 10-year plan on Thursday morning, the PM said he wanted to restore \"a feeling of hope in the country, that things can be better\" as he unveiled the 200-page document, external which is likely to define his premiership and set the tone for Labour's next election manifesto. But Conservative leader Kemi Badenoch dismissed it as a \"Christmas wish list\" that did nothing to tackle the welfare bill or boost defence spending - and would lead to higher taxes.",
+        "This video development from BBC News Video carries direct relevance for readers following global markets and diplomacy, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Editorial Note: Video broadcasts are embedded via privacy-enhanced YouTube playback and attributed to BBC News Video (YouTube Official Channel). Use the primary broadcast link below to view the original channel upload and full metadata."
+      ],
+      "seoDescription": "Andy Burnham has promised to abolish the House of Lords and replace it with a senate of nations and regions, as part of a wide-ranging 10-year plan he claims "
+    },
+    "hi": {
+      "title": "एंडी बर्नहैम की 'ब्रिटेन का कायापलट' करने की 10-वर्षीय योजना | बीबीसी समाचार",
+      "summary": "एंडी बर्नहैम ने हाउस ऑफ लॉर्ड्स को खत्म करने और उसके स्थान पर राष्ट्रों और क्षेत्रों की सीनेट बनाने का वादा किया है, एक व्यापक 10-वर्षीय योजना के हिस्से के रूप में उनका दावा है कि वह \"ब्रिटेन को पूरी तरह से बदल देगा\"। प्रधान मंत्री ने कहा है कि वह अगले चुनाव में मतदान के लिए सीनेट की स्थापना के लिए इस संसद में कानून बनाना चाहते हैं ताकि यह सुनिश्चित हो सके कि \"प्रत्येक वोट मायने रखता है\"।",
+      "takeaways": [
+        "एंडी बर्नहैम ने हाउस ऑफ लॉर्ड्स को खत्म करने और उसके स्थान पर राष्ट्रों और क्षेत्रों की सीनेट बनाने का वादा किया है, एक व्यापक 10-वर्षीय योजना के हिस्से के रूप में उनका दावा है कि वह \"ब्रिटेन को पूरी तरह से बदल देगा\"।",
+        "गुरुवार सुबह अपनी 10-वर्षीय योजना की शुरुआत करते हुए, प्रधान मंत्री ने कहा कि वह \"देश में आशा की भावना को बहाल करना चाहते हैं, कि चीजें बेहतर हो सकती हैं\" क्योंकि उन्होंने 200 पेज के दस्तावेज़ का अनावरण किया, जिसमें उनके प्रधान मंत्री पद को परिभाषित करने और लेबर के अगले चुनाव घोषणापत्र के लिए टोन सेट करने की संभावना है।",
+        "प्राथमिक स्रोत एट्रिब्यूशन: बीबीसी न्यूज़ वीडियो (यूट्यूब आधिकारिक चैनल)।"
+      ],
+      "body": [
+        "एंडी बर्नहैम ने हाउस ऑफ लॉर्ड्स को खत्म करने और उसके स्थान पर राष्ट्रों और क्षेत्रों की सीनेट बनाने का वादा किया है, एक व्यापक 10-वर्षीय योजना के हिस्से के रूप में उनका दावा है कि वह \"ब्रिटेन को पूरी तरह से बदल देगा\"। प्रधान मंत्री ने कहा है कि वह अगले चुनाव में मतदान के लिए सीनेट की स्थापना के लिए इस संसद में कानून बनाना चाहते हैं ताकि यह सुनिश्चित हो सके कि \"प्रत्येक वोट मायने रखता है\"। प्रत्यक्ष दृश्य कवरेज और ऑन-रिकॉर्ड कमेंटरी के लिए ऊपर एम्बेडेड वीडियो प्लेयर में बीबीसी न्यूज़ वीडियो की पूरी प्रसारण रिपोर्ट देखें।",
+        "गुरुवार सुबह अपनी 10-वर्षीय योजना की शुरुआत करते हुए, प्रधान मंत्री ने कहा कि वह \"देश में आशा की भावना को बहाल करना चाहते हैं, कि चीजें बेहतर हो सकती हैं\" क्योंकि उन्होंने 200 पेज के दस्तावेज़ का अनावरण किया, जिसमें उनके प्रधान मंत्री पद को परिभाषित करने और लेबर के अगले चुनाव घोषणापत्र के लिए टोन सेट करने की संभावना है। लेकिन कंजर्वेटिव नेता केमी बडेनोच ने इसे \"क्रिसमस इच्छा सूची\" के रूप में खारिज कर दिया, जिसने कल्याण बिल से निपटने या रक्षा खर्च को बढ़ावा देने के लिए कुछ नहीं किया - और उच्च करों को बढ़ावा मिलेगा।",
+        "बीबीसी न्यूज़ वीडियो का यह वीडियो विकास वैश्विक बाज़ारों और कूटनीति, नीतिगत बदलावों और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "संपादकीय नोट: वीडियो प्रसारण गोपनीयता-संवर्धित यूट्यूब प्लेबैक के माध्यम से एम्बेडेड होते हैं और बीबीसी समाचार वीडियो (यूट्यूब आधिकारिक चैनल) को श्रेय दिया जाता है। मूल चैनल अपलोड और पूर्ण मेटाडेटा देखने के लिए नीचे दिए गए प्राथमिक प्रसारण लिंक का उपयोग करें।"
+      ],
+      "seoDescription": "एंडी बर्नहैम ने हाउस ऑफ लॉर्ड्स को खत्म करने और उसके स्थान पर राष्ट्रों और क्षेत्रों की सीनेट बनाने का वादा किया है, एक व्यापक 10-वर्षीय योजना के हिस्से के रू"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Andy Burnham 10-year"
+    ],
+    "trendingScore": 41
+  },
+  {
+    "id": "philippine-senate-votes-to-impeach-vice-president-sara-duterte-2026",
+    "slug": "philippine-senate-votes-to-impeach-vice-president-sara-duterte-2026",
+    "category": "video",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T21:47:44.000Z",
+    "updatedAt": "2026-12-17T22:22:48.122Z",
+    "factCheckedAt": "2026-12-17T22:22:48.122Z",
+    "image": "https://i.ytimg.com/vi/9aYByBMlpXE/maxresdefault.jpg",
+    "videoId": "9aYByBMlpXE",
+    "author": {
+      "name": "Al Jazeera English Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "Al Jazeera English Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/watch?v=9aYByBMlpXE",
+    "proofReferences": [
+      {
+        "label": "Al Jazeera English Video",
+        "url": "https://www.youtube.com/watch?v=9aYByBMlpXE"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 32,
+    "tags": [
+      "Video",
+      "GLOBAL"
+    ],
+    "en": {
+      "title": "Philippine Senate votes to impeach Vice President Sara Duterte",
+      "summary": "The Philippine Senate has removed Vice President Sara Duterte from office, after a months-long impeachment trial. She's been found guilty of failing to properly disclose her wealth and is barred from holding public office for life.",
+      "takeaways": [
+        "The Philippine Senate has removed Vice President Sara Duterte from office, after a months-long impeachment trial.",
+        "Al Jazeera’s Barnaby Lo reports from Manila, Philippines.",
+        "Primary source attribution: Al Jazeera English Video (YouTube Official Channel)."
+      ],
+      "body": [
+        "The Philippine Senate has removed Vice President Sara Duterte from office, after a months-long impeachment trial. She's been found guilty of failing to properly disclose her wealth and is barred from holding public office for life. Watch the full broadcast report from Al Jazeera English Video in the embedded video player above for direct visual coverage and on-record commentary.",
+        "Al Jazeera’s Barnaby Lo reports from Manila, Philippines.",
+        "This video development from Al Jazeera English Video carries direct relevance for readers following global markets and diplomacy, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Editorial Note: Video broadcasts are embedded via privacy-enhanced YouTube playback and attributed to Al Jazeera English Video (YouTube Official Channel). Use the primary broadcast link below to view the original channel upload and full metadata."
+      ],
+      "seoDescription": "The Philippine Senate has removed Vice President Sara Duterte from office, after a months-long impeachment trial. She's been found guilty of failing to proper"
+    },
+    "hi": {
+      "title": "फिलीपीन सीनेट ने उपराष्ट्रपति सारा दुतेर्ते पर महाभियोग चलाने के लिए मतदान किया",
+      "summary": "फिलीपीन सीनेट ने एक महीने तक चले महाभियोग परीक्षण के बाद उपराष्ट्रपति सारा दुतेर्ते को पद से हटा दिया है। उन्हें अपनी संपत्ति का उचित रूप से खुलासा करने में विफल रहने का दोषी पाया गया है और उन्हें जीवन भर के लिए सार्वजनिक पद संभालने से रोक दिया गया है।",
+      "takeaways": [
+        "फिलीपीन सीनेट ने एक महीने तक चले महाभियोग परीक्षण के बाद उपराष्ट्रपति सारा दुतेर्ते को पद से हटा दिया है।",
+        "अल जज़ीरा के बार्नाबी लो की मनीला, फिलीपींस से रिपोर्ट।",
+        "प्राथमिक स्रोत श्रेय: अल जज़ीरा इंग्लिश वीडियो (यूट्यूब आधिकारिक चैनल)।"
+      ],
+      "body": [
+        "फिलीपीन सीनेट ने एक महीने तक चले महाभियोग परीक्षण के बाद उपराष्ट्रपति सारा दुतेर्ते को पद से हटा दिया है। उन्हें अपनी संपत्ति का उचित रूप से खुलासा करने में विफल रहने का दोषी पाया गया है और उन्हें जीवन भर के लिए सार्वजनिक पद संभालने से रोक दिया गया है। प्रत्यक्ष दृश्य कवरेज और ऑन-रिकॉर्ड कमेंट्री के लिए ऊपर एम्बेडेड वीडियो प्लेयर में अल जज़ीरा इंग्लिश वीडियो की पूरी प्रसारण रिपोर्ट देखें।",
+        "अल जज़ीरा के बार्नाबी लो की मनीला, फिलीपींस से रिपोर्ट।",
+        "अल जज़ीरा इंग्लिश वीडियो का यह वीडियो विकास वैश्विक बाजारों और कूटनीति, नीतिगत बदलावों और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "संपादकीय नोट: वीडियो प्रसारण गोपनीयता-संवर्धित यूट्यूब प्लेबैक के माध्यम से एम्बेडेड होते हैं और इसका श्रेय अल जज़ीरा इंग्लिश वीडियो (यूट्यूब आधिकारिक चैनल) को दिया जाता है। मूल चैनल अपलोड और पूर्ण मेटाडेटा देखने के लिए नीचे दिए गए प्राथमिक प्रसारण लिंक का उपयोग करें।"
+      ],
+      "seoDescription": "फिलीपीन सीनेट ने एक महीने तक चले महाभियोग परीक्षण के बाद उपराष्ट्रपति सारा दुतेर्ते को पद से हटा दिया है। उन्हें अपनी संपत्ति का उचित रूप से खुलासा करने में व"
+    },
+    "seoKeywords": [
+      "Video",
+      "GLOBAL",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Philippine Senate votes"
+    ],
+    "trendingScore": 42
+  },
+  {
+    "id": "police-sent-to-hq-of-spain-s-far-right-vox-party-in-eu-fraud-inquiry-2026",
+    "slug": "police-sent-to-hq-of-spain-s-far-right-vox-party-in-eu-fraud-inquiry-2026",
+    "category": "world",
+    "region": "GLOBAL",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T22:13:02.000Z",
+    "updatedAt": "2026-12-17T22:22:49.125Z",
+    "factCheckedAt": "2026-12-17T22:22:49.125Z",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/32eb/live/a7f8fad0-fa3c-11f1-b462-6bbda1ac84cb.jpg",
+    "author": {
+      "name": "BBC World News Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "BBC World News",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+    "proofReferences": [
+      {
+        "label": "BBC World News",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 33,
+    "tags": [
+      "World",
+      "GLOBAL",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+      "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "takeaways": [
+        "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+        "Spanish police entered the Vox party's political headquarters in Madrid on Thursday, after EU public prosecutors said they were investigating possible budget fraud and other alleged offences.",
+        "Primary source attribution: BBC World News (RSS News Wire)."
+      ],
+      "body": [
+        "It comes as Vox continues talks on forming a potential coalition government as a junior partner. Spanish police were sent to Vox headquarters by EU prosecutors early on Thursday",
+        "Spanish police entered the Vox party's political headquarters in Madrid on Thursday, after EU public prosecutors said they were investigating possible budget fraud and other alleged offences. It comes as the far-right party continues talks on forming a potential coalition government as a junior partner with the conservative People's Party (PP) after last month's elections. Vox said it would offer \"complete co-operation\", but expressed \"complete surprise\" that police had been deployed when any documents they did not yet have could have been asked for.",
+        "This world development from BBC World News carries direct relevance for readers following global markets and diplomacy, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from BBC World News. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "It comes as Vox continues talks on forming a potential coalition government as a junior partner."
+    },
+    "hi": {
+      "title": "पुलिस ने यूरोपीय संघ धोखाधड़ी की जांच में स्पेन की धुर दक्षिणपंथी वॉक्स पार्टी के मुख्यालय को भेजा",
+      "summary": "ऐसा तब हुआ है जब वोक्स ने जूनियर पार्टनर के रूप में संभावित गठबंधन सरकार बनाने पर बातचीत जारी रखी है।",
+      "takeaways": [
+        "ऐसा तब हुआ है जब वोक्स ने जूनियर पार्टनर के रूप में संभावित गठबंधन सरकार बनाने पर बातचीत जारी रखी है।",
+        "यूरोपीय संघ के सरकारी अभियोजकों ने कहा कि वे संभावित बजट धोखाधड़ी और अन्य कथित अपराधों की जांच कर रहे थे, जिसके बाद स्पेनिश पुलिस ने गुरुवार को मैड्रिड में वोक्स पार्टी के राजनीतिक मुख्यालय में प्रवेश किया।",
+        "प्राथमिक स्रोत श्रेय: बीबीसी वर्ल्ड न्यूज़ (आरएसएस न्यूज़ वायर)।"
+      ],
+      "body": [
+        "ऐसा तब हुआ है जब वोक्स ने जूनियर पार्टनर के रूप में संभावित गठबंधन सरकार बनाने पर बातचीत जारी रखी है। गुरुवार तड़के यूरोपीय संघ के अभियोजकों द्वारा स्पेनिश पुलिस को वोक्स मुख्यालय भेजा गया",
+        "यूरोपीय संघ के सरकारी अभियोजकों ने कहा कि वे संभावित बजट धोखाधड़ी और अन्य कथित अपराधों की जांच कर रहे थे, जिसके बाद स्पेनिश पुलिस ने गुरुवार को मैड्रिड में वोक्स पार्टी के राजनीतिक मुख्यालय में प्रवेश किया। यह तब हुआ है जब सुदूर दक्षिणपंथी पार्टी ने पिछले महीने के चुनावों के बाद रूढ़िवादी पीपुल्स पार्टी (पीपी) के साथ जूनियर पार्टनर के रूप में संभावित गठबंधन सरकार बनाने पर बातचीत जारी रखी है। वॉक्स ने कहा कि वह \"पूर्ण सहयोग\" की पेशकश करेगा, लेकिन \"पूर्ण आश्चर्य\" व्यक्त किया कि पुलिस को तैनात किया गया था जबकि कोई भी दस्तावेज जो उनके पास अभी तक नहीं था, मांगा जा सकता था।",
+        "बीबीसी वर्ल्ड न्यूज़ का यह वैश्विक घटनाक्रम वैश्विक बाज़ारों और कूटनीति, नीतिगत बदलावों और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग पर नज़र रखने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और एट्रिब्यूशन: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण बीबीसी वर्ल्ड न्यूज़ की सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "ऐसा तब हुआ है जब वोक्स ने जूनियर पार्टनर के रूप में संभावित गठबंधन सरकार बनाने पर बातचीत जारी रखी है।"
+    },
+    "seoKeywords": [
+      "World",
+      "GLOBAL",
+      "Breaking",
+      "world news today",
+      "international breaking news",
+      "global headlines live",
+      "Police sent Spain"
+    ],
+    "trendingScore": 53
+  },
+  {
+    "id": "rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-t-2026",
+    "slug": "rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-t-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T20:00:34.000Z",
+    "updatedAt": "2026-12-17T22:22:49.126Z",
+    "factCheckedAt": "2026-12-17T22:22:49.126Z",
+    "image": "https://th-i.thgim.com/public/incoming/cbfcvu/article71828631.ece/alternates/LANDSCAPE_1200/20261217623L.jpg",
+    "author": {
+      "name": "The Hindu National Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu National",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 34,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Rahul Gandhi slams Madhya Pradesh government over women being made to sit-ups",
+      "summary": "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood",
+      "takeaways": [
+        "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood",
+        "First Day First Show News and reviews from the world of cinema and streaming.",
+        "Primary source attribution: The Hindu National (RSS News Wire)."
+      ],
+      "body": [
+        "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood The View From India Looking at World Affairs from the Indian perspective.",
+        "First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!",
+        "This india development from The Hindu National carries direct relevance for readers following India, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from The Hindu National. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ear"
+    },
+    "hi": {
+      "title": "राहुल गांधी ने महिलाओं से उठक-बैठक कराए जाने को लेकर मध्य प्रदेश सरकार की आलोचना की",
+      "summary": "कथित तौर पर लगभग दो महीने पुराना एक वीडियो इंटरनेट पर वायरल हो गया है, जिसमें पांच महिलाओं को हरी लकड़ी इकट्ठा करने की सजा के तौर पर उठक-बैठक (कान पकड़कर उठक-बैठक) करने को कहा जा रहा है।",
+      "takeaways": [
+        "कथित तौर पर लगभग दो महीने पुराना एक वीडियो इंटरनेट पर वायरल हो गया है, जिसमें पांच महिलाओं को हरी लकड़ी इकट्ठा करने की सजा के तौर पर उठक-बैठक (कान पकड़कर उठक-बैठक) करने को कहा जा रहा है",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
+        "प्राथमिक स्रोत श्रेय: द हिंदू नेशनल (आरएसएस न्यूज़ वायर)।"
+      ],
+      "body": [
+        "कथित तौर पर लगभग दो महीने पुराना एक वीडियो इंटरनेट पर वायरल हो गया है, जिसमें पांच महिलाओं को हरी लकड़ी इकट्ठा करने की सजा के तौर पर उठक-बैठक (कान पकड़कर उठक-बैठक) करने के लिए कहा जा रहा है। विश्व मामलों को भारतीय दृष्टिकोण से देखते हुए भारत का दृश्य।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं। आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड। विज्ञान सबके लिए विज्ञान लेखकों का साप्ताहिक समाचार पत्र विज्ञान से शब्दजाल को बाहर निकालता है और मनोरंजन को इसमें शामिल करता है!",
+        "द हिंदू नेशनल का यह भारत विकास भारत, नीतिगत बदलाव और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग पर नज़र रखने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और विशेषता: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण द हिंदू नेशनल की सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "कथित तौर पर लगभग दो महीने पुराना एक वीडियो इंटरनेट पर वायरल हो गया है, जिसमें पांच महिलाओं को हरी लकड़ी इकट्ठा करने की सजा के तौर पर उठक-बैठक (कान पकड़कर उठक-"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Rahul Gandhi slams"
+    ],
+    "trendingScore": 34
+  },
+  {
+    "id": "delhi-sir-excluded-electors-get-more-time-to-seek-inclusion-no-door--2026",
+    "slug": "delhi-sir-excluded-electors-get-more-time-to-seek-inclusion-no-door--2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T19:45:02.000Z",
+    "updatedAt": "2026-12-17T22:22:49.126Z",
+    "factCheckedAt": "2026-12-17T22:22:49.126Z",
+    "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-newdelhi/xddy5b/article71763323.ece/alternates/LANDSCAPE_1200/SIR-LEAD_GPEGSAGPEGSC0C3.3.jpg.jpg",
+    "author": {
+      "name": "The Hindu Cities Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu Cities",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-excluded-electors-get-more-time-to-seek-inclusion-no-door-to-door-visits-by-blos-in-the-extended-window/article71828064.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu Cities",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-excluded-electors-get-more-time-to-seek-inclusion-no-door-to-door-visits-by-blos-in-the-extended-window/article71828064.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 35,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "Delhi SIR: Excluded electors get more time to seek inclusion; no door-to-door visits by BLOs in the extended window",
+      "summary": "Over concerns of restoration of old EPIC numbers for ASDD electors who had applied for re-inclusion through Form 6, Delhi officials said proposal was sent but not accepted by ECI.",
+      "takeaways": [
+        "Over concerns of restoration of old EPIC numbers for ASDD electors who had applied for re-inclusion through Form 6, Delhi officials said proposal was sent but not accepted by ECI.",
+        "First Day First Show News and reviews from the world of cinema and streaming.",
+        "Primary source attribution: The Hindu Cities (RSS News Wire)."
+      ],
+      "body": [
+        "Over concerns of restoration of old EPIC numbers for ASDD electors who had applied for re-inclusion through Form 6, Delhi officials said proposal was sent but not accepted by ECI. The View From India Looking at World Affairs from the Indian perspective.",
+        "First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!",
+        "This india development from The Hindu Cities carries direct relevance for readers following India, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from The Hindu Cities. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "Over concerns of restoration of old EPIC numbers for ASDD electors who had applied for re-inclusion through Form 6, Delhi officials said proposal was sent but"
+    },
+    "hi": {
+      "title": "दिल्ली सर: बाहर किए गए मतदाताओं को शामिल होने के लिए अधिक समय मिलता है; विस्तारित विंडो में बीएलओ द्वारा घर-घर जाने की कोई व्यवस्था नहीं है",
+      "summary": "एएसडीडी मतदाताओं के लिए पुराने ईपीआईसी नंबरों की बहाली की चिंताओं पर, जिन्होंने फॉर्म 6 के माध्यम से पुन: शामिल होने के लिए आवेदन किया था, दिल्ली के अधिकारियों ने कहा कि प्रस्ताव भेजा गया था लेकिन ईसीआई द्वारा स्वीकार नहीं किया गया।",
+      "takeaways": [
+        "एएसडीडी मतदाताओं के लिए पुराने ईपीआईसी नंबरों की बहाली की चिंताओं पर, जिन्होंने फॉर्म 6 के माध्यम से पुन: शामिल होने के लिए आवेदन किया था, दिल्ली के अधिकारियों ने कहा कि प्रस्ताव भेजा गया था लेकिन ईसीआई द्वारा स्वीकार नहीं किया गया।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
+        "प्राथमिक स्रोत श्रेय: द हिंदू सिटीज़ (आरएसएस न्यूज़ वायर)।"
+      ],
+      "body": [
+        "एएसडीडी मतदाताओं के लिए पुराने ईपीआईसी नंबरों की बहाली की चिंताओं पर, जिन्होंने फॉर्म 6 के माध्यम से पुन: शामिल होने के लिए आवेदन किया था, दिल्ली के अधिकारियों ने कहा कि प्रस्ताव भेजा गया था लेकिन ईसीआई द्वारा स्वीकार नहीं किया गया। विश्व मामलों को भारतीय दृष्टिकोण से देखने पर भारत का दृष्टिकोण।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं। आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड। विज्ञान सबके लिए विज्ञान लेखकों का साप्ताहिक समाचार पत्र विज्ञान से शब्दजाल को बाहर निकालता है और मनोरंजन को इसमें शामिल करता है!",
+        "द हिंदू सिटीज़ का यह भारत विकास भारत, नीतिगत बदलाव और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग पर नज़र रखने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और विशेषता: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण द हिंदू सिटीज़ से सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "एएसडीडी मतदाताओं के लिए पुराने ईपीआईसी नंबरों की बहाली की चिंताओं पर, जिन्होंने फॉर्म 6 के माध्यम से पुन: शामिल होने के लिए आवेदन किया था, दिल्ली के अधिकारियो"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "Delhi Excluded electors"
+    ],
+    "trendingScore": 35
+  },
+  {
+    "id": "cds-s-purchase-powers-raised-up-to-rs-1-000-crore-doubling-ceiling-f-2026",
+    "slug": "cds-s-purchase-powers-raised-up-to-rs-1-000-crore-doubling-ceiling-f-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T13:54:58.000Z",
+    "updatedAt": "2026-12-17T22:22:49.125Z",
+    "factCheckedAt": "2026-12-17T22:22:49.125Z",
+    "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+    "author": {
+      "name": "India Political Leaders & Defence Security Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "India Political Leaders & Defence Security",
+    "sourcePlatform": "Google News RSS",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN3FNcDFtTnRGX0ZoamY0R3JjVmVIMlRtOGZJN2w1Sk1BcGU4YkozU0hGQTJUTnhvdmRiQUpIazFLNEdXMXgtXzJBbkwtaHN0X1E2YmVuUTNuVnZ1aVlRcUEwQ2VTbjlUZ3pTSXlrLUdvYlhBNnRWTmJTRjU4VnBiV3dGZGlpeU5yRDVfVk1Hc0t1YTRibTJuV1JHVC1jRlNxSDZmbkprSk9CeUNoRnFtNzM1bzVEOUY4YzBjLWJfSlF0YXZ2MlRzMUhUOGdPeFJQRU9iMHpGZmtTcDR6Q0hNT1pPY9IB8AFBVV95cUxQcXprS0lVd3NOZlFfd3JVeUQ4OEtCb2QzUXNncGtHZVZ0WUJEN0cyYW9pQkIteXlmZFFGZ2EwNnhsMkN2NzJWVnRtNlRqLURwSUZxOUx6UGIyWTF0N0NpQkNGWExINkJnQlhzSHI2WEo1YnAyTkZZc01GYlN1UTktZ1BwQ0xGdEhLUDZSMWF0UFdqZGw0Q19xLXhVdU5YN2NPdFZzQldiN2tBLXBSSDJORTI3dHdHOXZ5ZXpZaURfbFJqbktVNjl2dXFzaFk3c3YteVFZcEY3UE5icVdPOXRMYVJhWHp1MXRHYy1EVEYxNHI?oc=5",
+    "proofReferences": [
+      {
+        "label": "India Political Leaders & Defence Security",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN3FNcDFtTnRGX0ZoamY0R3JjVmVIMlRtOGZJN2w1Sk1BcGU4YkozU0hGQTJUTnhvdmRiQUpIazFLNEdXMXgtXzJBbkwtaHN0X1E2YmVuUTNuVnZ1aVlRcUEwQ2VTbjlUZ3pTSXlrLUdvYlhBNnRWTmJTRjU4VnBiV3dGZGlpeU5yRDVfVk1Hc0t1YTRibTJuV1JHVC1jRlNxSDZmbkprSk9CeUNoRnFtNzM1bzVEOUY4YzBjLWJfSlF0YXZ2MlRzMUhUOGdPeFJQRU9iMHpGZmtTcDR6Q0hNT1pPY9IB8AFBVV95cUxQcXprS0lVd3NOZlFfd3JVeUQ4OEtCb2QzUXNncGtHZVZ0WUJEN0cyYW9pQkIteXlmZFFGZ2EwNnhsMkN2NzJWVnRtNlRqLURwSUZxOUx6UGIyWTF0N0NpQkNGWExINkJnQlhzSHI2WEo1YnAyTkZZc01GYlN1UTktZ1BwQ0xGdEhLUDZSMWF0UFdqZGw0Q19xLXhVdU5YN2NPdFZzQldiN2tBLXBSSDJORTI3dHdHOXZ5ZXpZaURfbFJqbktVNjl2dXFzaFk3c3YteVFZcEY3UE5icVdPOXRMYVJhWHp1MXRHYy1EVEYxNHI?oc=5"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 37,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "CDS's purchase powers raised up to Rs 1,000 crore, doubling ceiling for some buys: Ministry of Defence - The New Indian Express",
+      "summary": "<a href=\" target=\"_blank\">CDS's purchase powers raised up to Rs 1,000 crore, doubling ceiling for some buys: Ministry of Defence</a> <font color=\"#6f6f6f\">The New Indian Express</font>",
+      "takeaways": [
+        "<a href=\" target=\"_blank\">CDS's purchase powers raised up to Rs 1,000 crore, doubling ceiling for some buys: Ministry of Defence</a> <font color=\"#6f6f6f\">The New Indian Express</font>",
+        "Covers key india developments affecting India.",
+        "Primary source attribution: India Political Leaders & Defence Security (Google News RSS)."
+      ],
+      "body": [
+        "<a href=\" target=\"_blank\">CDS's purchase powers raised up to Rs 1,000 crore, doubling ceiling for some buys: Ministry of Defence</a> <font color=\"#6f6f6f\">The New Indian Express</font>",
+        "Reporting attributed to India Political Leaders & Defence Security outlines the primary facts, official statements, and verified timeline behind CDS's purchase powers raised up to Rs 1,000 crore, doubling ceiling for some buys: Ministry of Defence - The New Indian Express.",
+        "This india development from India Political Leaders & Defence Security carries direct relevance for readers following India, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from India Political Leaders & Defence Security. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "<a href=\" target=\"_blank\">CDS's purchase powers raised up to Rs 1,000 crore, doubling ceiling for some buys: Ministry of Defence</a> <font color=\"#6f6f6f\">The"
+    },
+    "hi": {
+      "title": "सीडीएस की खरीद शक्तियां 1,000 करोड़ रुपये तक बढ़ाई गईं, कुछ खरीद के लिए सीमा दोगुनी की गई: रक्षा मंत्रालय - द न्यू इंडियन एक्सप्रेस",
+      "summary": "<a href=\" target=\"_blank\">सीडीएस की खरीद शक्तियां 1,000 करोड़ रुपये तक बढ़ाई गईं, कुछ खरीद के लिए सीमा दोगुनी की गई: रक्षा मंत्रालय</a> <font color=\"#6f6f6f\">द न्यू इंडियन एक्सप्रेस</font>",
+      "takeaways": [
+        "<a href=\" target=\"_blank\">CDS की खरीद शक्तियां 1,000 करोड़ रुपये तक बढ़ाई गईं, कुछ खरीद के लिए सीमा दोगुनी की गई: रक्षा मंत्रालय</a> <font color=\"#6f6f6f\">द न्यू इंडियन एक्सप्रेस</font>",
+        "भारत को प्रभावित करने वाले प्रमुख भारतीय विकास को कवर करता है।",
+        "प्राथमिक स्रोत एट्रिब्यूशन: भारत के राजनीतिक नेता और रक्षा सुरक्षा (Google समाचार RSS)।"
+      ],
+      "body": [
+        "<a href=\" target=\"_blank\">सीडीएस की खरीद शक्तियां 1,000 करोड़ रुपये तक बढ़ाई गईं, कुछ खरीद के लिए सीमा दोगुनी की गई: रक्षा मंत्रालय</a> <font color=\"#6f6f6f\">द न्यू इंडियन एक्सप्रेस</font>",
+        "भारत के राजनीतिक नेताओं और रक्षा सुरक्षा के हवाले से की गई रिपोर्टिंग सीडीएस की खरीद शक्तियों को 1,000 करोड़ रुपये तक बढ़ाने, कुछ खरीद के लिए दोगुनी सीमा के पीछे प्राथमिक तथ्यों, आधिकारिक बयानों और सत्यापित समयरेखा को रेखांकित करती है: रक्षा मंत्रालय - द न्यू इंडियन एक्सप्रेस।",
+        "भारत के राजनीतिक नेताओं और रक्षा सुरक्षा का यह भारत विकास भारत, नीतिगत बदलाव और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग पर नज़र रखने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और विशेषता: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण भारत के राजनीतिक नेताओं और रक्षा सुरक्षा से सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "<a href=\" target=\"_blank\">सीडीएस की खरीद शक्तियां 1,000 करोड़ रुपये तक बढ़ाई गईं, कुछ खरीद के लिए सीमा दोगुनी की गई: रक्षा मंत्रालय</a> <font color=\"#6f6f6f\">"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "purchase powers raised"
+    ],
+    "trendingScore": 37
+  },
+  {
+    "id": "why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-ch-2026",
+    "slug": "why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-ch-2026",
+    "category": "video",
+    "region": "US",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T21:50:03.000Z",
+    "updatedAt": "2026-12-17T22:22:49.127Z",
+    "factCheckedAt": "2026-12-17T22:22:49.127Z",
+    "image": "https://i.ytimg.com/vi/ggLJ4IAubWA/maxresdefault.jpg",
+    "videoId": "ggLJ4IAubWA",
+    "author": {
+      "name": "NBC News US Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "NBC News US Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/watch?v=ggLJ4IAubWA",
+    "proofReferences": [
+      {
+        "label": "NBC News US Video",
+        "url": "https://www.youtube.com/watch?v=ggLJ4IAubWA"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 38,
+    "tags": [
+      "Video",
+      "US"
+    ],
+    "en": {
+      "title": "Why Burnham's plan to abolish the House of Lords would be 'a major change'",
+      "summary": "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. NBC News' Raf Sanchez details the potential political implications.",
+      "takeaways": [
+        "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country.",
+        "For more context and news coverage of the most important stories of our day, click here: Every day, NBC News helps people understand what’s happening and why it matters — through fact-based reporting, meaningful conversations, and powerful stories.",
+        "Primary source attribution: NBC News US Video (YouTube Official Channel)."
+      ],
+      "body": [
+        "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. NBC News' Raf Sanchez details the potential political implications. Watch the full broadcast report from NBC News US Video in the embedded video player above for direct visual coverage and on-record commentary.",
+        "For more context and news coverage of the most important stories of our day, click here: Every day, NBC News helps people understand what’s happening and why it matters — through fact-based reporting, meaningful conversations, and powerful stories. From its leading news broadcasts — TODAY, NBC Nightly News, Meet the Press, and Dateline — to NBC News NOW, the 24/7 streaming news channel, plus chart-topping podcasts, the NBC News app, and NBCNews.com, NBC News keeps audiences informed and connected to the stories shaping our world.",
+        "This video development from NBC News US Video carries direct relevance for readers following the United States, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Editorial Note: Video broadcasts are embedded via privacy-enhanced YouTube playback and attributed to NBC News US Video (YouTube Official Channel). Use the primary broadcast link below to view the original channel upload and full metadata."
+      ],
+      "seoDescription": "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. "
+    },
+    "hi": {
+      "title": "हाउस ऑफ लॉर्ड्स को खत्म करने की बर्नहैम की योजना 'एक बड़ा बदलाव' क्यों होगी?",
+      "summary": "प्रधान मंत्री एंडी बर्नहैम ने देश के लिए अपने नए 10-वर्षीय दृष्टिकोण के हिस्से के रूप में 2030 तक संसद के 700 साल पुराने ऊपरी सदन को बदलने के प्रस्ताव का अनावरण किया। एनबीसी न्यूज के राफ सांचेज़ ने संभावित राजनीतिक निहितार्थों का विवरण दिया।",
+      "takeaways": [
+        "प्रधान मंत्री एंडी बर्नहैम ने देश के लिए अपने नए 10-वर्षीय दृष्टिकोण के हिस्से के रूप में 2030 तक संसद के 700 साल पुराने ऊपरी सदन को बदलने के प्रस्ताव का अनावरण किया।",
+        "हमारे दिन की सबसे महत्वपूर्ण कहानियों के अधिक संदर्भ और समाचार कवरेज के लिए, यहां क्लिक करें: हर दिन, एनबीसी न्यूज लोगों को यह समझने में मदद करता है कि क्या हो रहा है और यह क्यों मायने रखता है - तथ्य-आधारित रिपोर्टिंग, सार्थक बातचीत और शक्तिशाली कहानियों के माध्यम से।",
+        "प्राथमिक स्रोत श्रेय: एनबीसी न्यूज यूएस वीडियो (यूट्यूब आधिकारिक चैनल)।"
+      ],
+      "body": [
+        "प्रधान मंत्री एंडी बर्नहैम ने देश के लिए अपने नए 10-वर्षीय दृष्टिकोण के हिस्से के रूप में 2030 तक संसद के 700 साल पुराने ऊपरी सदन को बदलने के प्रस्ताव का अनावरण किया। एनबीसी न्यूज के राफ सांचेज़ ने संभावित राजनीतिक निहितार्थों का विवरण दिया। प्रत्यक्ष दृश्य कवरेज और ऑन-रिकॉर्ड कमेंटरी के लिए ऊपर एम्बेडेड वीडियो प्लेयर में एनबीसी न्यूज यूएस वीडियो की पूरी प्रसारण रिपोर्ट देखें।",
+        "हमारे दिन की सबसे महत्वपूर्ण कहानियों के अधिक संदर्भ और समाचार कवरेज के लिए, यहां क्लिक करें: हर दिन, एनबीसी न्यूज लोगों को यह समझने में मदद करता है कि क्या हो रहा है और यह क्यों मायने रखता है - तथ्य-आधारित रिपोर्टिंग, सार्थक बातचीत और शक्तिशाली कहानियों के माध्यम से। अपने प्रमुख समाचार प्रसारणों - टुडे, एनबीसी नाइटली न्यूज, मीट द प्रेस और डेटलाइन - से लेकर एनबीसी न्यूज नाउ, 24/7 स्ट्रीमिंग न्यूज चैनल, प्लस चार्ट-टॉपिंग पॉडकास्ट, एनबीसी न्यूज ऐप और एनबीसीन्यूज.कॉम तक, एनबीसी न्यूज दर्शकों को सूचित रखता है और हमारी दुनिया को आकार देने वाली कहानियों से जुड़ा रहता है।",
+        "एनबीसी न्यूज यूएस वीडियो का यह वीडियो विकास संयुक्त राज्य अमेरिका, नीति परिवर्तन और सत्यापित अंतरराष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "संपादकीय नोट: वीडियो प्रसारण गोपनीयता-संवर्धित यूट्यूब प्लेबैक के माध्यम से एम्बेडेड होते हैं और इसका श्रेय एनबीसी न्यूज यूएस वीडियो (यूट्यूब आधिकारिक चैनल) को दिया जाता है। मूल चैनल अपलोड और पूर्ण मेटाडेटा देखने के लिए नीचे दिए गए प्राथमिक प्रसारण लिंक का उपयोग करें।"
+      ],
+      "seoDescription": "प्रधान मंत्री एंडी बर्नहैम ने देश के लिए अपने नए 10-वर्षीय दृष्टिकोण के हिस्से के रूप में 2030 तक संसद के 700 साल पुराने ऊपरी सदन को बदलने के प्रस्ताव का अनाव"
+    },
+    "seoKeywords": [
+      "Video",
+      "US",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Burnham plan abolish"
+    ],
+    "trendingScore": 68
+  },
+  {
+    "id": "u-p-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networ-2026",
+    "slug": "u-p-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networ-2026",
+    "category": "india",
+    "region": "IN",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T19:53:06.000Z",
+    "updatedAt": "2026-12-17T22:22:49.127Z",
+    "factCheckedAt": "2026-12-17T22:22:49.127Z",
+    "image": "https://th-i.thgim.com/public/incoming/6tx74a/article71828630.ece/alternates/LANDSCAPE_1200/IMG_BL0709_Pulse_Lead_2_1_2PGGC0AI.jpg",
+    "author": {
+      "name": "The Hindu National Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "The Hindu National",
+    "sourcePlatform": "RSS News Wire",
+    "sourceUrl": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece",
+    "proofReferences": [
+      {
+        "label": "The Hindu National",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 39,
+    "tags": [
+      "India",
+      "Breaking"
+    ],
+    "en": {
+      "title": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+      "summary": "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur",
+      "takeaways": [
+        "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur",
+        "First Day First Show News and reviews from the world of cinema and streaming.",
+        "Primary source attribution: The Hindu National (RSS News Wire)."
+      ],
+      "body": [
+        "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur The View From India Looking at World Affairs from the Indian perspective.",
+        "First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Science For All The weekly newsletter from science writers takes the jargon out of science and puts the fun in!",
+        "This india development from The Hindu National carries direct relevance for readers following India, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Source & Attribution: This concise bilingual brief summarizes publicly available reporting from The Hindu National. For the complete original report, data tables, and primary documentation, follow the attributed source link below."
+      ],
+      "seoDescription": "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi"
+    },
+    "hi": {
+      "title": "ऊपर। नकली दवाओं पर कार्रवाई करें, आपूर्ति नेटवर्क का भंडाफोड़ करें",
+      "summary": "उत्तर प्रदेश खाद्य सुरक्षा एवं औषधि प्रशासन ने कहा कि इस कार्रवाई में उत्तर प्रदेश के नौ जिले शामिल हैं, जिनमें आगरा, लखनऊ, रायबरेली, वाराणसी, सहारनपुर, गोंडा, मेरठ, मोरादाबाद और कानपुर शामिल हैं।",
+      "takeaways": [
+        "उत्तर प्रदेश खाद्य सुरक्षा एवं औषधि प्रशासन ने कहा कि कार्रवाई में उत्तर प्रदेश के नौ जिले शामिल हैं, जिनमें आगरा, लखनऊ, रायबरेली, वाराणसी, सहारनपुर, गोंडा, मेरठ, मोरादाबाद और कानपुर शामिल हैं। सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं।",
+        "प्राथमिक स्रोत श्रेय: द हिंदू नेशनल (आरएसएस न्यूज़ वायर)।"
+      ],
+      "body": [
+        "उत्तर प्रदेश खाद्य सुरक्षा एवं औषधि प्रशासन ने कहा कि कार्रवाई में उत्तर प्रदेश के नौ जिलों को शामिल किया गया है, जिनमें आगरा, लखनऊ, रायबरेली, वाराणसी, सहारनपुर, गोंडा, मेरठ, मोरादाबाद और कानपुर शामिल हैं। विश्व मामलों को भारतीय परिप्रेक्ष्य में देखते हुए भारत का दृष्टिकोण।",
+        "सिनेमा और स्ट्रीमिंग की दुनिया से पहला दिन, पहला शो समाचार और समीक्षाएं। आज का कैश दिन की शीर्ष 5 प्रौद्योगिकी कहानियों का आपका डाउनलोड। विज्ञान सबके लिए विज्ञान लेखकों का साप्ताहिक समाचार पत्र विज्ञान से शब्दजाल को बाहर निकालता है और मनोरंजन को इसमें शामिल करता है!",
+        "द हिंदू नेशनल का यह भारत विकास भारत, नीतिगत बदलाव और सत्यापित अंतर्राष्ट्रीय रिपोर्टिंग पर नज़र रखने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "स्रोत और विशेषता: यह संक्षिप्त द्विभाषी संक्षिप्त विवरण द हिंदू नेशनल की सार्वजनिक रूप से उपलब्ध रिपोर्टिंग का सारांश देता है। संपूर्ण मूल रिपोर्ट, डेटा तालिकाओं और प्राथमिक दस्तावेज़ीकरण के लिए, नीचे दिए गए स्रोत लिंक का अनुसरण करें।"
+      ],
+      "seoDescription": "उत्तर प्रदेश खाद्य सुरक्षा एवं औषधि प्रशासन ने कहा कि इस कार्रवाई में उत्तर प्रदेश के नौ जिले शामिल हैं, जिनमें आगरा, लखनऊ, रायबरेली, वाराणसी, सहारनपुर, गोंडा"
+    },
+    "seoKeywords": [
+      "India",
+      "Breaking",
+      "India breaking news today",
+      "New Delhi news",
+      "India US relations",
+      "carry crackdown counterfeit"
+    ],
+    "trendingScore": 39
+  },
+  {
+    "id": "daycare-owner-arrested-after-deadly-pet-raccoon-attack-2026",
+    "slug": "daycare-owner-arrested-after-deadly-pet-raccoon-attack-2026",
+    "category": "video",
+    "region": "US",
+    "isBreaking": false,
+    "isFeatured": false,
+    "publishedAt": "2026-12-17T21:30:23.000Z",
+    "updatedAt": "2026-12-17T22:22:49.049Z",
+    "factCheckedAt": "2026-12-17T22:22:49.049Z",
+    "image": "https://i.ytimg.com/vi/7IXG-WQodTo/maxresdefault.jpg",
+    "videoId": "7IXG-WQodTo",
+    "author": {
+      "name": "NBC News US Video Desk",
+      "roleEn": "Verified Wire Correspondent",
+      "roleHi": "सत्यापित समाचार संवाददाता"
+    },
+    "source": "NBC News US Video",
+    "sourcePlatform": "YouTube Official Channel",
+    "sourceUrl": "https://www.youtube.com/shorts/7IXG-WQodTo",
+    "proofReferences": [
+      {
+        "label": "NBC News US Video",
+        "url": "https://www.youtube.com/shorts/7IXG-WQodTo"
+      }
+    ],
+    "readMinutes": 2,
+    "ratingValue": 4.8,
+    "ratingCount": 42,
+    "tags": [
+      "Video",
+      "US"
+    ],
+    "en": {
+      "title": "Daycare owner arrested after deadly pet raccoon attack",
+      "summary": "Bodycam video shows the moment Florida police tell a daycare owner a 4-month-old has died after being attacked by a pet raccoon. For more context and news coverage of the most important stories of our day, click here: Every day, NBC News helps people understand what’s happening and why it matters — through fact-based reporting, meaningful conversations, and powerful stories.",
+      "takeaways": [
+        "Bodycam video shows the moment Florida police tell a daycare owner a 4-month-old has died after being attacked by a pet raccoon.",
+        "From its leading news broadcasts — TODAY, NBC Nightly News, Meet the Press, and Dateline — to NBC News NOW, the 24/7 streaming news channel, plus chart-topping podcasts, the NBC News app, and NBCNews.com, NBC News keeps audiences informed and connected to the stories shaping our world.",
+        "Primary source attribution: NBC News US Video (YouTube Official Channel)."
+      ],
+      "body": [
+        "Bodycam video shows the moment Florida police tell a daycare owner a 4-month-old has died after being attacked by a pet raccoon. For more context and news coverage of the most important stories of our day, click here: Every day, NBC News helps people understand what’s happening and why it matters — through fact-based reporting, meaningful conversations, and powerful stories. Watch the full broadcast report from NBC News US Video in the embedded video player above for direct visual coverage and on-record commentary.",
+        "From its leading news broadcasts — TODAY, NBC Nightly News, Meet the Press, and Dateline — to NBC News NOW, the 24/7 streaming news channel, plus chart-topping podcasts, the NBC News app, and NBCNews.com, NBC News keeps audiences informed and connected to the stories shaping our world.",
+        "This video development from NBC News US Video carries direct relevance for readers following the United States, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.",
+        "Editorial Note: Video broadcasts are embedded via privacy-enhanced YouTube playback and attributed to NBC News US Video (YouTube Official Channel). Use the primary broadcast link below to view the original channel upload and full metadata."
+      ],
+      "seoDescription": "Bodycam video shows the moment Florida police tell a daycare owner a 4-month-old has died after being attacked by a pet raccoon. For more context and news cov"
+    },
+    "hi": {
+      "title": "पालतू रैकून के घातक हमले के बाद डेकेयर मालिक गिरफ्तार",
+      "summary": "बॉडीकैम वीडियो उस क्षण को दिखाता है जब फ्लोरिडा पुलिस एक डेकेयर मालिक को बताती है कि एक पालतू रैकून के हमले के बाद 4 महीने के बच्चे की मौत हो गई है। हमारे दिन की सबसे महत्वपूर्ण कहानियों के अधिक संदर्भ और समाचार कवरेज के लिए, यहां क्लिक करें: हर दिन, एनबीसी न्यूज लोगों को यह समझने में मदद करता है कि क्या हो रहा है और यह क्यों मायने रखता है - तथ्य-आधारित रिपोर्टिंग, सार्थक बातचीत और शक्तिशाली कहानियों के माध्यम से।",
+      "takeaways": [
+        "बॉडीकैम वीडियो उस क्षण को दिखाता है जब फ्लोरिडा पुलिस एक डेकेयर मालिक को बताती है कि एक पालतू रैकून के हमले के बाद 4 महीने के बच्चे की मौत हो गई है।",
+        "अपने प्रमुख समाचार प्रसारणों - टुडे, एनबीसी नाइटली न्यूज, मीट द प्रेस और डेटलाइन - से लेकर एनबीसी न्यूज नाउ, 24/7 स्ट्रीमिंग न्यूज चैनल, प्लस चार्ट-टॉपिंग पॉडकास्ट, एनबीसी न्यूज ऐप और एनबीसीन्यूज.कॉम तक, एनबीसी न्यूज दर्शकों को सूचित रखता है और हमारी दुनिया को आकार देने वाली कहानियों से जुड़ा रहता है।",
+        "प्राथमिक स्रोत श्रेय: एनबीसी न्यूज यूएस वीडियो (यूट्यूब आधिकारिक चैनल)।"
+      ],
+      "body": [
+        "बॉडीकैम वीडियो उस क्षण को दिखाता है जब फ्लोरिडा पुलिस एक डेकेयर मालिक को बताती है कि एक पालतू रैकून के हमले के बाद 4 महीने के बच्चे की मौत हो गई है। हमारे दिन की सबसे महत्वपूर्ण कहानियों के अधिक संदर्भ और समाचार कवरेज के लिए, यहां क्लिक करें: हर दिन, एनबीसी न्यूज लोगों को यह समझने में मदद करता है कि क्या हो रहा है और यह क्यों मायने रखता है - तथ्य-आधारित रिपोर्टिंग, सार्थक बातचीत और शक्तिशाली कहानियों के माध्यम से। प्रत्यक्ष दृश्य कवरेज और ऑन-रिकॉर्ड कमेंटरी के लिए ऊपर एम्बेडेड वीडियो प्लेयर में एनबीसी न्यूज यूएस वीडियो की पूरी प्रसारण रिपोर्ट देखें।",
+        "अपने प्रमुख समाचार प्रसारणों - टुडे, एनबीसी नाइटली न्यूज, मीट द प्रेस और डेटलाइन - से लेकर एनबीसी न्यूज नाउ, 24/7 स्ट्रीमिंग न्यूज चैनल, प्लस चार्ट-टॉपिंग पॉडकास्ट, एनबीसी न्यूज ऐप और एनबीसीन्यूज.कॉम तक, एनबीसी न्यूज दर्शकों को सूचित रखता है और हमारी दुनिया को आकार देने वाली कहानियों से जुड़ा रहता है।",
+        "एनबीसी न्यूज यूएस वीडियो का यह वीडियो विकास संयुक्त राज्य अमेरिका, नीति परिवर्तन और सत्यापित अंतरराष्ट्रीय रिपोर्टिंग का अनुसरण करने वाले पाठकों के लिए प्रत्यक्ष प्रासंगिकता रखता है। कवरेज को प्राथमिक रिपोर्ट के सीधे श्रेय के साथ तैयार किया गया है ताकि पाठक मुख्य निष्कर्षों के साथ-साथ मूल स्रोत रिकॉर्ड का निरीक्षण कर सकें।",
+        "संपादकीय नोट: वीडियो प्रसारण गोपनीयता-संवर्धित यूट्यूब प्लेबैक के माध्यम से एम्बेडेड होते हैं और इसका श्रेय एनबीसी न्यूज यूएस वीडियो (यूट्यूब आधिकारिक चैनल) को दिया जाता है। मूल चैनल अपलोड और पूर्ण मेटाडेटा देखने के लिए नीचे दिए गए प्राथमिक प्रसारण लिंक का उपयोग करें।"
+      ],
+      "seoDescription": "बॉडीकैम वीडियो उस क्षण को दिखाता है जब फ्लोरिडा पुलिस एक डेकेयर मालिक को बताती है कि एक पालतू रैकून के हमले के बाद 4 महीने के बच्चे की मौत हो गई है। हमारे दिन"
+    },
+    "seoKeywords": [
+      "Video",
+      "US",
+      "live news video reports",
+      "breaking news broadcasts",
+      "global news video updates",
+      "Daycare owner arrested"
+    ],
+    "trendingScore": 72
+  },
+  {
     "id": "us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-b-2026",
     "slug": "us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-b-2026",
     "category": "world",
@@ -1803,7 +2926,6 @@
       "seoDescription": "संयुक्त राष्ट्र सुरक्षा परिषद ने इजरायली सैनिकों के दक्षिणी सीरिया छोड़ने के आह्वान के बीच यूएनडीओएफ के जनादेश का विस्तार किया।"
     },
     "seoKeywords": [
-      "council",
       "World",
       "GLOBAL",
       "Breaking",
@@ -2635,7 +3757,6 @@
       "seoDescription": "1948 से अब तक लगभग 4,500 संयुक्त राष्ट्र शांति सैनिकों ने सेवा में अपनी जान गंवाई है - गोलान में इजरायली गोलीबारी के कारण बुधवार को चार। लेकिन जानबूझकर ब्लू ह"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -8121,7 +9242,6 @@
       "seoDescription": "अपनी वापसी के लिए समय सारिणी स्थापित करने के संयुक्त राष्ट्र सुरक्षा परिषद के फैसले के बाद, लेबनान में संयुक्त राष्ट्र अंतरिम बल (यूएनआईएफआईएल) दक्षिणी लेबनान"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -9624,7 +10744,6 @@
       "seoDescription": "मेट ने कहा कि संदेश अलार्म पैदा करने के लिए डिज़ाइन किए गए थे लेकिन शुरुआत में ऐसा कुछ भी नहीं था जिससे पता चले कि खतरे विश्वसनीय या वास्तविक थे।"
     },
     "seoKeywords": [
-      "real",
       "Europe",
       "EUROPE",
       "Breaking",
@@ -11063,7 +12182,6 @@
       "seoDescription": "गोलान में इजरायली हमले में चार संयुक्त राष्ट्र शांति सैनिकों के मारे जाने और 10 अन्य के घायल होने के एक दिन बाद, सुरक्षा परिषद ने गुरुवार को संयुक्त राष्ट्र ब"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -14300,7 +15418,6 @@
       "seoDescription": "वह कहती हैं कि सत्य, करुणा, अखंडता, जिम्मेदारी और सहयोग जैसे मूल्य व्यक्तिगत चरित्र को आकार देते हैं और एक बेहतर समाज की नींव रखते हैं और इन मूल्यों को घरों औ"
     },
     "seoKeywords": [
-      "real",
       "India",
       "Breaking",
       "India breaking news today",
@@ -14526,7 +15643,6 @@
       "seoDescription": "फ्रांस के राष्ट्रपति इमैनुएल मैक्रॉन ने गुरुवार को कहा कि उनकी सरकार 15 साल से कम उम्र के बच्चों के लिए सोशल मीडिया की पहुंच पर रोक लगाने के लिए एक संशोधित वि"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -15352,7 +16468,6 @@
       "seoDescription": "'खुदरा, आतिथ्य, चिकित्सा और स्वास्थ्य देखभाल और वरिष्ठ जीवन सहित विभिन्न रियल एस्टेट परिसंपत्ति वर्गों में ये वैश्विक निवेश पूछताछ चर्चा के विभिन्न चरणों में "
     },
     "seoKeywords": [
-      "real",
       "India",
       "Breaking",
       "India breaking news today",
@@ -21583,7 +22698,6 @@
       "seoDescription": "संयुक्त राष्ट्र सुरक्षा परिषद बुधवार को संयुक्त राष्ट्र का नेतृत्व करने के लिए एक उम्मीदवार पर सहमति बनाने में विफल रही, 11वें अनौपचारिक सर्वेक्षण के परिणाम स"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -30901,7 +32015,6 @@
       "seoDescription": "कलामस्सेरी में रिपोर्टर ब्रॉडकास्टिंग कंपनी प्राइवेट लिमिटेड के कार्यालय, वायनाड में ऑगस्टीन ब्रदर्स के पैतृक घर, पूर्व खेल मंत्री अब्दुरहिमान और पूर्व राज्य "
     },
     "seoKeywords": [
-      "council",
       "India",
       "Breaking",
       "India breaking news today",
@@ -34412,7 +35525,6 @@
       "seoDescription": "भारत के मुख्य न्यायाधीश सूर्यकांत की अध्यक्षता वाली तीन-न्यायाधीशों की पीठ ने कहा कि विस्तार अंतिम होगा, हालांकि महाराष्ट्र सरकार के लिए सॉलिसिटर जनरल तुषार म"
     },
     "seoKeywords": [
-      "real",
       "India",
       "Breaking",
       "India breaking news today",
@@ -34624,7 +35736,6 @@
       "seoDescription": "बुधवार का स्ट्रॉ पोल सुरक्षा परिषद के पांच स्थायी सदस्यों के बीच विभाजन को दर्शाता है।"
     },
     "seoKeywords": [
-      "council",
       "World",
       "GLOBAL",
       "Breaking",
@@ -34839,7 +35950,6 @@
       "seoDescription": "रियलिटी टीवी शो से 2015 में प्रसिद्धि पाने वाले सैम वुड पर अक्टूबर में दो घरेलू हिंसा अपराधों का आरोप लगाया गया था।"
     },
     "seoKeywords": [
-      "real",
       "Asia Pacific",
       "APAC",
       "Breaking",
@@ -35691,7 +36801,6 @@
       "seoDescription": "पिक्सर के \"अप\" का एक दृश्य दक्षिणी कैलिफोर्निया में दिखाया गया जब यूट्यूबर मिशेल खरे और उनके दल ने सैकड़ों हीलियम गुब्बारों का उपयोग करके 82 मील से अधिक दूरी "
     },
     "seoKeywords": [
-      "real",
       "Video",
       "US",
       "live news video reports",
@@ -37756,7 +38865,6 @@
       "seoDescription": "दक्षिणी सीरिया में संयुक्त राष्ट्र शांति सैनिकों पर एक घातक इजरायली हमले ने उनके मिशन के भविष्य पर सवाल खड़े कर दिए हैं, इससे ठीक एक दिन पहले संयुक्त राष्ट्र "
     },
     "seoKeywords": [
-      "council",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -40104,7 +41212,6 @@
       "seoDescription": "एनबीसी न्यूज नाउ लाइव है, ब्रेकिंग न्यूज की रिपोर्टिंग कर रहा है और वास्तविक समय में कहानियां विकसित कर रहा है। हम घटनास्थल पर हैं, दिन की सबसे महत्वपूर्ण कहा"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "US",
       "live news video reports",
@@ -40676,7 +41783,6 @@
       "seoDescription": "हिजबुल्लाह समर्थकों द्वारा कोस्टा ब्रावा लैंडफिल तक पहुंच को अवरुद्ध करने के बाद लेबनान की राजधानी में अपशिष्ट संग्रहण सेवाएं बाधित हो गईं। यह नाकाबंदी समूह स"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -44518,7 +45624,6 @@
       "seoDescription": "Did Donald Trump really tell Emmanuel Macron he had “absolutely no respect” for him at the G20 summit? A viral video purports to show the US president insulti"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -44946,7 +46051,6 @@
       "seoDescription": "Lawmakers in the parliament of Saxony-Anhalt voted in favor of a motion to terminate the state's public broadcasting treaties. What does Germany's far-right A"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "EUROPE",
       "live news video reports",
@@ -45371,7 +46475,6 @@
       "seoDescription": "Sheffield City Council say it will work to remove and preserve the club's original signage"
     },
     "seoKeywords": [
-      "council",
       "Europe",
       "EUROPE",
       "Breaking",
@@ -45514,7 +46617,6 @@
       "seoDescription": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government."
     },
     "seoKeywords": [
-      "council",
       "World",
       "GLOBAL",
       "Breaking",
@@ -53670,7 +54772,6 @@
       "seoDescription": "ऐसा प्रतीत होता है कि दुनिया के हर क्षेत्र में युद्ध बढ़ते जा रहे हैं, जिससे लाखों लोग प्रभावित हो रहे हैं क्योंकि स्थायी शांति समझौते स्थापित करने के प्रयास "
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -56363,7 +57464,6 @@
       "seoDescription": "हम भेड़ियों के साथ फ्रांस के जटिल संबंधों पर एक नज़र डालते हैं, एक बहुचर्चित विज्ञापन में एक एनिमेटेड भेड़िये की चर्चा से लेकर, ऐतिहासिक लोककथाओं तक, किसानों "
     },
     "seoKeywords": [
-      "real",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -56506,7 +57606,6 @@
       "seoDescription": "एक ब्रिटिश अदालत ने दो पत्रकारों को परेशान करने के लिए रॉबिन्सन को सजा सुनाई, जिसका असली नाम स्टीफन याक्सली-लेनन है।"
     },
     "seoKeywords": [
-      "real",
       "World",
       "GLOBAL",
       "Breaking",
@@ -60565,7 +61664,6 @@
       "seoDescription": "वरिष्ठ डॉक्टरों ने शारीरिक या मानसिक स्वास्थ्य पर सलाह लेने के लिए एआई का उपयोग करने वाले लोगों के बारे में अपनी \"वास्तविक चिंताओं\" के बारे में चेतावनी दी है।"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -65026,7 +66124,6 @@
       "seoDescription": "जबकि मियामी में जी20 शिखर सम्मेलन में अमेरिका ने कुछ प्रारंभिक व्यापार समझौतों पर हस्ताक्षर किए, चीन के साथ एक स्थायी समझौता अभी भी अधूरा है, व्यापार युद्ध वि"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -66589,7 +67686,6 @@
       "seoDescription": "जैसा कि रूढ़िवादी वार्षिक बैठक, अमेरिकाफेस्ट में इकट्ठा होते हैं, कुछ लोग सवाल कर रहे हैं कि क्या समूह नई राजनीतिक वास्तविकता को पूरा कर रहा है।"
     },
     "seoKeywords": [
-      "real",
       "Usa",
       "US",
       "Breaking",
@@ -66948,7 +68044,6 @@
       "seoDescription": "वित्तविहीन और संकटग्रस्त संयुक्त राष्ट्र को अब शीर्ष पर एक पद रिक्त होने का सामना करना पड़ रहा है। महासचिव का पद भरने के लिए 31 दिसंबर की समय सीमा नजदीक आने क"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -67731,7 +68826,6 @@
       "seoDescription": "बीजिंग के बयान में नेताओं के बीच संबंधों की सराहना की गई और ए.आई. का उल्लेख नहीं किया गया। व्हाइट हाउस ने रात्रिभोज का अपना विवरण जारी नहीं किया है।"
     },
     "seoKeywords": [
-      "real",
       "Usa",
       "US",
       "Breaking",
@@ -70505,7 +71599,6 @@
       "seoDescription": "यूरोपीय संघ और भारत ने दुनिया के सबसे बड़े मुक्त व्यापार क्षेत्रों में से एक बनाया है, जो लगभग दो अरब लोगों और वैश्विक अर्थव्यवस्था के पांचवें हिस्से को कवर क"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "EUROPE",
       "live news video reports",
@@ -77503,7 +78596,6 @@
       "seoDescription": "लेमे, जिसे चार साल पहले रियलिटी स्टार द्वारा सह-स्थापित किया गया था, महिलाओं के लिए कल्याण और आहार अनुपूरक तैयार करता है।"
     },
     "seoKeywords": [
-      "real",
       "Business",
       "GLOBAL",
       "Breaking",
@@ -78144,7 +79236,6 @@
       "seoDescription": "स्पेन में दोनों पक्षों के कोपा डेल रे मुकाबले से पहले स्टेडियम पहुंचते ही रियल ज़रागोज़ा के प्रशंसकों ने एफसी बार्सिलोना की टीम बस पर बोतलों और डिब्बों से हमल"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -78428,7 +79519,6 @@
       "seoDescription": "स्पेन में कोपा डेल रे मुकाबले से पहले रियल ज़ारागोज़ा के प्रशंसकों ने एफसी बार्सिलोना की टीम बस पर बोतलों और डिब्बों से हमला किया।"
     },
     "seoKeywords": [
-      "real",
       "World",
       "GLOBAL",
       "Breaking",
@@ -88827,8 +89917,6 @@
       "seoDescription": "सुरक्षा परिषद द्वारा पहली बार यह मानने के ग्यारह साल बाद कि युवाओं को स्थायी शांति के निर्माण में महत्वपूर्ण भूमिका निभानी है, राजदूत मंगलवार को इसका जायजा ले"
     },
     "seoKeywords": [
-      "council",
-      "real",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -91459,7 +92547,6 @@
       "seoDescription": "लीबिया में चुनावों के लिए लंबे समय से रुका हुआ रास्ता अगस्त में खुला, जब प्रतिद्वंद्वी गुटों ने दो साल के भीतर एकीकृत सरकार के तहत राष्ट्रपति और संसदीय चुनावो"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -97223,7 +98310,6 @@
       "seoDescription": "गाजा में एक फोटोग्राफर ने पट्टी में विस्थापित फिलिस्तीनी बच्चों की वास्तविकताओं, सपनों और इच्छाओं का दस्तावेजीकरण किया है।"
     },
     "seoKeywords": [
-      "real",
       "World",
       "GLOBAL",
       "Breaking",
@@ -97934,7 +99020,6 @@
       "seoDescription": "जर्मन चांसलर फ्रेडरिक मर्ज़ ने फ्लोरिडा में जी20 शिखर सम्मेलन में विश्व नेताओं के सामने यूक्रेन में रूस के युद्ध पर अपनी सबसे कड़ी फटकार लगाई। सोमवार को उनके "
     },
     "seoKeywords": [
-      "real",
       "Video",
       "EUROPE",
       "live news video reports",
@@ -98078,7 +99163,6 @@
       "seoDescription": "गाजा में एक फोटोग्राफर ने पट्टी में विस्थापित फिलिस्तीनी बच्चों की वास्तविकताओं, सपनों और इच्छाओं का दस्तावेजीकरण किया है। वह उन्हें केवल पीड़ितों के रूप में "
     },
     "seoKeywords": [
-      "real",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -100075,7 +101159,6 @@
       "seoDescription": "जी20 नेताओं को रूसी राष्ट्रपति व्लादिमीर पुतिन के वीडियो संबोधन के बाद, यूक्रेन में युद्ध समाप्त करने की मॉस्को की इच्छा और व्यापक शांति समझौते की संभावनाओं प"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -100933,7 +102016,6 @@
       "seoDescription": "हसन पिकर, ट्विच के सबसे बड़े राजनीतिक स्ट्रीमरों में से एक, अमेरिकी सपने को जीते थे। अब वह पूछ रहा है कि यह वास्तव में किसके लिए है।"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -107271,7 +108353,6 @@
       "seoDescription": "वैश्विक रासायनिक हथियार निगरानी संस्था के प्रमुख ने सोमवार को संयुक्त राष्ट्र सुरक्षा परिषद को बताया कि सीरियाई अधिकारियों को खान शायखुन पर घातक 2017 सरीन हमल"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -114977,7 +116058,6 @@
       "seoDescription": "क्या फ़्रांस - अपनी सारी महिमा में कल्याणकारी राज्य का पोस्टर बच्चा - वास्तव में अर्जेंटीना के जेवियर माइली को फ्रेंच रिवेरा का जवाब चुन सकता है? कान्स के मेय"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -115187,7 +116267,6 @@
       "seoDescription": "Western powers have welcomed Israel’s new government as a chance to realign relations."
     },
     "seoKeywords": [
-      "real",
       "World",
       "GLOBAL",
       "Breaking",
@@ -118398,7 +119477,6 @@
       "seoDescription": "रूसी हमले तेज़ हो रहे हैं, ड्रोन हमले तेज़ हो रहे हैं और नागरिकों पर हमले बढ़ रहे हैं और हताहतों की संख्या बढ़ रही है और व्यापक क्षति हो रही है। सुरक्षा परिषद"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -119328,7 +120406,6 @@
       "seoDescription": "व्यापार युद्धों से लेकर वास्तविक युद्धों और एआई द्वारा उत्पन्न जोखिमों तक, बीबीसी के फैसल इस्लाम ने जी20 शिखर सम्मेलन में मेज पर बड़े मुद्दों को उजागर किया।"
     },
     "seoKeywords": [
-      "real",
       "Business",
       "GLOBAL",
       "Breaking",
@@ -120108,7 +121185,6 @@
       "seoDescription": "चीनी राज्य प्रसारक सीसीटीवी ने कहा कि राष्ट्रपति शी जिनपिंग जी20 नेताओं के शिखर सम्मेलन और अपने अमेरिकी समकक्ष डोनाल्ड ट्रम्प के साथ उनकी बैठक से पहले रविवार "
     },
     "seoKeywords": [
-      "council",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -120608,7 +121684,6 @@
       "seoDescription": "वार्विकशायर काउंटी काउंसिल के स्वामित्व वाली इस पेंटिंग को पहले मूल की एक प्रति माना गया था।"
     },
     "seoKeywords": [
-      "council",
       "Entertainment",
       "GLOBAL",
       "Breaking",
@@ -126441,7 +127516,6 @@
       "seoDescription": "तेल के झटके और 100 के करीब गिरावट ने 2026 में रुपये को एक क्रूर सवारी दी - फिर भी साल के अंत तक, देर से उछाल और कमजोर वास्तविक विनिमय दर ने कुछ आशा की किरण प्"
     },
     "seoKeywords": [
-      "real",
       "Business",
       "India",
       "Breaking",
@@ -126942,7 +128016,6 @@
       "seoDescription": "आदिवासी समुदायों के बच्चों को प्रतिस्पर्धी कानून परीक्षाओं में बैठने के लिए प्रशिक्षित करने के लिए जिला कानूनी सेवा प्राधिकरण, वायनाड द्वारा 2019 में शुरू किए"
     },
     "seoKeywords": [
-      "council",
       "India",
       "Breaking",
       "India breaking news today",
@@ -128862,7 +129935,6 @@
       "seoDescription": "जर्मन चांसलर फ्रेडरिक मर्ज़ ने कहा, \"यह आपके प्रधान मंत्री के साथ हमेशा की तरह एक शानदार बैठक थी। मैंने वास्तव में इसका आनंद लिया, और हमारे बीच बहुत करीबी सहय"
     },
     "seoKeywords": [
-      "real",
       "India",
       "Breaking",
       "India breaking news today",
@@ -132336,7 +133408,6 @@
       "seoDescription": "मैनचेस्टर यूनाइटेड को क्रिसमस के दिन प्रीमियर लीग में सबसे नीचे रहने की वास्तविक संभावना का सामना करना पड़ रहा है।"
     },
     "seoKeywords": [
-      "real",
       "Sports",
       "GLOBAL",
       "Breaking",
@@ -132552,7 +133623,6 @@
       "seoDescription": "सर्बिया की सरकार ने सैन्य और रक्षा उद्योग सुविधाओं पर सुरक्षा बढ़ा दी है, क्योंकि यह जांच की जा रही है कि क्या तोड़फोड़ के कारण युद्ध सामग्री कारखाने में विना"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -136414,7 +137484,6 @@
       "seoDescription": "बायर्न म्यूनिख टोटेनहम हॉटस्पर के मिकी मूर के लिए एक कदम की योजना बना रहा है, रियल मैड्रिड के ट्रेंट अलेक्जेंडर-अर्नोल्ड बिक्री के लिए नहीं हैं और लिवरपूल ने "
     },
     "seoKeywords": [
-      "real",
       "Sports",
       "GLOBAL",
       "Breaking",
@@ -139039,7 +140108,6 @@
       "seoDescription": "आज, हम बीबीसी के महानिदेशक मैट ब्रिटिन के लॉरा के साथ बैठने के बाद बीबीसी को फंड कैसे दिया जाए, इस पर चल रही चर्चा पर नज़र डालेंगे। टीवी लाइसेंस को लोगों के क"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -141160,7 +142228,6 @@
       "seoDescription": "उप लोकायुक्त राजस्व, पुलिस, शहर नगर परिषद, वन और अन्य विभागों के अधिकारियों के साथ मालपे बीच और उसके आसपास की सुविधाओं का निरीक्षण कर रहे थे।"
     },
     "seoKeywords": [
-      "council",
       "India",
       "Breaking",
       "India breaking news today",
@@ -145210,7 +146277,6 @@
       "seoDescription": "बीबीसी बॉस ब्रिटिन का कहना है कि काउंसिल टैक्स तंत्र 'महान नहीं है'.. सत्यापित अपडेट के लिए ऊपर बीबीसी न्यूज़ वीडियो से आधिकारिक प्रसारण वीडियो रिपोर्ट देखें।"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -148694,7 +149760,6 @@
       "seoDescription": "रॉडनी टेलर उन 13 लोगों में से एक हैं, जिन्हें उच्च न्यायालय द्वारा अनुकंपा रिहाई के लिए अर्हता प्राप्त करने के बाद जेल वापसी का सामना करना पड़ता है। व्हाइट हा"
     },
     "seoKeywords": [
-      "real",
       "Usa",
       "US",
       "Breaking",
@@ -152465,7 +153530,6 @@
       "seoDescription": "समूह की विचारधारा यमन युद्ध में इसके अंतिम खेल को प्रकट करती है।"
     },
     "seoKeywords": [
-      "real",
       "World",
       "GLOBAL",
       "Breaking",
@@ -154167,7 +155231,6 @@
       "seoDescription": "आठ साल का यह बच्चा बोर्ड पर अपनी एकाग्रता और निर्णय लेने की क्षमता से शिक्षकों को प्रभावित कर रहा है। लेकिन क्वेटा, बलूचिस्तान में, संसाधनों की वास्तविक कमी ह"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "EUROPE",
       "live news video reports",
@@ -157921,7 +158984,6 @@
       "seoDescription": "एक यूट्यूब हस्ती ने विश्व रिकॉर्ड स्थापित करने के असफल प्रयास में 2009 की एनिमेटेड फिल्म से फ्लोटिंग होम को फिर से बनाया।"
     },
     "seoKeywords": [
-      "real",
       "Usa",
       "US",
       "Breaking",
@@ -162407,7 +163469,6 @@
       "seoDescription": "ला लीगा के लीडर बार्सा ने जीत से महरूम मलागा के सामने छह गोल दागे, जबकि फर्मिन लोपेज और गेब्रियल जीसस दोनों ने दो-दो गोल किए।"
     },
     "seoKeywords": [
-      "real",
       "World",
       "GLOBAL",
       "Breaking",
@@ -173981,7 +175042,6 @@
       "seoDescription": "यह दावा कि तालिबान ने महिलाओं के नाम मिटा दिए, ऑनलाइन तेजी से फैल गया। करीब से देखने पर पता चलता है कि क्या पुष्टि हुई है, क्या अप्रमाणित है और कहानी क्यों गू"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "EUROPE",
       "live news video reports",
@@ -175055,7 +176115,6 @@
       "seoDescription": "घटती संख्या पर चर्च की चिंता की पुष्टि करते हुए, केरल कैथोलिक बिशप काउंसिल के आधिकारिक प्रवक्ता फादर. थॉमस थारायिल ने सहमति व्यक्त की कि यह एक चिंताजनक मुद्दा"
     },
     "seoKeywords": [
-      "council",
       "India",
       "Breaking",
       "India breaking news today",
@@ -177840,7 +178899,6 @@
       "seoDescription": "तेलंगाना से लौटे तीन लोगों की मौत के बाद 19 नमूने परीक्षण के लिए भारतीय चिकित्सा अनुसंधान परिषद-राष्ट्रीय विषाणु विज्ञान संस्थान (आईसीएमआर-एनआईवी), पुणे भेजे "
     },
     "seoKeywords": [
-      "council",
       "India",
       "Breaking",
       "India breaking news today",
@@ -179772,7 +180830,6 @@
       "seoDescription": "पायलट जोनाथन ट्रैपे ने 'द चैलेंज क्लस्टर' लॉन्च किया, एक घर जिसमें 600 से अधिक हीलियम गुब्बारे बंधे थे।"
     },
     "seoKeywords": [
-      "real",
       "World",
       "GLOBAL",
       "Breaking",
@@ -185281,7 +186338,6 @@
       "seoDescription": "Canada has been the only G7 country without a dedicated foreign human-intelligence agency - until now."
     },
     "seoKeywords": [
-      "real",
       "Usa",
       "US",
       "Breaking",
@@ -187118,7 +188174,6 @@
       "seoDescription": "काउंसिल ऑन अमेरिकन-इस्लामिक रिलेशंस के अनुसार, 2026 में मस्जिदों या इस्लामिक स्कूलों के खिलाफ मुस्लिम विरोधी नफरत की घटनाओं में वृद्धि हुई थी।"
     },
     "seoKeywords": [
-      "council",
       "Usa",
       "US",
       "Breaking",
@@ -187475,7 +188530,6 @@
       "seoDescription": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service."
     },
     "seoKeywords": [
-      "real",
       "Asia Pacific",
       "APAC",
       "Breaking",
@@ -189255,7 +190309,6 @@
       "seoDescription": "इसकी तुलना 1998 की फिल्म 'द ट्रूमैन शो' के वास्तविक जीवन संस्करण से की गई है। एक डेनिश हास्य कलाकार को अनजाने में एक टीवी शो में शामिल कर लिया गया, उसने चार म"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "GLOBAL",
       "live news video reports",
@@ -191886,7 +192939,6 @@
       "seoDescription": "संयुक्त राष्ट्र महासचिव की भूमिका को अक्सर दुनिया में सबसे कठिन काम के रूप में वर्णित किया जाता है। इसका मतलब है 194 सदस्य देशों के एक संगठन को नेतृत्व प्रदान"
     },
     "seoKeywords": [
-      "council",
       "Video",
       "AFRICA",
       "live news video reports",
@@ -193153,7 +194205,6 @@
       "seoDescription": "रवि ने कहा कि ब्रिटिश शासन में भी ऐसे कानून नहीं थे. उन्होंने सुझाव दिया कि केवल 'बेरोजगार व्यक्ति' ही ऐसा कानून लाएगा"
     },
     "seoKeywords": [
-      "council",
       "India",
       "Breaking",
       "India breaking news today",
@@ -195874,7 +196925,6 @@
       "seoDescription": "एनबीसी न्यूज के मुख्य डेटा विश्लेषक स्टीव कोर्नैकी ने लुइसियाना हाउस अपवाह दौड़ (एलए-5 और एलए-6) से वास्तविक समय के वोटों की संख्या को तोड़ दिया, जबकि दर्शकों"
     },
     "seoKeywords": [
-      "real",
       "Video",
       "US",
       "live news video reports",
@@ -197530,7 +198580,6 @@
       "seoDescription": "5 मिनट पढ़ें अगले मूनवॉक सिमुलेशन के लिए तैयारी चल रही है (और पानी के नीचे) वैमानिकी के लिए शुरुआती मार्गदर्शिका चित्र 1: मैक संख्या बनाम ठहराव तापमान का ग्रा"
     },
     "seoKeywords": [
-      "real",
       "Science",
       "US",
       "Breaking",
@@ -199230,7 +200279,6 @@
       "seoDescription": "संयुक्त राष्ट्र सुरक्षा परिषद ने शुक्रवार को मध्य अफ्रीका में आतंक और अराजकता फैलाने वाले लॉर्ड्स रेजिस्टेंस आर्मी (एलआरए) और अन्य सशस्त्र समूहों के संकट से न"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -199447,7 +200495,6 @@
       "seoDescription": "एक दशक से अधिक समय के युद्ध के बाद बशर अल-असद शासन के पतन के दो साल बाद भी सीरिया शांति, मानवीय जरूरतों और नाजुक सुरक्षा परिदृश्य से जूझ रहा है। सुरक्षा परिषद"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -199818,7 +200865,6 @@
       "seoDescription": "ये हिल काउंसिल चुनाव अतीत से किस प्रकार भिन्न थे? 2019 से पहले इन पर्वतीय परिषदों की शक्तियाँ क्या थीं?"
     },
     "seoKeywords": [
-      "council",
       "India",
       "Breaking",
       "India breaking news today",
@@ -212074,7 +213120,6 @@
       "seoDescription": "डेनिश हास्य अभिनेता रासमस वॉलब्रिज को बताया गया कि वह एक वृत्तचित्र का विषय थे लेकिन यह एक विस्तृत शरारत थी।"
     },
     "seoKeywords": [
-      "real",
       "Europe",
       "EUROPE",
       "Breaking",
@@ -213784,7 +214829,6 @@
       "seoDescription": "छिटपुट घातक हिंसा, बढ़ते अफीम उत्पादन, बढ़ती भूख और तालिबान द्वारा महिलाओं और लड़कियों के खिलाफ भेदभावपूर्ण प्रतिबंधों को समाप्त करने की बढ़ती मांग के बीच, सं"
     },
     "seoKeywords": [
-      "council",
       "Developing Nations",
       "DEVELOPING",
       "Breaking",
@@ -214458,7 +215502,6 @@
       "seoDescription": "भूस्वामियों और किसानों ने अपशिष्ट अपराध के अन्य पीड़ितों को छूट देने में विफल रहने के लिए सरकार की आलोचना की है।"
     },
     "seoKeywords": [
-      "council",
       "Science",
       "GLOBAL",
       "Breaking",
@@ -219483,7 +220526,6 @@
       "seoDescription": "यह अधिक स्थिर और सुरक्षित हो सकता है, लेकिन कई सीरियाई लोगों का कहना है कि जीवन अब असद के शासनकाल की तुलना में कठिन है।"
     },
     "seoKeywords": [
-      "real",
       "world",
       "Global",
       "Archive",
@@ -220836,7 +221878,6 @@
       "seoDescription": "जैसे-जैसे अफ़्रीका का विकास हो रहा है, वैसे-वैसे उसके साथ व्यापार करने में बाहरी दिलचस्पी बढ़ती जा रही है। अफ्रीका में तुर्की का विस्तार सुरक्षा, वाणिज्यिक और"
     },
     "seoKeywords": [
-      "council",
       "Africa",
       "AFRICA",
       "Archive",
@@ -222423,7 +223464,6 @@
       "seoDescription": "संयुक्त राष्ट्र प्रमुख एंटोनियो गुटेरेस ने 31 दिसंबर को अपना कार्यकाल समाप्त होने से पहले कतर में शनिवार को कहा कि नए महासचिव का चयन करने में सुरक्षा परिषद की"
     },
     "seoKeywords": [
-      "council",
       "World",
       "GLOBAL",
       "Archive",
@@ -222804,7 +223844,6 @@
       "seoDescription": "मेक्सिको राज्य में चार महापौरों के साथ-साथ पुलिस प्रमुखों और पार्षदों को भी गिरफ्तार किया गया है।"
     },
     "seoKeywords": [
-      "council",
       "Americas",
       "AMERICAS",
       "Breaking",
@@ -223330,7 +224369,6 @@
       "seoDescription": "मतदाताओं ने नवंबर में ईरान युद्ध को एक केंद्रीय मुद्दा बनाया और 11 दिसंबर की फंडिंग की समय सीमा कांग्रेस के लिए प्रतिक्रिया देने का पहला मौका है। सावधानीपूर्व"
     },
     "seoKeywords": [
-      "council",
       "Usa",
       "US",
       "Archive",
@@ -223643,7 +224681,6 @@
       "seoDescription": "<a href=\" target=\"_blank\">G20 नेता मियामी जा रहे हैं। 2026 शिखर सम्मेलन से क्या उम्मीद करें</a> <font color=\"#6f6f6f\">शिकागो काउंसिल ऑन ग्लोबल अफेयर्स</font>"
     },
     "seoKeywords": [
-      "council",
       "World",
       "GLOBAL",
       "Archive",
