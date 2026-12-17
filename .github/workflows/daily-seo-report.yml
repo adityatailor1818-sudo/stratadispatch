@@ -77,5 +77,5 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
           GMAIL_USER: "adityataylor1818@gmail.com"
           REPORT_TO_EMAIL: "adityataylor1818@gmail.com"
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD || secrets.STRATADISPATCH }}
         run: node scripts/send-daily-report.mjs
