@@ -118,31 +118,113 @@
     });
   });
 
-  // World Languages Selector (Native EN/HI + Global Languages via Background Translator)
+  // World Languages Selector (Native EN/HI + Live DOM Batch Translator for All 16+ Global Languages)
   const worldLangSelect = document.getElementById('world-lang-select');
-  const loadGoogleTranslate = (targetCode) => {
-    if (!targetCode || targetCode === 'en' || targetCode === 'hi') return;
-    document.cookie = `googtrans=/${lang}/${targetCode}; path=/; max-age=2592000; SameSite=Lax`;
-    if (!document.getElementById('gt-script')) {
-      window.sdGoogleTranslateInit = function () {
-        if (window.google && window.google.translate) {
-          new window.google.translate.TranslateElement({
-            pageLanguage: lang,
-            autoDisplay: false
-          }, 'google_translate_element');
+  const RTL_LANGS = new Set(['ar', 'ur', 'fa', 'he']);
+  const originalTextMap = new WeakMap();
+
+  const collectTranslatableNodes = () => {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        const parent = node.parentElement;
+        if (!parent) return NodeFilter.FILTER_REJECT;
+        const tag = parent.tagName;
+        if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'NOSCRIPT' || tag === 'CODE' || tag === 'PRE' || tag === 'OPTION' || tag === 'SELECT') {
+          return NodeFilter.FILTER_REJECT;
         }
-      };
-      const s = document.createElement('script');
-      s.id = 'gt-script';
-      s.src = 'https://translate.google.com/translate_a/element.js?cb=sdGoogleTranslateInit';
-      s.async = true;
-      document.head.appendChild(s);
-    } else {
-      const combo = document.querySelector('.goog-te-combo');
-      if (combo) {
-        combo.value = targetCode;
-        combo.dispatchEvent(new Event('change'));
+        const txt = node.nodeValue;
+        if (!txt || !txt.trim() || txt.trim().length < 2) return NodeFilter.FILTER_REJECT;
+        if (/^[\d\s·•|/\\:;.,!?@#%^&*()_+=\-]+$/.test(txt.trim())) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
       }
+    });
+    const nodes = [];
+    let cur;
+    while ((cur = walker.nextNode())) {
+      if (!originalTextMap.has(cur)) originalTextMap.set(cur, cur.nodeValue);
+      nodes.push(cur);
+    }
+    return nodes;
+  };
+
+  const translateTextBatch = async (texts, targetCode) => {
+    const sep = '\n@@SD@@\n';
+    const joined = texts.join(sep);
+    const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${encodeURIComponent(lang)}&tl=${encodeURIComponent(targetCode)}&dt=t&q=${encodeURIComponent(joined)}`;
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const fullTranslated = Array.isArray(data?.[0]) ? data[0].map((p) => p[0] || '').join('') : '';
+    return fullTranslated.split(/\s*@@SD@@\s*/);
+  };
+
+  let translateStatusEl = null;
+  if (worldLangSelect && worldLangSelect.parentElement) {
+    translateStatusEl = document.createElement('p');
+    translateStatusEl.id = 'world-lang-status';
+    translateStatusEl.style.cssText = 'margin:6px 0 0;font-size:12px;color:var(--ink-muted);';
+    worldLangSelect.parentElement.appendChild(translateStatusEl);
+  }
+
+  const applyWorldTranslation = async (targetCode) => {
+    if (!targetCode || targetCode === 'en' || targetCode === 'hi') return;
+    document.documentElement.lang = targetCode;
+    document.documentElement.dir = RTL_LANGS.has(targetCode) ? 'rtl' : 'ltr';
+    if (translateStatusEl) translateStatusEl.textContent = `Translating to ${targetCode}...`;
+
+    const nodes = collectTranslatableNodes();
+    const uniqueTexts = [];
+    const seen = new Set();
+    for (const node of nodes) {
+      const orig = (originalTextMap.get(node) || node.nodeValue).trim();
+      if (orig && !seen.has(orig)) {
+        seen.add(orig);
+        uniqueTexts.push(orig);
+      }
+    }
+
+    const cacheKey = `sd_tr_${lang}_${targetCode}`;
+    let cache = {};
+    try { cache = JSON.parse(sessionStorage.getItem(cacheKey) || '{}'); } catch (_) {}
+
+    const missing = uniqueTexts.filter((t) => !cache[t]);
+    const batches = [];
+    let current = [];
+    let currentLen = 0;
+    for (const t of missing) {
+      if (currentLen + t.length > 1100 && current.length > 0) {
+        batches.push(current);
+        current = [];
+        currentLen = 0;
+      }
+      current.push(t);
+      currentLen += t.length + 8;
+    }
+    if (current.length > 0) batches.push(current);
+
+    try {
+      for (let i = 0; i < batches.length; i += 3) {
+        const chunk = batches.slice(i, i + 3);
+        await Promise.all(chunk.map(async (batch) => {
+          const out = await translateTextBatch(batch, targetCode);
+          batch.forEach((src, idx) => {
+            if (out[idx]) cache[src] = out[idx].trim();
+          });
+        }));
+      }
+      try { sessionStorage.setItem(cacheKey, JSON.stringify(cache)); } catch (_) {}
+      for (const node of nodes) {
+        const origRaw = originalTextMap.get(node) || node.nodeValue;
+        const trimmed = origRaw.trim();
+        if (cache[trimmed]) {
+          const lead = origRaw.match(/^\s*/)?.[0] || '';
+          const trail = origRaw.match(/\s*$/)?.[0] || '';
+          node.nodeValue = `${lead}${cache[trimmed]}${trail}`;
+        }
+      }
+      if (translateStatusEl) translateStatusEl.textContent = `Translated (${targetCode.toUpperCase()}) ✓`;
+    } catch (_) {
+      if (translateStatusEl) translateStatusEl.textContent = 'Translation unavailable right now.';
     }
   };
 
@@ -151,7 +233,7 @@
       const savedWorld = localStorage.getItem('sd_world_lang');
       if (savedWorld && savedWorld !== 'en' && savedWorld !== 'hi') {
         worldLangSelect.value = savedWorld;
-        loadGoogleTranslate(savedWorld);
+        applyWorldTranslation(savedWorld);
       } else {
         worldLangSelect.value = lang;
       }
@@ -170,7 +252,7 @@
         return;
       }
       try { localStorage.setItem('sd_world_lang', code); } catch (_) {}
-      loadGoogleTranslate(code);
+      applyWorldTranslation(code);
     });
   }
 
