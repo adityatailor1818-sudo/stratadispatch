@@ -400,78 +400,88 @@
     }, 300000);
   }
 
-  // Interactive 5-Star Reader Rating & Feedback
+  // Interactive Reader Reaction & Quick Feedback (100% On-Device Storage)
   const ratingWidget = document.getElementById('rating-widget');
   if (ratingWidget) {
     const slug = ratingWidget.getAttribute('data-slug');
-    const stars = ratingWidget.querySelectorAll('.star-btn');
+    const reactionBtns = ratingWidget.querySelectorAll('.reaction-btn');
     const feedbackBox = document.getElementById('rating-feedback');
     const submitBtn = document.getElementById('rating-submit');
     const statusEl = document.getElementById('rating-status');
-    const avgEl = document.getElementById('rating-avg');
-    const countEl = document.getElementById('rating-count');
-    let selected = 0;
+    let selectedReaction = '';
 
-    const paintStars = (val) => {
-      stars.forEach((btn) => {
-        const v = Number(btn.getAttribute('data-star'));
-        btn.classList.toggle('active', v <= val);
+    const paintReactions = (val) => {
+      reactionBtns.forEach((btn) => {
+        const active = btn.getAttribute('data-reaction') === val;
+        btn.classList.toggle('active', active);
+        btn.style.borderColor = active ? 'var(--accent)' : '';
+        btn.style.color = active ? 'var(--accent)' : '';
       });
     };
 
     try {
-      const saved = JSON.parse(localStorage.getItem(`sd_rating_${slug}`) || 'null');
-      if (saved && saved.stars) {
-        selected = saved.stars;
-        paintStars(selected);
+      const saved = JSON.parse(localStorage.getItem(`sd_reaction_${slug}`) || 'null');
+      if (saved && saved.reaction) {
+        selectedReaction = saved.reaction;
+        paintReactions(selectedReaction);
         if (statusEl) {
           statusEl.textContent = lang === 'hi'
-            ? `आपकी ${selected}★ रेटिंग सहेजी गई है। धन्यवाद!`
-            : `Your ${selected}★ rating is saved. Thank you!`;
+            ? `आपकी प्रतिक्रिया (${selectedReaction}) आपके डिवाइस पर सहेजी गई है।`
+            : `Your reaction (${selectedReaction}) is saved on your device.`;
         }
       }
     } catch (_) {}
 
-    stars.forEach((btn) => {
+    reactionBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        selected = Number(btn.getAttribute('data-star'));
-        paintStars(selected);
+        selectedReaction = btn.getAttribute('data-reaction') || '';
+        paintReactions(selectedReaction);
       });
     });
 
     if (submitBtn) {
-      submitBtn.addEventListener('click', async () => {
-        if (!selected) {
-          if (statusEl) statusEl.textContent = lang === 'hi' ? 'कृपया 1 से 5 स्टार चुनें।' : 'Please select 1 to 5 stars first.';
+      submitBtn.addEventListener('click', () => {
+        const comment = feedbackBox ? feedbackBox.value.trim() : '';
+        if (!selectedReaction && !comment) {
+          if (statusEl) statusEl.textContent = lang === 'hi' ? 'कृपया कोई प्रतिक्रिया चुनें या संदेश लिखें।' : 'Please choose a reaction or write a note first.';
           return;
         }
-        const comment = feedbackBox ? feedbackBox.value.trim() : '';
         try {
-          localStorage.setItem(`sd_rating_${slug}`, JSON.stringify({ stars: selected, comment }));
-        } catch (_) {}
-
-        try {
-          const res = await fetch('/api/rate', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ slug, rating: selected, comment, lang })
-          });
-          if (res.ok) {
-            const data = await res.json();
-            if (avgEl && data.ratingValue) avgEl.textContent = String(data.ratingValue);
-            if (countEl && data.ratingCount) countEl.textContent = String(data.ratingCount);
-          }
+          localStorage.setItem(`sd_reaction_${slug}`, JSON.stringify({ reaction: selectedReaction || 'note', comment, savedAt: new Date().toISOString() }));
         } catch (_) {}
 
         if (statusEl) {
           statusEl.textContent = lang === 'hi'
-            ? `धन्यवाद! आपकी ${selected}★ प्रतिक्रिया दर्ज की गई।`
-            : `Thank you! Your ${selected}★ reader feedback has been recorded.`;
+            ? 'धन्यवाद! आपकी प्रतिक्रिया आपके डिवाइस पर सुरक्षित रूप से सहेजी गई है (सर्वर पर कोई व्यक्तिगत डेटा नहीं भेजा गया)।'
+            : 'Saved on your device! Zero personal data was sent to our servers.';
         }
-        trackEvent('article_rating', { slug, rating: selected });
+        trackEvent('article_reaction', { slug, reaction: selectedReaction || 'note' });
         if (feedbackBox) feedbackBox.value = '';
       });
     }
+  }
+
+  // On-Device DPDP Data Erasure Button inside Settings
+  const clearLocalBtn = document.getElementById('clear-local-data-btn');
+  const clearLocalStatus = document.getElementById('clear-local-status');
+  if (clearLocalBtn) {
+    clearLocalBtn.addEventListener('click', () => {
+      try {
+        Object.keys(localStorage).forEach((k) => {
+          if (k.startsWith('sd_')) localStorage.removeItem(k);
+        });
+        document.cookie = 'sd_lang=; path=/; max-age=0';
+        document.cookie = 'googtrans=; path=/; max-age=0';
+        if (typeof window.gtag === 'function') {
+          window.gtag('consent', 'update', { analytics_storage: 'denied' });
+        }
+        if (clearLocalStatus) {
+          clearLocalStatus.textContent = lang === 'hi'
+            ? 'आपका पूरा लोकल डेटा और कुकी सहमति हटा दी गई है।'
+            : 'All on-device preferences & consent deleted.';
+        }
+      } catch (_) {}
+    });
   }
 
   // Copy Link
@@ -535,6 +545,9 @@
     if (!accepted) cookieBanner.classList.add('visible');
     cookieAccept.addEventListener('click', () => {
       try { localStorage.setItem('sd_cookie_ok', '1'); } catch (_) {}
+      if (typeof window.gtag === 'function') {
+        window.gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
       cookieBanner.classList.remove('visible');
     });
   }

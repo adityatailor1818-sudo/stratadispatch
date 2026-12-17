@@ -35,6 +35,7 @@ function main() {
     'hi/search/index.html',
     'sitemap.xml',
     'news-sitemap.xml',
+    'video-sitemap.xml',
     'robots.txt',
     'llms.txt',
     'llms-full.txt',

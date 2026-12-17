@@ -324,18 +324,18 @@ export const COMPLIANCE_PAGES = [
       title: 'Privacy Policy & DPDP Act Compliance',
       description: 'How StrataDispatch handles cookies, language preferences, reader feedback, Google AdSense notices, and India DPDP Act 2023 rights.',
       sections: [
-        { h: 'Data Minimization', p: 'StrataDispatch does not require account registration to read news. Language preference (sd_lang), light/dark theme (sd_theme), and cookie consent status are stored locally in your browser.' },
-        { h: 'India DPDP Act 2023 & Global Privacy Rights', p: `Under India's Digital Personal Data Protection (DPDP) Act and international privacy standards, you have the right to access, correct, or request deletion of any newsletter email or reader feedback submitted to ${BRAND.email}.` },
-        { h: 'Advertising & Cookies (Google AdSense)', p: 'When enabled, third-party vendors including Google may use cookies to serve relevant, non-intrusive advertisements. Users can manage personalized ad settings via Google Ads Settings or opt out at any time.' }
+        { h: '100% On-Device Data Storage (Zero Server PII)', p: 'StrataDispatch stores zero visitor personal data on our servers or databases. Your language preference (sd_lang), theme (sd_theme_mode), font size, cookie consent (sd_cookie_ok), and article reactions remain exclusively on your own device (browser localStorage).' },
+        { h: 'India DPDP Act 2023 Compliance & Consent', p: `Under India's Digital Personal Data Protection (DPDP) Act 2023, analytics cookies remain denied by default until you click "Accept & Continue". Data Fiduciary contact: ${BRAND.grievanceOfficer} (${BRAND.email}). You can withdraw consent or erase all on-device data anytime via Settings → Delete My On-Device Data.` },
+        { h: 'Children’s Privacy & Cross-Border Notice', p: 'StrataDispatch does not knowingly collect personal data from children under 18 (India DPDP) or under 13 (US COPPA). Any third-party embed (such as YouTube nocookie player or Google Analytics after consent) operates under its respective privacy terms.' }
       ]
     },
     hi: {
       title: 'गोपनीयता नीति और DPDP अधिनियम अनुपालन',
       description: 'StrataDispatch कुकीज़, भाषा प्राथमिकता, पाठक प्रतिक्रिया, Google AdSense और भारत DPDP अधिनियम 2023 अधिकारों की सुरक्षा कैसे करता है।',
       sections: [
-        { h: 'न्यूनतम डेटा संग्रह', p: 'समाचार पढ़ने के लिए किसी पंजीकरण की आवश्यकता नहीं है। आपकी भाषा पसंद (sd_lang), थीम (sd_theme) और कुकी सहमति केवल आपके ब्राउज़र में सुरक्षित रहती है।' },
-        { h: 'भारत DPDP अधिनियम 2023 अधिकार', p: `भारत के डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम के तहत आपको अपने न्यूज़लेटर ईमेल या पाठक प्रतिक्रिया को देखने, सुधारने या हटाने का पूरा अधिकार है। इसके लिए ${BRAND.email} पर संपर्क करें।` },
-        { h: 'विज्ञापन और कुकीज़ (Google AdSense)', p: 'Google सहित तृतीय-पक्ष विज्ञापन नेटवर्क गैर-बाधाकारी विज्ञापन दिखाने के लिए कुकीज़ का उपयोग कर सकते हैं। आप किसी भी समय अपनी ब्राउज़र या Google विज्ञापन सेटिंग से इन्हें नियंत्रित कर सकते हैं।' }
+        { h: 'न्यूनतम व 100% ऑन-डिवाइस डेटा (Zero Server PII)', p: 'StrataDispatch आपके सर्वर या डेटाबेस पर पाठकों का कोई भी व्यक्तिगत डेटा सेव नहीं करता। आपकी भाषा पसंद (sd_lang), थीम, फ़ॉन्ट आकार, कुकी सहमति और प्रतिक्रियाएं केवल आपके अपने डिवाइस (ब्राउज़र localStorage) पर सुरक्षित रहती हैं।' },
+        { h: 'भारत DPDP अधिनियम 2023 अनुपालन और सहमति', p: `भारत के डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम 2023 के अनुसार, जब तक आप कुकी बैनर पर "स्वीकार करें" नहीं दबाते, Analytics कुकीज़ बंद रहती हैं। डेटा फिड्यूशियरी संपर्क: ${BRAND.grievanceOfficer} (${BRAND.email})। आप Settings → मेरा लोकल डेटा हटाएं से कभी भी पूरा डेटा मिटा सकते हैं।` },
+        { h: 'बच्चों की गोपनीयता और तृतीय-पक्ष सेवाएं', p: 'हम 18 वर्ष से कम उम्र के बच्चों से जानबूझकर कोई व्यक्तिगत डेटा एकत्र नहीं करते। सहमति के बाद चलने वाला Google Analytics और YouTube nocookie प्लेयर अपनी संबंधित नीतियों के अंतर्गत कार्य करते हैं।' }
       ]
     }
   },
@@ -345,7 +345,7 @@ export const COMPLIANCE_PAGES = [
       title: 'Terms of Service & Legal Disclaimer',
       description: 'Terms of use, intellectual property rules, copyright respect, and editorial disclaimers for StrataDispatch.',
       sections: [
-        { h: 'Intellectual Property, Fair Attribution & DMCA Notice', p: `Original articles, bilingual summaries, and design assets on StrataDispatch are protected by copyright. Reports cite and link directly to primary public sources. For any copyright or DMCA takedown inquiry, email ${BRAND.email} for prompt 24-hour review.` },
+        { h: 'Intellectual Property, Fair Attribution & DMCA Safe-Harbor Policy', p: `StrataDispatch publishes concise curated summaries and bilingual translations with direct attribution links to original public sources. If you are a copyright owner and believe any summary or thumbnail infringes your rights, email ${BRAND.email} with: (1) identification of the copyrighted work, (2) the exact StrataDispatch URL, (3) your contact details, and (4) a good-faith authorization statement. Verified takedown requests are reviewed and removed within 24 hours, with counter-notice and repeat-infringer logs maintained.` },
         { h: 'General Information Disclaimer', p: 'News reports, market summaries, and policy coverage are provided for informational purposes only and do not constitute financial, medical, or legal advice.' },
         { h: 'User Conduct', p: 'Automated scraping that degrades server availability or abusive spam submissions through feedback forms are strictly prohibited.' }
       ]

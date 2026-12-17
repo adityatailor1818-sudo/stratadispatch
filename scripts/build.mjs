@@ -151,11 +151,21 @@ function renderShell({
   }).join('');
 
   const gaSnippet = GA_MEASUREMENT_ID
-    ? `<!-- Google Analytics 4 (GA4) -->
+    ? `<!-- Google Analytics 4 (GA4 · DPDP Act 2023 Consent-Aware) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    (function(){
+      var consentGranted = false;
+      try { consentGranted = localStorage.getItem('sd_cookie_ok') === '1'; } catch(e) {}
+      gtag('consent', 'default', {
+        analytics_storage: consentGranted ? 'granted' : 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+    })();
     gtag('js', new Date());
     gtag('config', '${escapeHtml(GA_MEASUREMENT_ID)}', { edition: '${lang}', anonymize_ip: true });
   </script>`
@@ -224,10 +234,6 @@ function renderShell({
         <button id="open-menu-btn" class="icon-btn" type="button" aria-label="${t.menu}">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
-        <button id="open-search-btn" class="search-trigger-pill" type="button" aria-label="${t.search}">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><line x1="20" y1="20" x2="16.4" y2="16.4"/></svg>
-          <span class="search-watermark">${t.search}</span>
-        </button>
       </div>
       <a class="brand-logo" href="/${lang}/">
         <span class="brand-mark">${BRAND.mark}</span>
@@ -249,14 +255,17 @@ function renderShell({
           </button>
           <div id="settings-panel" class="settings-panel" role="dialog" aria-label="${lang === 'hi' ? 'सेटिंग्स' : 'Reader Settings'}">
             <div class="settings-group">
-              <span class="settings-label">${lang === 'hi' ? 'भाषा चुनें (Language)' : 'Language'}</span>
+              <span class="settings-label" style="display:flex;align-items:center;gap:6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                ${lang === 'hi' ? 'भाषा चुनें (Language)' : 'Language'}
+              </span>
               <div class="seg-row" style="margin-bottom:8px;">
                 <a class="seg-btn ${lang === 'en' ? 'active' : ''}" href="${altEnPath}" data-set-lang="en" style="display:inline-flex;align-items:center;justify-content:center;">English</a>
                 <a class="seg-btn ${lang === 'hi' ? 'active' : ''}" href="${altHiPath}" data-set-lang="hi" style="display:inline-flex;align-items:center;justify-content:center;">हिन्दी (Hindi)</a>
               </div>
               <label class="sr-only" for="world-lang-select">All World Languages</label>
               <select id="world-lang-select" class="world-lang-select" style="width:100%;max-width:100%;height:36px;border-radius:8px;padding:0 10px;" aria-label="All World Languages">
-                <option value="en">🌐 English (Default)</option>
+                <option value="en">English (Default)</option>
                 <option value="hi">हिन्दी (Hindi)</option>
                 <option value="es">Español (Spanish)</option>
                 <option value="fr">Français (French)</option>
@@ -277,15 +286,30 @@ function renderShell({
               </select>
             </div>
             <div class="settings-group">
-              <span class="settings-label">${lang === 'hi' ? 'थीम (Theme)' : 'Appearance'}</span>
+              <span class="settings-label" style="display:flex;align-items:center;gap:6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+                ${lang === 'hi' ? 'थीम (Theme)' : 'Appearance'}
+              </span>
               <div class="seg-row">
-                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="light">☀️ ${lang === 'hi' ? 'लाइट' : 'Light'}</button>
-                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="dark">🌙 ${lang === 'hi' ? 'डार्क' : 'Dark'}</button>
-                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="auto">Auto</button>
+                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="light" style="display:inline-flex;align-items:center;justify-content:center;gap:5px;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/></svg>
+                  ${lang === 'hi' ? 'लाइट' : 'Light'}
+                </button>
+                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="dark" style="display:inline-flex;align-items:center;justify-content:center;gap:5px;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                  ${lang === 'hi' ? 'डार्क' : 'Dark'}
+                </button>
+                <button class="seg-btn" type="button" data-pref="sd_theme_mode" data-val="auto" style="display:inline-flex;align-items:center;justify-content:center;gap:5px;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  Auto
+                </button>
               </div>
             </div>
             <div class="settings-group">
-              <span class="settings-label">${lang === 'hi' ? 'फ़ॉन्ट आकार (Font Size)' : 'Text Size'}</span>
+              <span class="settings-label" style="display:flex;align-items:center;gap:6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                ${lang === 'hi' ? 'फ़ॉन्ट आकार (Font Size)' : 'Text Size'}
+              </span>
               <div class="seg-row">
                 <button class="seg-btn" type="button" data-pref="sd_font" data-val="md">A</button>
                 <button class="seg-btn" type="button" data-pref="sd_font" data-val="lg">A+</button>
@@ -293,18 +317,28 @@ function renderShell({
               </div>
             </div>
             <div class="settings-group">
-              <span class="settings-label">${lang === 'hi' ? 'लेआउट (Layout Density)' : 'Layout Density'}</span>
+              <span class="settings-label" style="display:flex;align-items:center;gap:6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                ${lang === 'hi' ? 'लेआउट (Layout Density)' : 'Layout Density'}
+              </span>
               <div class="seg-row">
                 <button class="seg-btn" type="button" data-pref="sd_density" data-val="comfortable">${lang === 'hi' ? 'आरामदायक' : 'Standard'}</button>
                 <button class="seg-btn" type="button" data-pref="sd_density" data-val="compact">${lang === 'hi' ? 'सघन' : 'Compact'}</button>
               </div>
             </div>
             <div class="settings-group">
-              <span class="settings-label">${lang === 'hi' ? 'ब्रेकिंग न्यूज़ बार' : 'Breaking Ticker'}</span>
-              <div class="seg-row">
-                <button class="seg-btn" type="button" data-pref="sd_ticker" data-val="show">${lang === 'hi' ? 'दिखाएं' : 'Show'}</button>
-                <button class="seg-btn" type="button" data-pref="sd_ticker" data-val="hide">${lang === 'hi' ? 'छुपाएं' : 'Hide'}</button>
-              </div>
+              <span class="settings-label" style="display:flex;align-items:center;gap:6px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                ${lang === 'hi' ? 'ऑन-डिवाइस गोपनीयता (DPDP)' : 'On-Device Privacy (DPDP)'}
+              </span>
+              <p style="margin:0 0 8px;font-size:12px;color:var(--ink-muted);line-height:1.45;">
+                ${lang === 'hi' ? 'आपकी पसंद केवल आपके डिवाइस पर सुरक्षित है (हमारे सर्वर पर नहीं)।' : 'Preferences stay 100% on your own device (zero server PII).'}
+              </p>
+              <button id="clear-local-data-btn" class="seg-btn" type="button" style="width:100%;display:inline-flex;align-items:center;justify-content:center;gap:6px;">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+                ${lang === 'hi' ? 'मेरा लोकल डेटा हटाएं' : 'Delete My On-Device Data'}
+              </button>
+              <p id="clear-local-status" style="margin:6px 0 0;font-size:12px;color:var(--success);"></p>
             </div>
           </div>
         </div>
@@ -1054,17 +1088,33 @@ function renderArticlePage(article, allArticles, lang) {
           ${(article.tags || []).map((tag) => `<a class="tag-chip" href="/${lang}/tag/${slugifyTag(tag)}/">#${escapeHtml(tag)}</a>`).join('')}
         </div>
 
-        <section id="rating-widget" class="rating-widget" data-slug="${article.slug}" aria-label="${t.rateTitle}">
+        <section id="rating-widget" class="rating-widget" data-slug="${article.slug}" aria-label="${lang === 'hi' ? 'पाठक प्रतिक्रिया' : 'Reader Reaction & Feedback'}">
           <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
-            <h2 style="margin:0;font-size:1.1rem;">${t.rateTitle}</h2>
+            <h2 style="margin:0;font-size:1.1rem;">${lang === 'hi' ? 'इस रिपोर्ट पर आपकी प्रतिक्रिया' : 'Reader Reaction & Quick Feedback'}</h2>
+            <span style="font-size:12px;color:var(--ink-muted);">${lang === 'hi' ? 'ऑन-डिवाइस सहेजा गया' : 'Saved on your device'}</span>
           </div>
-          <p style="margin:4px 0 10px;font-size:13.5px;color:var(--ink-muted);">${t.rateSubtitle}</p>
-          <div class="rating-stars" role="group" aria-label="Star rating">
-            ${[1, 2, 3, 4, 5].map((n) => `<button class="star-btn" type="button" data-star="${n}" aria-label="${n} stars">★</button>`).join('')}
+          <p style="margin:4px 0 12px;font-size:13.5px;color:var(--ink-muted);">${t.rateSubtitle}</p>
+          <div class="reaction-pills" role="group" aria-label="Reader reaction" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+            <button class="btn-outline reaction-btn" type="button" data-reaction="helpful" style="display:inline-flex;align-items:center;gap:6px;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+              ${lang === 'hi' ? 'उपयोगी' : 'Helpful'}
+            </button>
+            <button class="btn-outline reaction-btn" type="button" data-reaction="insightful" style="display:inline-flex;align-items:center;gap:6px;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"/></svg>
+              ${lang === 'hi' ? 'जानकारीपूर्ण' : 'Insightful'}
+            </button>
+            <button class="btn-outline reaction-btn" type="button" data-reaction="balanced" style="display:inline-flex;align-items:center;gap:6px;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              ${lang === 'hi' ? 'संतुलित' : 'Balanced'}
+            </button>
+            <button class="btn-outline reaction-btn" type="button" data-reaction="correction" style="display:inline-flex;align-items:center;gap:6px;">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+              ${lang === 'hi' ? 'त्रुटि रिपोर्ट करें' : 'Report Error'}
+            </button>
           </div>
           <label class="sr-only" for="rating-feedback">Feedback</label>
           <textarea id="rating-feedback" placeholder="${t.ratePlaceholder}"></textarea>
-          <button id="rating-submit" class="btn-primary" type="button">${t.rateSubmit}</button>
+          <button id="rating-submit" class="btn-primary" type="button">${lang === 'hi' ? 'प्रतिक्रिया सहेजें' : 'Save Feedback'}</button>
           <p id="rating-status" style="margin:8px 0 0;font-size:13px;color:var(--success);"></p>
         </section>
       </article>
@@ -1229,6 +1279,24 @@ ${urls.join('\n')}
 ${newsItems}
 </urlset>`);
 
+  const videoArticles = articles.filter((a) => Boolean(a.videoId)).slice(0, 500);
+  const videoItems = videoArticles.map((a) => `  <url>
+    <loc>${SITE_URL}/en/news/${a.slug}/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/${escapeHtml(a.videoId)}/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>${escapeHtml(a.en.title)}</video:title>
+      <video:description>${escapeHtml(a.en.summary)}</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/${escapeHtml(a.videoId)}</video:player_loc>
+      <video:publication_date>${a.publishedAt}</video:publication_date>
+    </video:video>
+  </url>`).join('\n');
+
+  writeOut('video-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+${videoItems}
+</urlset>`);
+
   const aiCrawlers = [
     'GPTBot',
     'OAI-SearchBot',
@@ -1254,6 +1322,7 @@ ${crawlerRules}
 
 Sitemap: ${SITE_URL}/sitemap.xml
 Sitemap: ${SITE_URL}/news-sitemap.xml
+Sitemap: ${SITE_URL}/video-sitemap.xml
 `);
 
   const topEn = sortArticlesForEdition(articles, 'en').slice(0, 25);
