@@ -128,6 +128,7 @@ jobs:
 
       - name: Send Instant Live Update Email to Gmail (with 3x Auto-Retry)
         if: steps.check_news.outputs.changed == 'true'
+        continue-on-error: true
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
           REPORT_MODE: "live_update"
