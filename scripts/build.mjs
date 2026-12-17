@@ -389,14 +389,14 @@ function renderShell({
         </ul>
       </div>
       <div>
-        <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;">${t.distributionTitle}</h3>
+        <h3 style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 10px;">${lang === 'hi' ? 'अन्वेषण और संग्रह' : 'Explore &amp; Archives'}</h3>
         <ul class="footer-links">
           <li><a href="/${lang}/search/">${t.searchPageTitle}</a></li>
-          <li><a href="/rss.xml">English RSS Feed</a></li>
-          <li><a href="/rss-hi.xml">हिन्दी RSS फ़ीड</a></li>
-          <li><a href="/news-sitemap.xml">Google News Sitemap</a></li>
-          <li><a href="/sitemap.xml">XML Sitemap</a></li>
-          <li><a href="${BRAND.whatsappChannel}" target="_blank" rel="noopener">${t.whatsappBtn}</a></li>
+          <li><a href="/${lang}/page/2/">${lang === 'hi' ? 'समाचार संग्रह — पेज 2' : 'News Archive — Page 2'}</a></li>
+          <li><a href="/${lang}/page/3/">${lang === 'hi' ? 'समाचार संग्रह — पेज 3' : 'News Archive — Page 3'}</a></li>
+          <li><a href="/${lang}/category/video/">${escapeHtml(getCatLabel('video', lang))}</a></li>
+          <li><a href="/${lang}/category/business/">${escapeHtml(getCatLabel('business', lang))}</a></li>
+          <li><a href="/${lang}/category/technology/">${escapeHtml(getCatLabel('technology', lang))}</a></li>
         </ul>
       </div>
     </div>
