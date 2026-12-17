@@ -46,7 +46,9 @@
     });
   };
   refreshTimestamps();
-  setInterval(refreshTimestamps, 60000);
+  setInterval(() => {
+    if (!document.hidden) refreshTimestamps();
+  }, 60000);
 
   // Settings Menu & Preferences (Theme, Font Size, Layout Density, Breaking Bar)
   const settingsBtn = document.getElementById('settings-btn');
@@ -386,6 +388,7 @@
     const initialBuild = buildMeta.getAttribute('content');
     refreshToast.addEventListener('click', () => window.location.reload());
     setInterval(async () => {
+      if (document.hidden) return;
       try {
         const res = await fetch(`/latest.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) return;
