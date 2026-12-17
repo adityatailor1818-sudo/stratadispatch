@@ -319,21 +319,34 @@ async function rewriteWithGemini(item) {
 STRICT FACTUALITY & PROOF VERIFICATION RULES:
 1. Preserve EVERY verified fact, statistic, date, location, organization, person's full name, and direct quote from the source context below.
 2. NEVER invent, guess, or extrapolate any fact, quote, or number not explicitly present in the source.
-3. Produce crisp, authoritative, neutral BBC-style journalism in BOTH Global English and natural Hindi (Devanagari).
-4. GEO CITABILITY RULES: Write an answer-first 40-60 word summary that directly states WHO, WHAT, WHEN, WHERE, and verified numbers. Use explicit entity names (avoid ambiguous pronouns), and make each takeaway a self-contained verifiable fact.
+3. Produce comprehensive, authoritative, BBC-style long-form journalism (350–550 words across 4–6 rich paragraphs) in BOTH Global English and natural Hindi (Devanagari).
+4. GEO CITABILITY & DEPTH RULES:
+   - Write an answer-first 45–60 word summary that directly states WHO, WHAT, WHEN, WHERE, and verified numbers with explicit entity names.
+   - Make "takeaways" 3 DISTINCT, non-overlapping factual points (do NOT repeat the summary verbatim).
+   - Structure "body" into 4–5 substantial paragraphs: (1) Lead developments & verified facts, (2) Historical/policy or market background & context, (3) Stakeholder reactions, official details, or regional/global impact (India/US/Global), (4) What to watch next / broader implications.
 5. Return ONLY valid JSON matching this schema:
 {
   "en": {
     "title": "Crisp factual headline (max 14 words)",
-    "summary": "Self-contained 40-60 word answer-first summary deck with explicit entity names and verified numbers",
-    "takeaways": ["Verified self-contained fact 1", "Verified self-contained fact 2", "Verified self-contained fact 3"],
-    "body": ["Lead paragraph with verified facts", "Context paragraph", "Verified detail or quote paragraph"]
+    "summary": "Self-contained 45-60 word answer-first summary deck with explicit entity names and verified numbers",
+    "takeaways": ["Distinct verified fact 1", "Distinct verified fact 2", "Distinct verified fact 3"],
+    "body": [
+      "Lead paragraph with core verified facts and figures (65-100 words)",
+      "Background and context paragraph explaining why this development matters (75-110 words)",
+      "Detailed breakdown of key stakeholders, statements, or regional/economic impact (75-110 words)",
+      "Forward-looking outlook and verified next steps to watch (65-95 words)"
+    ]
   },
   "hi": {
     "title": "सटीक और स्पष्ट हिंदी शीर्षक",
-    "summary": "1-2 वाक्यों का सटीक सारांश",
-    "takeaways": ["सत्यापित तथ्य 1", "सत्यापित तथ्य 2", "सत्यापित तथ्य 3"],
-    "body": ["मुख्य तथ्यात्मक पैराग्राफ", "संदर्भ पैराग्राफ", "विवरण पैराग्राफ"]
+    "summary": "45-60 शब्दों का सटीक और तथ्यात्मक सारांश",
+    "takeaways": ["अलग सत्यापित तथ्य 1", "अलग सत्यापित तथ्य 2", "अलग सत्यापित तथ्य 3"],
+    "body": [
+      "मुख्य तथ्यात्मक पैराग्राफ (65-100 शब्द)",
+      "पृष्ठभूमि और संदर्भ पैराग्राफ (75-110 शब्द)",
+      "प्रमुख प्रभाव, प्रतिक्रिया और क्षेत्रीय/आर्थिक विवरण (75-110 शब्द)",
+      "आगामी घटनाक्रम और निष्कर्ष पैराग्राफ (65-95 शब्द)"
+    ]
   },
   "tags": ["Tag1", "Tag2", "Tag3"]
 }
@@ -375,27 +388,39 @@ async function buildFactualBilingualStory(item) {
     .map((p) => cleanEditorialText(p))
     .filter((p) => p.length > 45);
 
+  const descSentences = rawDescClean ? splitSentences(rawDescClean) : [];
+  const paraSentences = cleanedParas.flatMap((p) => splitSentences(p));
+  const distinctSentences = [...new Set([...descSentences, ...paraSentences])];
+
+  const catLabel = (item.sourceMeta.category || 'world').replace(/-/g, ' ');
+  const regionName = item.sourceMeta.region === 'IN' ? 'India' : item.sourceMeta.region === 'US' ? 'the United States' : 'global markets and diplomacy';
+
+  const leadBrief = distinctSentences.slice(0, 2).join(' ') || `${cleanTitle}.`;
+  const detailBrief = distinctSentences.slice(2, 5).join(' ');
+  const contextBrief = `This ${catLabel} development from ${item.sourceMeta.name} carries direct relevance for readers following ${regionName}, policy shifts, and verified international reporting. Coverage is curated with direct attribution to the primary report so readers can inspect the original source record alongside key takeaways.`;
+
   const bodyParas = item.videoId
     ? [
-        rawDescClean && rawDescClean.length > 45
-          ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 240)
-          : `${cleanTitle}. Watch the official broadcast video report from ${item.sourceMeta.name} above for verified updates.`,
-        `Broadcast report attributed to ${item.sourceMeta.name}. Watch directly in the player above or use the YouTube button below to open the original channel broadcast.`
+        `${leadBrief} Watch the full broadcast report from ${item.sourceMeta.name} in the embedded video player above for direct visual coverage and on-record commentary.`,
+        detailBrief || `In this video dispatch, ${item.sourceMeta.name} examines the core timeline, verified figures, and immediate developments surrounding ${cleanTitle}.`,
+        contextBrief,
+        `Editorial Note: Video broadcasts are embedded via privacy-enhanced YouTube playback and attributed to ${item.sourceMeta.name} (${item.sourceMeta.platform || 'YouTube News'}). Use the primary broadcast link below to view the original channel upload and full metadata.`
       ]
     : [
-        rawDescClean && rawDescClean.length > 45
-          ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 240)
-          : (cleanedParas[0] ? splitSentences(cleanedParas[0]).slice(0, 2).join(' ') : cleanTitle),
-        `Verified brief attributed to ${item.sourceMeta.name}. Read the full primary report via the source proof link below.`
+        leadBrief,
+        detailBrief || `Reporting attributed to ${item.sourceMeta.name} outlines the primary facts, official statements, and verified timeline behind ${cleanTitle}.`,
+        contextBrief,
+        `Source & Attribution: This concise bilingual brief summarizes publicly available reporting from ${item.sourceMeta.name}. For the complete original report, data tables, and primary documentation, follow the attributed source link below.`
       ];
 
-  const summary = rawDescClean && rawDescClean.length > 35
-    ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 220)
-    : bodyParas[0].slice(0, 220);
+  const summary = rawDescClean && rawDescClean.length > 45
+    ? splitSentences(rawDescClean).slice(0, 2).join(' ') || rawDescClean.slice(0, 240)
+    : bodyParas[0].slice(0, 240);
 
   const takeaways = [
-    ...splitSentences(bodyParas.join(' ')).slice(0, 2),
-    `Fact-checked against primary dispatch from ${item.sourceMeta.name}.`
+    distinctSentences[0] || `${cleanTitle} reported by ${item.sourceMeta.name}.`,
+    distinctSentences[2] || `Covers key ${catLabel} developments affecting ${regionName}.`,
+    `Primary source attribution: ${item.sourceMeta.name} (${item.sourceMeta.platform || 'News Wire'}).`
   ].slice(0, 3);
 
   const [hiTitle, hiSummary, hiBodyJoined, hiTakeawaysJoined] = await Promise.all([
