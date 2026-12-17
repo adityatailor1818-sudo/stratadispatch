@@ -125,3 +125,13 @@ jobs:
             [ "$attempt" -eq 3 ] && echo "IndexNow ping failed after 3 retries"
             sleep 10
           done
+
+      - name: Send Instant Live Update Email to Gmail (with 3x Auto-Retry)
+        if: steps.check_news.outputs.changed == 'true'
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://stratadispatch.vercel.app' }}
+          REPORT_MODE: "live_update"
+          GMAIL_USER: "adityataylor1818@gmail.com"
+          REPORT_TO_EMAIL: "adityataylor1818@gmail.com"
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: node scripts/send-daily-report.mjs

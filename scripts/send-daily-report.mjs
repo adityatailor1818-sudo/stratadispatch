@@ -19,6 +19,8 @@ function loadJson(rel, fallback) {
   return fallback;
 }
 
+const REPORT_MODE = (process.env.REPORT_MODE || 'daily_seo').trim();
+
 function buildReportBody() {
   const articles = loadJson('data/articles.json', []);
   const seo = loadJson('data/seo-keywords.json', { coreKeywords: [], updatedAt: '' });
@@ -33,11 +35,20 @@ function buildReportBody() {
     .map(([k, v]) => `  - ${k}: ${v}`)
     .join('\n');
 
+  const latestHeadlines = articles
+    .slice(0, 5)
+    .map((a) => `  - ${a.en.title}\n    ${SITE_URL}/en/news/${a.slug}/`)
+    .join('\n');
+
   const topKeywords = (seo.coreKeywords || []).slice(0, 10).join(', ');
-  const subject = `StrataDispatch Daily SEO & Live Report — ${now.toISOString().slice(0, 10)} (${articles.length} Articles)`;
+  const subject = REPORT_MODE === 'live_update'
+    ? `StrataDispatch Live Update — ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC (${articles.length} Articles)`
+    : `StrataDispatch Daily SEO & Live Report — ${now.toISOString().slice(0, 10)} (${articles.length} Articles)`;
 
   const body = [
-    `StrataDispatch Daily Automated SEO & Website Report`,
+    REPORT_MODE === 'live_update'
+      ? `StrataDispatch Live Website Update Notification`
+      : `StrataDispatch Daily Automated SEO & Website Report`,
     `Date (UTC): ${now.toISOString()}`,
     `Website URL: ${SITE_URL}`,
     ``,
@@ -46,17 +57,20 @@ function buildReportBody() {
     `- New Stories Published (Last 24h): ${recent24h.length}`,
     `- Latest Story Timestamp: ${articles[0]?.publishedAt || 'N/A'}`,
     ``,
-    `2. DAILY SEO & DISCOVERY STATUS`,
+    `2. LATEST PUBLISHED HEADLINES`,
+    latestHeadlines,
+    ``,
+    `3. DAILY SEO & DISCOVERY STATUS`,
     `- SEO Optimizer Last Run: ${seo.updatedAt || now.toISOString()}`,
     `- Active Trending Keywords: ${topKeywords || 'Core USA & Global News'}`,
-    `- Sitemaps: ${SITE_URL}/sitemap.xml & ${SITE_URL}/news-sitemap.xml`,
+    `- Sitemaps: ${SITE_URL}/sitemap.xml, ${SITE_URL}/news-sitemap.xml, ${SITE_URL}/video-sitemap.xml`,
     `- AI / GEO Index: ${SITE_URL}/llms.txt & ${SITE_URL}/llms-full.txt`,
     ``,
-    `3. CATEGORY COVERAGE`,
+    `4. CATEGORY COVERAGE`,
     catLines,
     ``,
-    `4. SECURITY & AUTOMATION`,
-    `- Cloud Pipeline: GitHub Actions (15-Min Auto-News + Daily SEO + 3x Auto-Retry)`,
+    `5. SECURITY & AUTOMATION`,
+    `- Cloud Pipeline: GitHub Actions (15-Min Auto-News + Instant Update Email + Daily SEO + 3x Auto-Retry)`,
     `- Security Headers: CSP (form-action 'self'), HSTS, CORP (same-site), XFO, security.txt`,
     `- Status: Automated cloud operations running independently (no PC or Antigravity login required).`
   ].join('\n');
