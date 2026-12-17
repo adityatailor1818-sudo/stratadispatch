@@ -181,8 +181,6 @@ function renderShell({
   ${gaSnippet}
   <meta name="description" content="${escapeHtml(description)}">
   ${GOOGLE_SITE_VERIFICATION ? `<meta name="google-site-verification" content="${escapeHtml(GOOGLE_SITE_VERIFICATION)}">` : ''}
-  <meta name="keywords" content="${escapeHtml(metaKeywords)}">
-  <meta name="news_keywords" content="${escapeHtml(metaKeywords)}">
   <meta name="geo.region" content="${lang === 'hi' ? 'IN' : 'US'}">
   <meta name="robots" content="${robotsMeta}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -1042,7 +1040,7 @@ function renderArticlePage(article, allArticles, lang) {
           <figcaption style="font-size:12.5px;color:var(--ink-muted);margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
             <span>${t.source}: ${escapeHtml(article.source)}</span>
             ${article.videoId && safeSourceUrl
-              ? `<a class="btn-outline" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer" style="min-height:34px;padding:4px 12px;font-size:12.5px;">${t.watchYoutube}</a>`
+              ? `<a class="btn-outline" href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer nofollow" style="min-height:34px;padding:4px 12px;font-size:12.5px;">${t.watchYoutube}</a>`
               : ''}
           </figcaption>
         </figure>
@@ -1066,7 +1064,7 @@ function renderArticlePage(article, allArticles, lang) {
             <div style="grid-column:1 / -1;">
               <strong>${t.proofLabel}:</strong>
               ${safeSourceUrl
-                ? `<a href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:var(--link);text-decoration:underline;">${escapeHtml(article.source)} — ${article.videoId ? t.watchYoutube : t.openProofReport}</a>`
+                ? `<a href="${escapeHtml(safeSourceUrl)}" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--link);text-decoration:underline;">${escapeHtml(article.source)} — ${article.videoId ? t.watchYoutube : t.openProofReport}</a>`
                 : escapeHtml(article.source)}
             </div>
           </div>
@@ -1161,8 +1159,8 @@ function renderArticlePage(article, allArticles, lang) {
 
   return renderShell({
     lang,
-    title: `${loc.title} — ${BRAND.name}`,
-    description: loc.seoDescription || loc.summary,
+    title: `${truncateHeadline(loc.title, 60)} — ${BRAND.name}`,
+    description: truncateHeadline(loc.seoDescription || loc.summary, 155),
     canonicalPath: `/${lang}/news/${article.slug}/`,
     altEnPath: `/en/news/${article.slug}/`,
     altHiPath: `/hi/news/${article.slug}/`,
