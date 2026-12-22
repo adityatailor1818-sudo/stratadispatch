@@ -112,6 +112,7 @@ function renderShell({
   ogType = 'website',
   ogImage = `${SITE_URL}/assets/covers/og-default.svg`,
   robotsMeta = 'index, follow, max-image-preview:large, max-snippet:-1',
+  extraMetaHtml = '',
   jsonLd = [],
   breakingArticles = [],
   bodyHtml
@@ -157,10 +158,10 @@ function renderShell({
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     (function(){
-      var consentGranted = false;
-      try { consentGranted = localStorage.getItem('sd_cookie_ok') === '1'; } catch(e) {}
+      var optedOut = false;
+      try { optedOut = localStorage.getItem('sd_cookie_ok') === '0'; } catch(e) {}
       gtag('consent', 'default', {
-        analytics_storage: consentGranted ? 'granted' : 'denied',
+        analytics_storage: optedOut ? 'denied' : 'granted',
         ad_storage: 'denied',
         ad_user_data: 'denied',
         ad_personalization: 'denied'
@@ -208,6 +209,7 @@ function renderShell({
   <meta name="twitter:title" content="${escapeHtml(title)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${ogImage}">
+  ${extraMetaHtml}
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -856,7 +858,7 @@ function renderTagPage(articles, tagInfo, lang) {
     canonicalPath: `/${lang}/tag/${tagInfo.slug}/`,
     altEnPath: `/en/tag/${tagInfo.slug}/`,
     altHiPath: `/hi/tag/${tagInfo.slug}/`,
-    robotsMeta: 'noindex, follow',
+    robotsMeta: filtered.length >= 5 ? 'index, follow' : 'noindex, follow',
     breakingArticles: sorted,
     bodyHtml
   });
@@ -1082,8 +1084,8 @@ function renderArticlePage(article, allArticles, lang) {
           </dl>
         </section>
 
-        <div class="tag-list" aria-label="Tags">
-          ${(article.tags || []).map((tag) => `<a class="tag-chip" href="/${lang}/tag/${slugifyTag(tag)}/">#${escapeHtml(tag)}</a>`).join('')}
+        <div class="tag-list" aria-label="Tags and Hashtags">
+          ${[...new Set((article.tags || []))].slice(0, 8).map((tag) => `<a class="tag-chip" href="/${lang}/tag/${slugifyTag(tag)}/">#${escapeHtml(tag.replace(/^#/, ''))}</a>`).join('')}
         </div>
 
         <section id="rating-widget" class="rating-widget" data-slug="${article.slug}" aria-label="${lang === 'hi' ? 'पाठक प्रतिक्रिया' : 'Reader Reaction & Feedback'}">
@@ -1157,6 +1159,13 @@ function renderArticlePage(article, allArticles, lang) {
     ? [newsArticleSchema, breadcrumbSchema, faqSchema, videoSchema]
     : [newsArticleSchema, breadcrumbSchema, faqSchema];
 
+  const articleMetaTags = [
+    `<meta property="article:published_time" content="${escapeHtml(article.publishedAt)}">`,
+    `<meta property="article:modified_time" content="${escapeHtml(article.updatedAt || article.publishedAt)}">`,
+    `<meta property="article:section" content="${escapeHtml(catLabel)}">`,
+    ...(article.tags || []).slice(0, 6).map((tg) => `<meta property="article:tag" content="${escapeHtml(tg.replace(/^#/, ''))}">`)
+  ].join('\n  ');
+
   return renderShell({
     lang,
     title: `${truncateHeadline(loc.title, 60)} — ${BRAND.name}`,
@@ -1168,6 +1177,7 @@ function renderArticlePage(article, allArticles, lang) {
     keywords: article.seoKeywords || article.tags || [],
     ogType: 'article',
     ogImage: absCover,
+    extraMetaHtml: articleMetaTags,
     jsonLd: schemasForArticle,
     breakingArticles: sortArticlesForEdition(allArticles, lang),
     bodyHtml

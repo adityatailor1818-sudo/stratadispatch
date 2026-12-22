@@ -116,7 +116,35 @@ async function main() {
     const isTopGaPage = topSlugs.has(article.slug);
 
     const prevJson = JSON.stringify(article.seoKeywords || []);
+    const prevTags = JSON.stringify(article.tags || []);
     article.seoKeywords = seoKeywords;
+
+    const catTagMap = {
+      world: ['World News', 'Global Affairs'],
+      india: ['India News', 'New Delhi'],
+      usa: ['US News', 'USA Politics'],
+      europe: ['Europe News', 'EU Politics'],
+      'asia-pacific': ['Asia Pacific', 'Indo Pacific'],
+      americas: ['Americas News', 'Western Hemisphere'],
+      africa: ['Africa News', 'African Affairs'],
+      'developing-nations': ['Global South', 'Developing Nations'],
+      business: ['Business', 'Global Economy'],
+      technology: ['Technology', 'AI & Tech'],
+      science: ['Science', 'Space & Research'],
+      sports: ['Sports', 'Global Sports'],
+      entertainment: ['Entertainment', 'Culture'],
+      video: ['Video Report', 'Watch News']
+    };
+    const baseTags = catTagMap[article.category] || ['World News'];
+    const richTags = [...new Set([
+      ...(article.tags || []),
+      ...baseTags,
+      article.videoId ? 'Video News' : 'Breaking News',
+      ...seoKeywords.filter((k) => k.length >= 3 && k.length <= 28).slice(0, 3)
+    ])].slice(0, 7);
+    article.tags = richTags;
+    article.hashtags = richTags.map((tg) => `#${tg.replace(/[^a-zA-Z0-9\u0900-\u097F]+/g, '')}`).filter((h) => h.length > 2);
+
     article.trendingScore = (hasTrendMatch ? 50 : 0) + (isUsaOrGlobal ? 20 : 0) + (isTopGaPage ? 30 : 0) + (article.videoId ? 10 : 0) + (article.ratingCount || 0);
 
     // Ensure crisp, high-CTR SEO summary length (120-160 chars preferred for Google SERPs)
@@ -127,7 +155,7 @@ async function main() {
       article.hi.seoDescription = `${article.hi.summary}`.slice(0, 158);
     }
 
-    if (JSON.stringify(article.seoKeywords) !== prevJson) updatedCount += 1;
+    if (JSON.stringify(article.seoKeywords) !== prevJson || JSON.stringify(article.tags) !== prevTags) updatedCount += 1;
   }
 
   const seoData = {

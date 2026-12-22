@@ -552,6 +552,7 @@
         Object.keys(localStorage).forEach((k) => {
           if (k.startsWith('sd_')) localStorage.removeItem(k);
         });
+        localStorage.setItem('sd_cookie_ok', '0');
         document.cookie = 'sd_lang=; path=/; max-age=0';
         document.cookie = 'googtrans=; path=/; max-age=0';
         if (typeof window.gtag === 'function') {
